@@ -1,6 +1,6 @@
 # Final defense: script and Q&A prep
 
-Deck: `docs/Defense_Adaptive_Retrieval_Routing.pptx` (19 slides, about 18 min plus the demo).
+Deck: `docs/Defense_Adaptive_Retrieval_Routing.pptx` (21 slides, about 20 min plus the demo).
 The full text for each slide is in its speaker notes. The instructor can interrupt at any time, asks
 **two open questions per member** at the end (about 3 min each), and may ask us to **run the code with new parameters**.
 
@@ -17,13 +17,14 @@ The full text for each slide is in its speaker notes. The instructor can interru
 | 7 | Shyngys Utzhanov | 13 | 1:15 | The LLM-router surprise |
 | 8 | Madi Mussabekov | 14 | 1:30 | Critique: why learning did not help more |
 | 9 | Azat Amen | 15 | 1:15 | What worked: identifiers, transfer |
-| 10 | Shyngys Utzhanov | 16–17 | 3:00 | NIST reliability check, live demo |
-| 11 | Madi Mussabekov | 18–19 | 1:00 | Conclusion, questions |
+| 10 | Madi Mussabekov | 16–17 | 2:00 | From critique to a better system: z-fusion and cascade |
+| 11 | Shyngys Utzhanov | 18–19 | 3:00 | NIST reliability check, live demo |
+| 12 | Madi Mussabekov | 20–21 | 1:00 | Conclusion, questions |
 
 ## Before the defense (checklist)
 
 - [ ] Ollama running; `ollama list` shows `nomic-embed-text` and `llama3.1:8b`.
-- [ ] `run.bat test` gives 24 passed.
+- [ ] `run.bat test` gives 25 passed.
 - [ ] Open the demo once before the session (`run.bat demo`). The first load builds indexes, about 30 s.
 - [ ] Warm up the LLM with one `run.bat ask ... --answer`, because the first call loads the model (several seconds).
 - [ ] Every member has pushed their own files from their own GitHub account (see CONTRIBUTORS.md).
@@ -36,6 +37,8 @@ run.bat run -d fiqa -r linucb --lam 0.1 --alpha 1.0 --seed 3     # any router, a
 run.bat run -d scifact -r lin-eps-greedy --eps 0.3 --epochs 3
 run.bat run -d pydocs -r classifier --C 0.1
 run.bat run -d scifact -r bm25-first                             # BM25 first, then decide
+run.bat run -d pydocs -r cascade --lam 0.2                       # our final system, params from train
+run.bat ask "json.dumps" -d pydocs -r cascade                    # confident BM25 -> stops in < 1 ms
 run.bat run -d pydocs -r q-learning --lam 0.02 --q-alpha 0.2 --eps 0.3
 run.bat run -d fiqa -r rules --lam 0
 run.bat ask "your question" -d pydocs -r linucb --answer
@@ -59,6 +62,15 @@ every learner toward BM25. That is a good live check that the reward works.
 - **Did you try letting the router look at the results first?** Yes, two ways. The Q-learning cascade sees a confidence bin after the first
   retrieval, and the BM25-first routers run BM25 (under 1 ms) and add four features about its score list (top-1, margin, peak). That changed
   reward by at most 0.004. BM25's confidence does not tell you whether dense would have done better.
+- **Isn't z-fusion just a better hybrid, not a router?** Partly, yes, and we say so. It learns one weight per corpus
+  instead of one per question, because our analysis showed the per-question version adds nothing. The cascade on top
+  is the routing agent: a reflex rule whose threshold is learned. Both together beat the best fixed retriever on FiQA and Python docs.
+- **Did you tune on the test set?** No. α and τ come from train; test was run once. On SciFact the train gain (+0.022)
+  did not replicate (+0.001), and we report that instead of hiding it.
+- **Why z-scores and not RRF?** RRF keeps only ranks. When BM25's top hit is far ahead of the rest, RRF forgets that;
+  z-scores keep it. Bruch et al. (TOIS 2024) found the same on BEIR.
+- **How do you know the cascade is not just cheap?** At the same share of stopped questions, random stopping loses
+  0.012–0.013 nDCG on SciFact and Python docs (slide 17).
 - **Is the oracle table cheating?** It is used only to simulate feedback on *train* and as an upper bound. Every reported number is on the test split.
 
 ### Azat Amen: data

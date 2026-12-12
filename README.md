@@ -19,11 +19,18 @@ Team and file ownership: [CONTRIBUTORS.md](CONTRIBUTORS.md).
 | llm-zero-shot | local LLM (llama3.1:8b) picks a tool | no |
 | eps-greedy, lin-eps-greedy, linucb | contextual bandits | online |
 | q-learning (MDP) | tabular Q-learning, 2-step cascade | online |
+| reward-regression, bm25-first | ridge reward model per action (bm25-first adds BM25 score-list features) | offline |
+| z-fusion, cascade | z-score fusion with a weight learned on train; BM25-first cascade with a learned threshold (our final system) | offline |
 | oracle | best action per question (upper bound) | cheats |
 
 Reward: `r = nDCG@10 - lambda * latency_ms / 100`. Latency includes the
 router's own decision time (an LLM call, or an embedding call that a
 BM25 choice did not need).
+
+**Result in one line.** Per-question routers do not beat the best fixed retriever, but the
+learned cascade (BM25, then z-fusion when BM25 is not confident) does: +0.022 nDCG@10 on
+FiQA and +0.037 on the Python docs (95% CIs exclude 0), and equal quality at 26% lower
+latency on SciFact. See `docs/report.html`, section 6.4.
 
 ## Data
 
@@ -51,6 +58,7 @@ and `venv/bin/arr <command>`.
 
 ```
 run.bat experiment          # all routers x 3 datasets x 7 lambdas, stats, figures
+run.bat fusion              # tuned z-fusion + BM25-first cascade (params from train)
 run.bat reliability         # NIST AI RMF checks + answer faithfulness
 ```
 
@@ -76,6 +84,7 @@ oracle tables; both are cached in `data/cache/`. Outputs land in `results/`:
 run.bat run -d fiqa -r linucb --lam 0.1 --alpha 1.0 --seed 3
 run.bat run -d scifact -r lin-eps-greedy --eps 0.2 --epochs 3
 run.bat run -d pydocs -r classifier --C 0.1
+run.bat run -d pydocs -r cascade --lam 0.2
 run.bat run -d pydocs -r q-learning --lam 0.02 --q-alpha 0.2 --eps 0.3
 run.bat ask "How do I make json.dumps sort the keys?" -d pydocs -r linucb --answer
 run.bat demo

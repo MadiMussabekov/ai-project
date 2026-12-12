@@ -25,7 +25,7 @@ import pandas as pd
 from .config import ACTIONS, DATASETS, DEFAULT_LAMBDA, RAW, SEED
 
 ROUTERS = ["rules", "classifier", "reward-regression", "eps-greedy", "lin-eps-greedy", "linucb",
-           "bm25-first", "bm25-first-linucb", "llm", "q-learning"]
+           "bm25-first", "bm25-first-linucb", "llm", "q-learning", "cascade"]
 
 
 def build_router(name: str, env, lam: float, args):
@@ -99,6 +99,13 @@ def cmd_experiment(args):
     print(pd.read_csv("results/headline.csv").to_string(index=False))
 
 
+def cmd_fusion(args):
+    from .fusion import run_all
+
+    main = run_all(tuple(args.datasets))
+    print(main.round(4).to_string(index=False))
+
+
 def cmd_run(args):
     """Evaluate one router with user-chosen parameters next to the fixed baselines."""
     from .evaluation import evaluate_choices
@@ -112,7 +119,13 @@ def cmd_run(args):
     for r in [FixedRouter(a) for a in ACTIONS] + [OracleRouter(env.test, lam)]:
         ch = r.choose(env.Xte, list(env.test["query"]))
         rows.append({"router": r.name, **evaluate_choices(env.test, ch, lam, decision_overhead(r, ch, env.test))})
-    if args.router == "q-learning":
+    if args.router == "cascade":
+        from .fusion import evaluate
+
+        rows += [r for r in evaluate(env, lam)[0] if r["method"] in ("z-fusion", "cascade")]
+        for r in rows[-2:]:
+            r["router"] = r.pop("method")
+    elif args.router == "q-learning":
         q = QRouter(lam, alpha=args.q_alpha, eps=args.eps, epochs=args.epochs * 10, seed=args.seed).fit(env.train)
         m, *_ = q.evaluate(env.test)
         rows.append({"router": "q-learning (MDP)", **m})
@@ -133,9 +146,11 @@ def cmd_ask(args):
     from .retrieval import generate_answer, passages
 
     env = Env(args.dataset)
-    r = build_router(args.router, env, args.lam, args)
     from . import llm
 
+    if args.router == "cascade":
+        return _ask_cascade(env, args)
+    r = build_router(args.router, env, args.lam, args)
     llm.embed(["warm-up"])  # load the embedding model so the timing below is fair
     qvec, ms = llm.embed_query(args.question)
     x = (env.fx_pr if getattr(r, "bm25_first", False) else env.fx).one(args.question, qvec)
@@ -148,6 +163,39 @@ def cmd_ask(args):
         print(f"  {rank}. [{env.ds.doc_ids[i]}] {env.ds.titles[i][:70]} :: {env.ds.texts[i][:90]!r}")
     if args.answer:
         print("\nAnswer:\n" + generate_answer(args.question, passages(env.ds, res.ranking, 3)))
+
+
+def _ask_cascade(env, args):
+    """BM25 first; stop if BM25 looks confident, else embed and use tuned z-fusion (params from train)."""
+    import time
+
+    from . import llm
+    from .fusion import b_peak, choose_params
+    from .retrieval import generate_answer, passages
+
+    alpha, tau = choose_params(env, args.lam)
+    llm.embed(["warm-up"]); llm.embed_query("warm-up")
+    t0 = time.perf_counter()
+    sb = env.retriever.bm25.scores(args.question)
+    peak = b_peak(sb)
+    t_b = (time.perf_counter() - t0) * 1000
+    print(f"\nQuestion : {args.question}\nRouter   : cascade (alpha={alpha}, tau={tau:.3f}, lambda={args.lam})")
+    if peak > tau:
+        ranking, lat = list(np.argsort(-sb)[:10]), t_b
+        print(f"Action   : bm25 (stop)\nWhy      : BM25 peak {peak:.3f} > tau {tau:.3f}: one document stands out")
+    else:
+        qvec, te = llm.embed_query(args.question)
+        t0 = time.perf_counter()
+        sd = env.retriever.dense.scores(qvec)
+        td = (time.perf_counter() - t0) * 1000
+        order, _, tf = env.retriever.zfuse(sb, sd, alpha)
+        ranking, lat = order.tolist(), t_b + te + td + tf
+        print(f"Action   : z-fusion\nWhy      : BM25 peak {peak:.3f} <= tau {tau:.3f}: not confident, so embed and fuse")
+    print(f"Latency  : {lat:.1f} ms\n\nTop sources:")
+    for rank, i in enumerate(ranking[:5], 1):
+        print(f"  {rank}. [{env.ds.doc_ids[i]}] {env.ds.titles[i][:70]} :: {env.ds.texts[i][:90]!r}")
+    if args.answer:
+        print("\nAnswer:\n" + generate_answer(args.question, passages(env.ds, ranking, 3)))
 
 
 def cmd_reliability(args):
@@ -174,6 +222,8 @@ def main(argv=None):
     s.set_defaults(fn=cmd_oracle)
     s = sub.add_parser("experiment"); s.add_argument("--datasets", nargs="+", default=list(DATASETS))
     s.add_argument("--no-llm", action="store_true"); s.set_defaults(fn=cmd_experiment)
+    s = sub.add_parser("fusion", help="tuned z-fusion and BM25-first cascade (params from train)")
+    s.add_argument("--datasets", nargs="+", default=list(DATASETS)); s.set_defaults(fn=cmd_fusion)
 
     for name, fn in (("run", cmd_run), ("ask", cmd_ask)):
         s = sub.add_parser(name)

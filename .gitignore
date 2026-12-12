@@ -10,3 +10,5 @@ logs/
 scripts_prepare_bg.py
 docs/slides/node_modules/
 docs/Defense_*.pdf
+data/cache/*.npz
+data/cache/analysis/

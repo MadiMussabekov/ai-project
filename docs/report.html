@@ -43,13 +43,18 @@ Team: Madi Mussabekov (lead), Azat Amen, Altair Kabdrakhmanov, Azat Abutalifov, 
 contextual bandit with reward <i>nDCG@10 &minus; &lambda;&middot;latency</i>, and compared seven routers
 (rules, an Adaptive-RAG-style classifier, a reward-regression model, three bandits, a zero-shot LLM) and a two-step
 Q-learning cascade against fixed retrievers on SciFact, FiQA-2018 and a Python-documentation domain corpus (3,150
-passages, 300 questions). The headroom is real: an oracle that picks the best retriever per question gains
+passages, 282 reviewed questions). The headroom is real: an oracle that picks the best retriever per question gains
 +0.06 to +0.12 nDCG@10 over the best fixed retriever. <b>But almost none of it is predictable from the question
 alone.</b> No learned router beats the best fixed retriever with a 95% confidence interval that excludes zero.
-Hand-written rules win on the identifier-heavy domain corpus (+0.030 nDCG@10 at half the latency of hybrid), and
+Hand-written rules win on the identifier-heavy domain corpus (+0.035 nDCG@10 at half the latency of hybrid), and
 the zero-shot LLM router is 18&ndash;36&times; slower than hybrid, because one LLM call costs more than
 all three retrievers together. We also found a flaw in hard-label routing: 36&ndash;58% of questions are ties, which
-turns the Adaptive-RAG-style labels into "pick the fastest" and breaks the classifier.</div>
+turns the Adaptive-RAG-style labels into "pick the fastest" and breaks the classifier.
+<b>What we built from this.</b> The critique says the per-question signal is weak, so we invested in the parts that do
+not need it: a fusion weight learned on train (z-normalised score mixing instead of rank fusion) and a one-threshold
+BM25-first cascade. Both were chosen on train only and scored once on test. The final system beats the best fixed
+retriever on FiQA (+0.022 nDCG@10, CI [+0.012, +0.032]) and on the domain corpus (+0.037, CI [+0.015, +0.061], and
+3.4&nbsp;ms faster), and on SciFact matches hybrid at 26% lower latency.</div>
 
 <h2>1. Broader context</h2>
 <p>Retrieval-augmented generation (RAG) [1] grounds an LLM answer in documents found by a retriever, so the
@@ -75,7 +80,9 @@ corpus transfer to another?</p>
 <p><b>Claims, as tested.</b> C1: the per-question oracle leaves large headroom over any fixed retriever (confirmed).
 C2: a learned router captures a significant part of it (<b>not confirmed</b>: against the best fixed retriever only one CI excludes zero, and only just; see 6.2). C3: routing can
 save latency at equal quality (confirmed for rules on the domain corpus: &minus;5.9&nbsp;ms per question, CI
-[&minus;6.9, &minus;5.1]). C4: hard oracle labels are a poor training signal for routing (confirmed: 36&ndash;58% ties).</p>
+[&minus;6.9, &minus;5.1]). C4: hard oracle labels are a poor training signal for routing (confirmed: 36&ndash;58% ties).
+C5, added after the critique: a fusion weight and a BM25-first threshold learned on train beat the best fixed retriever
+(confirmed on FiQA and the domain corpus; on SciFact equal quality at 26% lower latency; see 6.4).</p>
 
 <h2>3. Comparative literature review</h2>
 <table>
@@ -197,7 +204,7 @@ behind hybrid. The context-free &epsilon;-greedy on FiQA simply converges to alw
 to the right of everything else.</figcaption></figure>
 
 <h3>6.2 Answers to the research questions</h3>
-<p><b>RQ1: mostly no.</b> On SciFact, hybrid is best and no router reaches it. On FiQA, dense is best, and reward
+<p><b>RQ1: no for per-question routers, yes for the learned cascade of section 6.4.</b> On SciFact, hybrid is best and no router reaches it. On FiQA, dense is best, and reward
 regression (&minus;0.008 nDCG), BM25-first regression (&minus;0.007) and Q-learning (&minus;0.011) come close but do not pass it.
 Only on the domain corpus do routers beat every fixed retriever: rules gain +0.035 nDCG@10 over hybrid (CI [&minus;0.008, +0.079])
 and save 6.0&nbsp;ms per question (CI [&minus;6.9, &minus;5.1]). The latency saving is significant. The quality gain is not.
@@ -240,7 +247,47 @@ agreement of 41&ndash;61%, and nDCG close to the fixed retrievers. But one llama
 fixed arm in hindsight. Below zero means the bandit would have done better by not routing. LinUCB comes closest on the
 domain corpus.</figcaption></figure>
 
-<h3>6.4 Reliability check (NIST AI RMF, Measure function) (Shyngys)</h3>
+<h3>6.4 From critique to a better system</h3>
+<p>The critique points to two things that do not need a per-question oracle. First, if the signal lives in the
+documents, the fusion should keep it: RRF uses only ranks and throws away how far apart the scores are. Second, BM25 is
+almost free, and its score list says when one document clearly stands out. We built on both, following the literature:</p>
+<ul>
+<li><b>z-fusion</b> [13]. Take the full BM25 and dense score vectors, z-normalise each over the union of their top-100,
+and mix them: <i>s = &alpha;&middot;z<sub>BM25</sub> + (1&minus;&alpha;)&middot;z<sub>dense</sub></i>. One weight per dataset,
+chosen on train from a grid of 0.05 steps: &alpha;&nbsp;=&nbsp;0.35 (SciFact), 0.25 (FiQA), 0.35 (domain). Same cost as hybrid.</li>
+<li><b>Cascade</b> [14]. Run BM25 (under 1&nbsp;ms) and compute its peak, <i>(top-1 &minus; mean of top-10) / top-1</i>. If the
+peak is above a threshold &tau;, stop and return BM25; otherwise embed the query and return z-fusion, reusing the BM25
+scores. &tau; maximises train reward. This is a reflex agent whose single parameter is learned.</li>
+</ul>
+<p>Before touching test, a separate train-only analysis (5-fold cross-validation, 3 seeds) checked the alternatives. Learning
+&alpha; per question, or choosing per question among the BM25, dense, hybrid and z-fusion lists, added nothing over one
+global &alpha; (&minus;0.006 to +0.007 reward). So we kept the simplest version. Then we ran test once.</p>
+<table>
+<tr><th class="l">Test, &lambda; = 0.05</th><th>SciFact nDCG</th><th>ms</th><th>FiQA nDCG</th><th>ms</th><th>PyDocs nDCG</th><th>ms</th></tr>
+<tr class="fix"><td>always-hybrid (RRF)</td><td>0.738</td><td>15.3</td><td>0.353</td><td>23.3</td><td>0.743</td><td>11.6</td></tr>
+<tr class="fix"><td>best fixed retriever</td><td>0.738 (hybrid)</td><td>15.3</td><td>0.375 (dense)</td><td>22.4</td><td>0.743 (hybrid)</td><td>11.6</td></tr>
+<tr><td>z-fusion (&alpha; from train)</td><td>0.739</td><td>15.3</td><td><b>0.396</b></td><td>23.8</td><td><b>0.788</b></td><td>11.6</td></tr>
+<tr><td>cascade: BM25 &rarr; z-fusion</td><td>0.736</td><td><b>11.3</b></td><td><b>0.396</b></td><td>23.7</td><td>0.780</td><td><b>8.2</b></td></tr>
+<tr><td class="l" colspan="7">cascade stops at BM25 for 27% (SciFact), 0.5% (FiQA) and 31% (domain) of test questions</td></tr>
+</table>
+<p><b>Significance</b> (paired bootstrap 95% CI, Wilcoxon p):</p>
+<ul>
+<li><b>FiQA:</b> z-fusion beats the best fixed retriever (dense) by +0.022 nDCG@10, CI [+0.012, +0.032], p&nbsp;=&nbsp;0.002, and RRF
+hybrid by +0.043, CI [+0.031, +0.057]. The cascade almost never stops here, because BM25 is weak on FiQA and its peak carries no signal.</li>
+<li><b>Domain corpus:</b> the cascade beats hybrid by +0.037 nDCG@10, CI [+0.015, +0.061], and is 3.4&nbsp;ms faster per question,
+CI [&minus;4.3, &minus;2.6]. z-fusion alone gains +0.045, CI [+0.022, +0.070], p&nbsp;=&nbsp;0.01. The hand-written rules are still
+close (0.778 at 5.7&nbsp;ms), so on this corpus the cascade matches the rules without hand-written knowledge of identifiers.</li>
+<li><b>SciFact:</b> z-fusion equals hybrid (+0.001, CI [&minus;0.013, +0.016]). The train analysis had predicted +0.022, so this gain
+did <i>not</i> carry over to test, and we report that. The cascade keeps hybrid's quality (&minus;0.002, CI [&minus;0.016, +0.013]) and
+saves 4.0&nbsp;ms per question (26%), CI [&minus;4.7, &minus;3.2].</li>
+<li><b>Is the cascade smart, or just cheap?</b> Stopping a random set of questions of the same size gives 0.724 on SciFact and 0.767 on the
+domain corpus, against 0.736 and 0.780 for the cascade. Figure 5 shows this for every &lambda;: the cascade's curve lies above random stopping.</li>
+</ul>
+<figure><img src="../results/figures/cascade_curve.png">
+<figcaption>Figure 5. Test quality against latency. Each blue point is the cascade with &tau; chosen on train for one &lambda; in
+{0, &hellip;, 0.5}. Grey: stopping a random set of questions of the same size. Diamonds: fixed retrievers.</figcaption></figure>
+
+<h3>6.5 Reliability check (NIST AI RMF, Measure function) (Shyngys)</h3>
 <ul>
 <li><b>Failure modes.</b> LinUCB loses the most against the oracle on FiQA "how" questions (0.16 nDCG) and on
 domain questions without an identifier (0.16), where BM25 and dense disagree most.</li>
@@ -263,22 +310,26 @@ and the value of routing, would be much higher.</li>
 <li>Results use one value of &lambda; for the tables. The sweep is in <code>results/main_results.csv</code>.
 Q-learning is reported for a single seed.</li>
 <li>FiQA train is a 1,000-question sample. More data would help the bandits more than any other change.</li>
+<li>z-fusion and the cascade were added after the main experiments, guided by their critique. To keep this honest, every
+parameter came from train and test was scored once. On SciFact the train gain did not replicate.</li>
 </ul>
 
 <h2>8. Conclusion</h2>
 <p>Per-question retrieval routing has a large theoretical upside (+0.06 to +0.12 nDCG@10), but question-level features
-reveal little of it. A simple reflex rule ("identifier &rarr; BM25") is the most useful router we found, and it should be
+reveal little of it. What does work is learning the parts that are stable across questions: one fusion weight per corpus,
+and one confidence threshold for when BM25 is enough. That system beats the best fixed retriever on two of three
+corpora with a CI that excludes zero, and on the third matches it at 26% lower latency. A simple reflex rule ("identifier &rarr; BM25") is the most useful router we found, and it should be
 the baseline any learned router must beat. We also tested the natural fix, letting the agent look at the BM25 result list before
 deciding, and it did not help: the signal that separates the retrievers is in the documents, not in the question or in BM25's
 scores. Future work should give the router a stronger relevance signal, for example a small cross-encoder score on the top
 results, and charge it for that cost.
-The industry habit of "always hybrid" is hard to beat, but on BEIR it is not always right (dense wins on FiQA), and on the
-domain corpus routing gives equal or better quality at half the latency.</p>
+The industry habit of "always hybrid with RRF" is beatable, but by better fusion and a cheap
+cascade rather than by a per-question router.</p>
 
 <h2>9. Team contributions</h2>
 <table>
 <tr><th class="l">Member</th><th class="l">Contribution (code in <code>src/arr/</code>)</th></tr>
-<tr><td>Madi Mussabekov</td><td class="l">Team lead and integration; state features; &epsilon;-greedy, linear &epsilon;-greedy, LinUCB; BM25-first routers; Q-learning MDP; experiment runner and CLI (<code>features.py, bandits.py, qlearning.py, experiments.py, cli.py</code>)</td></tr>
+<tr><td>Madi Mussabekov</td><td class="l">Team lead and integration; state features; &epsilon;-greedy, linear &epsilon;-greedy, LinUCB; BM25-first routers; z-fusion and cascade; Q-learning MDP; experiment runner and CLI (<code>features.py, bandits.py, qlearning.py, experiments.py, cli.py</code>)</td></tr>
 <tr><td>Azat Amen</td><td class="l">BEIR loaders, domain corpus chunking, question generation, LLM check and review of the questions (<code>data.py</code>)</td></tr>
 <tr><td>Altair Kabdrakhmanov</td><td class="l">BM25, dense, hybrid RRF, PRF reformulation, answer generation, Ollama client (<code>retrieval.py, llm.py</code>)</td></tr>
 <tr><td>Azat Abutalifov</td><td class="l">Metrics, oracle table, reward, bootstrap and Wilcoxon tests, summary figures (<code>evaluation.py, report_figures.py</code>)</td></tr>
@@ -286,7 +337,7 @@ domain corpus routing gives equal or better quality at half the latency.</p>
 <tr><td>Shyngys Utzhanov</td><td class="l">LLM zero-shot router, Streamlit demo, NIST AI RMF reliability check (<code>routers/llm_router.py, reliability.py, app/</code>)</td></tr>
 </table>
 <p><b>Reproducibility.</b> <code>run.bat setup</code>, <code>run.bat prepare --questions 300</code>, review <code>spot_check.csv</code>,
-<code>run.bat experiment</code>, <code>run.bat reliability</code>. The test cases are in <code>tests/</code> (24 unit tests)
+<code>run.bat experiment</code>, <code>run.bat fusion</code>, <code>run.bat reliability</code>. The test cases are in <code>tests/</code> (25 unit tests)
 and all result tables are in <code>results/</code>. Any router can be re-run with new parameters, for example
 <code>run.bat run -d fiqa -r linucb --lam 0.1 --alpha 1.0</code>.</p>
 
@@ -304,6 +355,8 @@ and all result tables are in <code>results/</code>. Any router can be re-run wit
 <li>L. Li, W. Chu, J. Langford, R. Schapire. A contextual-bandit approach to personalized news article recommendation. WWW 2010.</li>
 <li>B. He, I. Ounis. Inferring query performance using pre-retrieval predictors. SPIRE 2004.</li>
 <li>NIST. Artificial Intelligence Risk Management Framework (AI RMF 1.0), 2023.</li>
+<li>S. Bruch, S. Gai, A. Ingber. An analysis of fusion functions for hybrid retrieval. ACM TOIS 42(1), 2024.</li>
+<li>N. Arabzadeh, X. Yan, C. Clarke. Predicting efficiency/effectiveness trade-offs for dense vs. sparse retrieval strategy selection. CIKM 2021.</li>
 </ol>
 </body>
 </html>

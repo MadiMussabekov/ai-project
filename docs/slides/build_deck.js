@@ -63,7 +63,7 @@ const chartBase = {
   s.addText("Adaptive Retrieval Routing for RAG", { placeholder: "title" });
   T(s, "Can an agent learn which retriever to use for each question?", { x: 0.6, y: 2.05, w: 8.8, h: 0.4, fontSize: 16, color: "CADCFC" });
   T(s, "Introduction to Artificial Intelligence · KBTU · Fall 2026 · Prof. A. Zh. Akzhalova", { x: 0.6, y: 4.95, w: 8.8, h: 0.25, fontSize: 9, color: "A9B0BC" });
-  s.addNotes("[Madi] Good morning. We are six students; each of us will introduce the part we built. Our question: can an agent learn, per question, whether to use keyword search, embedding search or both, and is it worth it once you count the time it costs? Short answer up front: the headroom is large, but most of it cannot be predicted from the question. We will show why.");
+  s.addNotes("[Madi] Good morning. We are six students; each of us will introduce the part we built. Our question: can an agent learn, per question, whether to use keyword search, embedding search or both, and is it worth it once you count the time it costs? Short answer up front: the headroom is large, but most of it cannot be predicted from the question. We will show why, and what we built instead, which does beat the best fixed retriever.");
 }
 
 // ===================================================================== 2 agenda
@@ -72,7 +72,7 @@ const chartBase = {
     "Here is the order. Each block is presented by the person who built it, so you can direct questions to the owner. The live code demo comes near the end.");
   const rows = [["1", "Broader context and claims", "why one retriever is not enough"], ["2", "Literature review", "what others route, and how"],
     ["3", "System, agents and algorithms", "reflex, supervised, bandits, LLM, Q-learning"], ["4", "Data and experimental design", "three corpora, statistics"],
-    ["5", "Results and our critique", "what worked, what did not, and why"], ["6", "Reliability check and live demo", "NIST AI RMF, code run"],
+    ["5", "Results, critique, and what we built from it", "what failed, why, and the better system"], ["6", "Reliability check and live demo", "NIST AI RMF, code run"],
     ["7", "Conclusion and questions", ""]];
   rows.forEach(([n, t, w], i) => {
     const y = 1.3 + i * 0.53;
@@ -108,7 +108,7 @@ const chartBase = {
 // ===================================================================== 4 claims
 {
   const s = content("1 · Problem statement and claims", "Routing as a decision under uncertainty", "Altair",
-    "Formally: the state is the question's feature vector, the action is the retriever, and the reward is nDCG at 10 minus lambda times latency. Lambda is the price of time. We only see the reward of the action we take, which makes this a contextual bandit. We set out four claims, and we will tell you honestly which ones survived: headroom yes, learned routing capturing it no, latency savings yes, and one we did not expect, that hard labels are a bad training signal.");
+    "Formally: the state is the question's feature vector, the action is the retriever, and the reward is nDCG at 10 minus lambda times latency. Lambda is the price of time. We only see the reward of the action we take, which makes this a contextual bandit. We set out four claims, and we will tell you honestly which ones survived: headroom yes, learned routing capturing it no, latency savings yes, and one we did not expect, that hard labels are a bad training signal. The fifth claim came from our own critique: learn what is stable, the fusion weight and one confidence threshold, instead of a per-question choice. That one held on two of three corpora.");
   card(s, 0.5, 1.3, 4.3, 1.35, NAVY, NAVY);
   T(s, "REWARD", { x: 0.7, y: 1.42, w: 3.9, h: 0.2, fontSize: 9, bold: true, color: "A9B0BC" });
   T(s, "r(q, a) = nDCG@10 − λ · latency / 100 ms", { x: 0.7, y: 1.67, w: 3.9, h: 0.4, fontSize: 16, bold: true, color: WHITE });
@@ -123,14 +123,15 @@ const chartBase = {
   const claims = [["C1 Large headroom: an oracle beats any fixed retriever", "CONFIRMED", GREEN],
     ["C2 A learned router captures a significant part of it", "NOT CONFIRMED", ORANGE],
     ["C3 Routing saves latency at equal quality", "CONFIRMED*", GREEN],
-    ["C4 Hard oracle labels are a poor training signal", "FOUND", BLUE]];
+    ["C4 Hard oracle labels are a poor training signal", "FOUND", BLUE],
+    ["C5 Learned fusion + cascade beat the best fixed", "2 OF 3 SETS", GREEN]];
   claims.forEach(([c, v, col], i) => {
-    const y = 1.72 + i * 0.75;
-    card(s, 5.2, y, 4.3, 0.62, WHITE);
-    T(s, c, { x: 5.35, y: y + 0.1, w: 2.75, h: 0.45, fontSize: 11 });
-    pill(s, 8.13, y + 0.18, v, col);
+    const y = 1.68 + i * 0.62;
+    card(s, 5.2, y, 4.3, 0.54, WHITE);
+    T(s, c, { x: 5.35, y: y + 0.06, w: 2.75, h: 0.44, fontSize: 11, valign: "middle" });
+    pill(s, 8.13, y + 0.14, v, col);
   });
-  T(s, "* rules on the domain corpus: −6.0 ms per question, 95% CI [−6.9, −5.1]", { x: 5.2, y: 4.75, w: 4.3, h: 0.25, fontSize: 9, color: MUTED });
+  T(s, "* rules on the domain corpus: −6.0 ms per question, 95% CI [−6.9, −5.1]", { x: 5.2, y: 4.82, w: 4.3, h: 0.25, fontSize: 9, color: MUTED });
 }
 
 // ===================================================================== 5 literature
@@ -358,6 +359,42 @@ const chartBase = {
   });
 }
 
+// ===================================================================== 16 better system
+{
+  const s = content("5 · From critique to a better system", "Learn what is stable, not the per-question choice", "Madi",
+    "Our critique said the signal is in the documents, not in the question. So we stopped trying to guess the retriever per question and learned two things that are stable. First, the fusion: RRF only uses ranks; we z-normalise the actual scores of BM25 and dense and mix them with one weight alpha per corpus, chosen on train. Second, a cascade: BM25 costs under a millisecond; if its top document clearly stands out, we stop there, otherwise we embed and fuse. One threshold, chosen on train. Before touching test we checked on train with cross-validation that fancier versions, a per-question alpha or choosing among the lists, add nothing. Then we ran test once. FiQA: plus 0.022 nDCG over the best fixed retriever, the interval excludes zero. Python docs: plus 0.037 over hybrid and 3.4 milliseconds faster. SciFact: the train gain did not carry over, we say so, but the cascade keeps hybrid's quality at 26 percent less latency.");
+  s.addChart(pres.charts.BAR, [
+    { name: "best fixed retriever", labels: ["SciFact", "FiQA-2018", "Python docs"], values: [0.738, 0.375, 0.743] },
+    { name: "our cascade (BM25 → z-fusion)", labels: ["SciFact", "FiQA-2018", "Python docs"], values: [0.736, 0.396, 0.780] }],
+  { ...chartBase, x: 0.4, y: 1.2, w: 5.2, h: 3.0, barDir: "col", chartColors: [GRAY, BLUE], showLegend: true, legendPos: "b",
+    valAxisMaxVal: 1, valAxisMinVal: 0, showTitle: true, title: "Test nDCG@10 (parameters from train, test run once)",
+    titleFontFace: FONT, titleFontSize: 11, titleColor: INK });
+  card(s, 0.5, 4.3, 5.0, 0.78, CARD);
+  T(s, [{ text: "z-fusion: ", options: { bold: true } }, { text: "α·z(BM25) + (1−α)·z(dense), one α per corpus", options: { breakLine: true } },
+    { text: "Cascade: ", options: { bold: true } }, { text: "stop at BM25 if its top-1 stands out (peak > τ), else z-fusion" }],
+  { x: 0.65, y: 4.38, w: 4.75, h: 0.65, fontSize: 11 });
+  const st = [["+0.022", "FiQA vs best fixed (dense)", "CI [+0.012, +0.032]"], ["+0.037 · −29% ms", "Python docs vs hybrid", "CI [+0.015, +0.061]"],
+    ["same · −26% ms", "SciFact vs hybrid", "quality CI includes 0"]];
+  st.forEach(([n, l, ci], i) => {
+    const y = 1.25 + i * 1.28;
+    card(s, 5.85, y, 3.65, 1.13, i < 2 ? NAVY : WHITE, i < 2 ? NAVY : LINE);
+    T(s, n, { x: 6.0, y: y + 0.08, w: 3.4, h: 0.48, fontSize: 22, bold: true, color: i < 2 ? WHITE : BLUE });
+    T(s, l, { x: 6.0, y: y + 0.57, w: 3.4, h: 0.25, fontSize: 11, color: i < 2 ? "CADCFC" : INK });
+    T(s, ci, { x: 6.0, y: y + 0.82, w: 3.4, h: 0.22, fontSize: 9, color: i < 2 ? "A9B0BC" : MUTED });
+  });
+}
+
+// ===================================================================== 17 cascade curve
+{
+  const s = content("5 · From critique to a better system", "The cascade is smart, not just cheap", "Madi",
+    "A fair question: is the cascade good only because it skips work? We test that. Each blue point is the cascade with its threshold chosen on train for one value of lambda. The grey line stops the same number of questions, but chosen at random. On SciFact and the Python docs the cascade is clearly above random: it stops on the questions where BM25 really is enough. On FiQA BM25 is weak, its confidence carries no signal, and the cascade correctly almost never stops. So this is a learned decision, not luck.");
+  s.addImage({ path: FIG("cascade_curve.png"), x: 0.5, y: 1.2, w: 9.0, h: 3.06 });
+  card(s, 0.5, 4.38, 9.0, 0.72, CARD);
+  T(s, [{ text: "Same share of questions stopped, chosen at random: ", options: { bold: true } },
+    { text: "SciFact 0.724 vs cascade 0.736, Python docs 0.767 vs 0.780. On FiQA BM25's confidence has no signal, and the cascade correctly almost never stops." }],
+  { x: 0.65, y: 4.45, w: 8.7, h: 0.6, fontSize: 11 });
+}
+
 // ===================================================================== 16 reliability
 {
   const s = content("6 · Reliability", "NIST AI RMF checklist: where the router fails", "Shyngys",
@@ -387,12 +424,12 @@ const chartBase = {
     { text: " ", options: { breakLine: true } },
     { text: "run.bat run -d fiqa -r linucb --lam 0.1 --alpha 1.0", options: { breakLine: true, color: WHITE } },
     { text: "run.bat run -d pydocs -r q-learning --lam 0.02", options: { breakLine: true, color: WHITE } },
-    { text: "run.bat run -d scifact -r bm25-first", options: { breakLine: true, color: WHITE } },
+    { text: "run.bat run -d pydocs -r cascade", options: { breakLine: true, color: WHITE } },
     { text: " ", options: { breakLine: true } },
     { text: "run.bat ask \"How do I make json.dumps", options: { breakLine: true, color: WHITE } },
-    { text: "  sort the keys?\" -d pydocs -r rules --answer", options: { breakLine: true, color: WHITE } },
+    { text: "  sort the keys?\" -d pydocs -r cascade --answer", options: { breakLine: true, color: WHITE } },
     { text: " ", options: { breakLine: true } },
-    { text: "run.bat test     # 24 unit tests", options: { color: WHITE } }],
+    { text: "run.bat test     # 25 unit tests", options: { color: WHITE } }],
   { x: 0.65, y: 1.68, w: 4.45, h: 3.2, fontSize: 10, fontFace: "Consolas" });
   T(s, "What the demo shows", { x: 5.45, y: 1.25, w: 4.3, h: 0.3, fontSize: 14, bold: true });
   T(s, [{ text: "Chosen action and the reason (rule fired, class probabilities, or LinUCB estimates + bonus)", options: { bullet: true, breakLine: true } },
@@ -408,11 +445,11 @@ const chartBase = {
   const s = pres.addSlide({ masterName: "DARK" });
   s.addText("CONCLUSION", { placeholder: "kicker" });
   s.addText("Routing has a large upside, but the question alone does not reveal it", { placeholder: "title" });
-  const items = [["What we learned", ["An oracle gains +0.06 to +0.12 nDCG@10; no learned router captures it significantly",
-    "A reflex rule (identifier → BM25) is the baseline every learned router must beat",
+  const items = [["What we learned", ["Per-question routing: big oracle headroom, but the question does not reveal it",
+    "Learn what is stable instead: one fusion weight + one BM25 threshold beat the best fixed retriever (FiQA, Python docs)",
     "Hard labels break on ties; predict the reward instead",
     "Charge the router for its own time: the LLM router fails that test"]],
-  ["Next steps", ["A stronger relevance signal for the router (a small cross-encoder on the top results), charged for its cost",
+  ["Next steps", ["A stronger relevance signal (a small cross-encoder on the top results), charged for its cost",
     "More training questions per domain; contextual Thompson sampling",
     "A second reviewer for domain questions; a judge from a different model family"]]];
   items.forEach(([h, list], i) => {
@@ -421,7 +458,7 @@ const chartBase = {
     T(s, list.map((t, j) => ({ text: t, options: { bullet: true, breakLine: j < list.length - 1 } })),
       { x, y: 2.75, w: 4.2, h: 2.4, fontSize: 12, color: WHITE, paraSpaceAfter: 6 });
   });
-  s.addNotes("[Madi] To conclude. The upside of per-question routing is real, 6 to 12 points of nDCG, but question features reveal little of it, and no learned router captured a significant part. A one-line reflex rule is the baseline to beat. Hard labels break on ties, so predict rewards. And always charge a router for its own decision time. We also tried letting the agent look at BM25's scores before deciding, and that did not help either. For future work, the router needs a stronger relevance signal, such as a small cross-encoder, and it must pay for it. Thank you; we are happy to take questions, and each topic's owner will answer.");
+  s.addNotes("[Madi] To conclude. The upside of per-question routing is real, 6 to 12 points of nDCG, but question features reveal little of it, and no learned router captured a significant part. A one-line reflex rule is the baseline to beat. Hard labels break on ties, so predict rewards. And always charge a router for its own decision time. We also tried letting the agent look at BM25's scores before deciding, and that did not help either. For future work, the router needs a stronger relevance signal, such as a small cross-encoder, and it must pay for it. But learning what is stable, one fusion weight per corpus and one confidence threshold for BM25, gave a system that beats the best fixed retriever on FiQA and on the Python docs, and matches it on SciFact at a quarter less latency. Thank you; we are happy to take questions, and each topic's owner will answer.");
 }
 
 // ===================================================================== 19 questions

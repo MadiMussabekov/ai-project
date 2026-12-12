@@ -22,7 +22,7 @@ Caches go to `data/cache/analysis/` (git-ignored).
 * `cpu_study/` - BM25 tuning, fusion variants, query expansion, cascade features (CPU only).
 * `gpu_study/` - other embedders, in-process embedding latency, cross-encoder reranking.
 
-They were run from a scratch folder, so the paths at the top of `common.py` must be
-pointed at this repository before re-running. Their outputs (`*_out.txt`, `*.log`)
+Paths in `common.py` are relative to this repository. The GPU study needs
+`pip install -e .[fast]`; `nomic_ip.py` also needs `transformers<5`. Their outputs (`*_out.txt`, `*.log`)
 are kept next to the scripts. The negative-results table in the report (section 6.5)
 comes from these runs; `src/arr/deploy.py` is the tested, final version.

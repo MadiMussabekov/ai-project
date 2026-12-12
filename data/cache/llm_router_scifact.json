@@ -1,0 +1,1502 @@
+{
+"0-dimensional biomaterials show inductive properties.": {
+"action": "dense",
+"reason": "paraphrased technical question with conceptual wording",
+"ms": 607.9171000001224
+},
+"1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 543.4206999998423
+},
+"1/2000 in UK have abnormal PrP positivity.": {
+"action": "bm25",
+"reason": "Exact numbers and technical term PrP positivity",
+"ms": 468.52420000004713
+},
+"5% of perinatal mortality is due to low birth weight.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 434.68209999991814
+},
+"A deficiency of vitamin B12 increases blood levels of homocysteine.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 460.7919000000038
+},
+"A high microerythrocyte count raises vulnerability to severe anemia in homozygous alpha (+)- thalassemia trait subjects.": {
+"action": "dense",
+"reason": "Question contains paraphrased medical concept and terminology",
+"ms": 461.5982999998778
+},
+"A total of 1,000 people in the UK are asymptomatic carriers of vCJD infection.": {
+"action": "bm25",
+"reason": "Exact numbers and technical term vCJD infection specified",
+"ms": 549.0368999999191
+},
+"ADAR1 binds to Dicer to cleave pre-miRNA.": {
+"action": "bm25",
+"reason": "Exact names and technical terms used in the question.",
+"ms": 500.7884000001468
+},
+"AIRE is expressed in some skin tumors.": {
+"action": "bm25",
+"reason": "Exact name 'AIRE' suggests keyword search is best",
+"ms": 518.7546999995902
+},
+"ALDH1 expression is associated with better breast cancer outcomes.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 451.16109999980836
+},
+"ALDH1 expression is associated with poorer prognosis in breast cancer.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 433.8340999997854
+},
+"AMP-activated protein kinase (AMPK) activation increases inflammation-related fibrosis in the lungs.": {
+"action": "dense",
+"reason": "paraphrased question with technical terms",
+"ms": 461.40639999975974
+},
+"APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation causing GABA neuron degeneration.": {
+"action": "dense",
+"reason": "Question contains complex concepts and paraphrased wording",
+"ms": 471.7902000002141
+},
+"APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation, delaying GABA neuron degeneration.": {
+"action": "dense",
+"reason": "Technical terms and specific biological processes require semantic search",
+"ms": 457.8307000001587
+},
+"Activation of PPM1D suppresses p53 function.": {
+"action": "bm25",
+"reason": "Exact names and technical terms present in the question.",
+"ms": 498.5086000001502
+},
+"Activator-inhibitor pairs are provided dorsally by Admpchordin.": {
+"action": "bm25",
+"reason": "Exact technical term and identifier in question",
+"ms": 437.7281000001858
+},
+"Active H. pylori urease has a polymeric structure that compromises two subunits, UreA and UreB.": {
+"action": "bm25",
+"reason": "Exact names and identifiers mentioned in the question.",
+"ms": 477.92759999992995
+},
+"Albendazole is used to treat lymphatic filariasis.": {
+"action": "bm25",
+"reason": "Exact name of medication and disease mentioned",
+"ms": 444.2106000001331
+},
+"Alizarin forms hydrogen bonds with residues involved in PGAM1 substrate binding.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 544.7414000000208
+},
+"All hematopoietic stem cells segregate their chromosomes randomly.": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 470.5840999999964
+},
+"Angiotensin converting enzyme inhibitors are associated with increased risk for functional renal insufficiency.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 543.7585999998191
+},
+"Anthrax spores can be disposed of easily after they are dispersed.": {
+"action": "bm25",
+"reason": "Exact technical term 'anthrax spores' requires keyword search",
+"ms": 608.6446999997861
+},
+"Antibiotic induced alterations in the gut microbiome reduce resistance against Clostridium difficile": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 590.9953000000314
+},
+"Antiretroviral therapy reduces rates of tuberculosis across a broad range of CD4 strata.": {
+"action": "dense",
+"reason": "Conceptual question with varied wording",
+"ms": 446.253500000239
+},
+"Arginine 90 in p150n is important for interaction with EB1.": {
+"action": "bm25",
+"reason": "Exact names and identifiers mentioned in the question.",
+"ms": 531.019699999888
+},
+"Arterioles have a larger lumen diameter than venules.": {
+"action": "bm25",
+"reason": "Exact names and technical terms used in the question",
+"ms": 509.5765000000938
+},
+"Articles published in open access format are less likely to be cited than traditional journals.": {
+"action": "dense",
+"reason": "Question contains paraphrased concept, not exact keywords",
+"ms": 509.75590000007287
+},
+"Articles published in open access format are more likely to be cited than traditional journals.": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 495.70619999985865
+},
+"Aspirin inhibits the production of PGE2.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 483.741199999713
+},
+"Assembly of invadopodia is triggered by focal generation of phosphatidylinositol-3,4-biphosphate and the activation of the nonreceptor tyrosine kinase Src.": {
+"action": "bm25",
+"reason": "Exact technical terms and identifiers mentioned",
+"ms": 457.32479999969655
+},
+"Asymptomatic visual impairment screening in elderly populations does not lead to improved vision.": {
+"action": "dense",
+"reason": "Question contains paraphrased and conceptual wording",
+"ms": 476.6001999996661
+},
+"Auditory entrainment is strengthened when people see congruent visual and auditory information.": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 477.0360000002256
+},
+"Autologous transplantation of mesenchymal stem cells causes a higher rate of opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 586.2179000000651
+},
+"Autologous transplantation of mesenchymal stem cells causes fewer opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.": {
+"action": "dense",
+"reason": "Question contains complex medical terminology and concepts",
+"ms": 460.9323999998196
+},
+"Autologous transplantation of mesenchymal stem cells has lower rates of rejection than induction therapy with anti-interleukin-2 receptor antibodies.": {
+"action": "dense",
+"reason": "Question contains complex medical terminology and concepts",
+"ms": 447.6869000000079
+},
+"Autophagy declines in aged organisms.": {
+"action": "dense",
+"reason": "Conceptual question with paraphrased wording",
+"ms": 475.1845000000685
+},
+"Bariatric surgery has a positive impact on mental health.": {
+"action": "dense",
+"reason": "Question contains paraphrased concept, not exact keywords",
+"ms": 544.6886999998242
+},
+"Basophils counteract disease development in patients with systemic lupus erythematosus (SLE).": {
+"action": "dense",
+"reason": "paraphrased question with medical terminology",
+"ms": 478.28130000016245
+},
+"Birth-weight is positively associated with breast cancer.": {
+"action": "dense",
+"reason": "Question contains paraphrased concept, not exact keywords",
+"ms": 522.3270000001321
+},
+"Blocking the interaction between TDP-43 and respiratory complex I proteins ND3 and ND6 leads to increased TDP-43-induced neuronal loss.": {
+"action": "bm25",
+"reason": "Exact names of proteins and complexes mentioned",
+"ms": 471.4024999998401
+},
+"Bone marrow cells contribute to adult macrophage compartments.": {
+"action": "dense",
+"reason": "Conceptual question with paraphrased wording",
+"ms": 478.0516999999236
+},
+"Breast cancer development is determined exclusively by genetic factors.": {
+"action": "dense",
+"reason": "Question contains paraphrased and conceptual wording",
+"ms": 470.60989999999947
+},
+"CCL19 is absent within dLNs.": {
+"action": "bm25",
+"reason": "Exact identifier and technical term in question",
+"ms": 469.5959999999104
+},
+"CHEK2 is not associated with breast cancer.": {
+"action": "bm25",
+"reason": "Exact gene name and cancer type specified",
+"ms": 468.39490000002115
+},
+"CR is associated with higher methylation age.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 471.09790000013163
+},
+"CRP is not predictive of postoperative mortality following Coronary Artery Bypass Graft (CABG) surgery.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 478.90150000012
+},
+"CX3CR1 on the Th2 cells impairs T cell survival": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 484.1544000000795
+},
+"CX3CR1 on the Th2 cells promotes T cell survival": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 477.53130000000965
+},
+"CX3CR1 on the Th2 cells promotes airway inflammation.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 433.8260999998056
+},
+"CX3CR1 on the Th2 cells suppresses airway inflammation.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 430.786999999782
+},
+"Carriers of the alcohol aldehyde dehydrogenase deficiency mutation drink less that non-carries.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 435.21800000007715
+},
+"Cataract and trachoma are the primary cause of blindness in Southern Sudan.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 431.1585999998897
+},
+"Cell autonomous sex determination in somatic cells does not occur in Galliformes.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 511.9214999999713
+},
+"Cell autonomous sex determination in somatic cells occurs in Passeriformes.": {
+"action": "dense",
+"reason": "Conceptual question with technical terms and species name",
+"ms": 450.75720000022557
+},
+"Cells lacking clpC have a defect in sporulation efficiency in Bacillus subtilis.": {
+"action": "bm25",
+"reason": "Exact names and identifiers mentioned in the question",
+"ms": 472.16290000005756
+},
+"Cells undergoing methionine restriction may activate miRNAs.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 440.4274999997142
+},
+"Cellular aging closely links to an older appearance.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 469.0803000003143
+},
+"Chenodeosycholic acid treatment increases whole-body energy expenditure.": {
+"action": "dense",
+"reason": "paraphrased question with technical term",
+"ms": 493.1000000001404
+},
+"Chenodeosycholic acid treatment reduces whole-body energy expenditure.": {
+"action": "bm25",
+"reason": "Exact chemical name and technical term present in question",
+"ms": 521.1402999998427
+},
+"Chronic aerobic exercise alters endothelial function, improving vasodilating mechanisms mediated by NO.": {
+"action": "dense",
+"reason": "paraphrased technical question with conceptual wording",
+"ms": 491.85609999994995
+},
+"Cold exposure increases BAT recruitment.": {
+"action": "bm25",
+"reason": "Exact technical term 'BAT' and concept 'recruitment'",
+"ms": 572.9031000000759
+},
+"Cold exposure reduces BAT recruitment.": {
+"action": "bm25",
+"reason": "Exact technical term 'BAT' and concept 'recruitment'",
+"ms": 615.6648999999561
+},
+"Combination nicotine replacement therapies with varenicline or bupropion lead to significantly higher long-term abstinence rates at 52 weeks than varenicline monotherapy.": {
+"action": "bm25",
+"reason": "Exact names of medications and treatment protocols mentioned",
+"ms": 516.5637000000061
+},
+"Combining phosphatidylinositide 3-kinase and MEK 1/2 inhibitors is effective at treating KRAS mutant tumors.": {
+"action": "dense",
+"reason": "Question contains conceptual and technical terms requiring semantic search",
+"ms": 459.5005000001038
+},
+"Commelina yellow mottle virus' (ComYMV) genome consists of 7489 baise pairs.": {
+"action": "bm25",
+"reason": "Exact virus name and specific genome size mentioned",
+"ms": 463.79899999965346
+},
+"Crossover hot spots are not found within gene promoters in Saccharomyces cerevisiae.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 440.66120000024966
+},
+"Crosstalk between dendritic cells (DCs) and innate lymphoid cells (ILCs) is important in the regulation of intestinal homeostasis.": {
+"action": "dense",
+"reason": "Conceptual question with paraphrased wording",
+"ms": 435.6754999998884
+},
+"Cytochrome c is released from the mitochondrial intermembrane space to cytosol during apoptosis.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 515.1310000001104
+},
+"Cytosolic proteins bind to iron-responsive elements on mRNAs coding for DMT1. Cytosolic proteins bind to iron-responsive elements on mRNAs coding for proteins involved in iron uptake.": {
+"action": "bm25",
+"reason": "Exact names and identifiers mentioned in the question",
+"ms": 458.359499999915
+},
+"DMRT1 is a sex-determining gene that is epigenetically regulated by the MHM region.": {
+"action": "bm25",
+"reason": "Exact gene and region names indicate keyword search suitability",
+"ms": 503.7459000000126
+},
+"De novo assembly of sequence data has more specific contigs than unassembled sequence data.": {
+"action": "bm25",
+"reason": "Exact technical terms and specific assembly process mentioned",
+"ms": 476.9523999998455
+},
+"Deamination of cytidine to uridine on the minus strand of viral DNA results in catastrophic G-to-A mutations in the viral genome.": {
+"action": "dense",
+"reason": "Question contains complex biological concepts and paraphrased wording",
+"ms": 513.5918999999376
+},
+"Deleting Raptor reduces G-CSF levels.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 468.5678000000735
+},
+"Deletion of \u03b1v\u03b28 does not result in a spontaneous inflammatory phenotype.": {
+"action": "bm25",
+"reason": "Exact technical term \u03b1v\u03b28 requires keyword search",
+"ms": 496.05109999993147
+},
+"Dexamethasone decreases risk of postoperative bleeding.": {
+"action": "bm25",
+"reason": "Exact medical term and specific effect mentioned",
+"ms": 420.07550000016636
+},
+"Diabetic patients with acute coronary syndrome experience increased short-term and long-term risk for bleeding events.": {
+"action": "dense",
+"reason": "Question contains paraphrased medical concept and terminology",
+"ms": 499.8639999998886
+},
+"Discrimination between the initiator and elongation tRNAs depends on the translation initiation factor IF3.": {
+"action": "bm25",
+"reason": "Exact technical terms and factor names mentioned",
+"ms": 436.7522000002282
+},
+"Downregulation and mislocalization of Scribble prevents cell transformation and mammary tumorigenesis.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 391.4775000002919
+},
+"During the primary early antibody response activated B cells migrate toward the inner-and outer paracortical areas where oxysterol accumulation is generated by stromal cells.": {
+"action": "dense",
+"reason": "paraphrased technical question with specific biological terms",
+"ms": 432.31809999997495
+},
+"Enhanced early production of inflammatory chemokines improves viral control in the lung.": {
+"action": "dense",
+"reason": "Conceptual question with paraphrased wording",
+"ms": 391.5953000000627
+},
+"Epidemiological disease burden from noncommunicable diseases is more prevalent in low economic settings.": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.0750000000007
+},
+"Epigenetic modulating agents (EMAs) modulate antitumor immune response in a cancer model system.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 428.37169999984326
+},
+"Errors in peripheral IV drug administration are most common during bolus administration and multiple-step medicine preparations.": {
+"action": "dense",
+"reason": "Question contains paraphrased technical concept",
+"ms": 410.7434999996258
+},
+"Ethanol stress decreases the expression of IBP in bacteria.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 466.0191000002669
+},
+"Exposure to fine particulate air pollution is relate to anxiety prevalence.": {
+"action": "dense",
+"reason": "Conceptual question with paraphrased wording",
+"ms": 390.55039999993824
+},
+"Febrile seizures increase the threshold for development of epilepsy.": {
+"action": "dense",
+"reason": "Question contains conceptual and paraphrased wording",
+"ms": 391.6167000002133
+},
+"Febrile seizures reduce the threshold for development of epilepsy.": {
+"action": "dense",
+"reason": "Question contains conceptual and paraphrased wording",
+"ms": 390.9793000002537
+},
+"Female carriers of the Apolipoprotein E4 (APOE4) allele have increased risk for dementia.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 391.9597999997677
+},
+"Flexible molecules experience greater steric hindrance in the tumor microenviroment than rigid molecules.": {
+"action": "dense",
+"reason": "Conceptual question with paraphrased wording",
+"ms": 422.3529000000781
+},
+"FoxO3a activation in neuronal death is mediated by reactive oxygen species (ROS).": {
+"action": "bm25",
+"reason": "Exact names and technical terms present in the question.",
+"ms": 455.26209999979983
+},
+"Free histones are degraded by a Rad53-dependent mechanism once DNA has been replicated.": {
+"action": "bm25",
+"reason": "Exact technical term 'Rad53-dependent mechanism' suggests keyword search",
+"ms": 524.5472999999947
+},
+"Functional consequences of genomic alterations due to Myelodysplastic syndrome (MDS) are poorly understood due to the lack of an animal model.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 413.1050000000869
+},
+"Fz/PCP-dependent Pk localizes to the anterior membrane of neuroectoderm cells during zebrafish neuralation": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question suggest keyword search is best",
+"ms": 468.41689999973823
+},
+"Fz/PCP-dependent Pk localizes to the anterior membrane of notochord cells during zebrafish neuralation.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question.",
+"ms": 410.0543999998081
+},
+"GATA-3 is important for hematopoietic stem cell (HSC) function.": {
+"action": "bm25",
+"reason": "Exact gene name and technical term used in question",
+"ms": 428.40320000004795
+},
+"Gene expression does not vary appreciably across genetically identical cells.": {
+"action": "dense",
+"reason": "Conceptual question with technical terms, requires semantic understanding",
+"ms": 428.43360000006214
+},
+"Glycolysis is one of the primary glycometabolic pathways in cells.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 394.869799999924
+},
+"Golli-deficient T-cells prefer to differentiate into an anergic phenotype in the adaptive immune response when there are increased levels of Ca2+ in the cytosol.": {
+"action": "dense",
+"reason": "Conceptual question with technical terms and paraphrased wording",
+"ms": 486.5489999997408
+},
+"HNF4A mutations can cause diabetes in mutant carriers by the age of 14 years": {
+"action": "bm25",
+"reason": "Exact gene name and medical condition mentioned",
+"ms": 391.78039999978864
+},
+"Headaches are not correlated with cognitive impairment.": {
+"action": "dense",
+"reason": "Question contains paraphrased concept, not exact keywords",
+"ms": 428.7749000000076
+},
+"Healthcare delivery efficiency in crowded delivery centers is impaired by improving structural, logistical, and interpersonal elements.": {
+"action": "dense",
+"reason": "Conceptual question with paraphrased wording",
+"ms": 418.76159999992524
+},
+"Helminths interfere with immune system control of macrophages activated by IL-4 favor Mycobacterium tuberculosis replication.": {
+"action": "dense",
+"reason": "Conceptual question with technical terms and biological processes",
+"ms": 418.1826999997611
+},
+"Hematopoietic Stem Cell purification reaches purity rate of up to 50%.": {
+"action": "bm25",
+"reason": "Exact technical term and specific percentage mentioned",
+"ms": 391.43900000044596
+},
+"High cardiopulmonary fitness causes increased mortality rate.": {
+"action": "dense",
+"reason": "Question contains paraphrased concept, not exact keywords",
+"ms": 428.2637999999679
+},
+"High dietary calcium intakes are unnecessary for prevention of secondary hyperparathyroidism in subjects with 25(OH)D levels above 75 nmol/liter.": {
+"action": "dense",
+"reason": "Question contains complex medical terminology and concepts",
+"ms": 373.5906000001705
+},
+"High levels of CRP reduces the risk of exacerbations in chronic obstructive pulmonary disease (COPD).": {
+"action": "dense",
+"reason": "paraphrased medical concept question",
+"ms": 374.69599999985803
+},
+"High levels of copeptin decrease risk of diabetes.": {
+"action": "dense",
+"reason": "Question contains paraphrased concept, not exact keyword",
+"ms": 487.8982000000178
+},
+"High-sensitivity cardiac troponin T (HSCT-T) dosage may not be diagnostic if the onset of symptoms occurs less than 3 hours before acute myocardial injury (AMI).": {
+"action": "dense",
+"reason": "Question contains conceptual and technical terms requiring semantic search",
+"ms": 525.9467999999288
+},
+"Histone demethylase recruitment and a transient decrease in histone methylation is necessary for ligand-dependent induction of transcription by nuclear receptors.": {
+"action": "dense",
+"reason": "Technical terms and complex concepts require semantic search",
+"ms": 420.1748000000407
+},
+"Homozygous deletion of murine Sbds gene from osterix-expressing mesenchymal stem and progenitor cells (MPCs) prevents oxidative stress.": {
+"action": "dense",
+"reason": "Technical term and specific biological context require semantic search",
+"ms": 426.3824000004206
+},
+"Human T-lymphotropic virus type-I-associated myelopathy / tropical spastic paraparesis (HAM/TSP) patients produce Immunoglobulin G (IgG) antibodies which cross-react with an immunodominant epitope in Tax.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 526.3308000003235
+},
+"Hyperfibrinogenemia decreases rates of femoropopliteal bypass thrombosis.": {
+"action": "bm25",
+"reason": "Exact medical term and condition mentioned",
+"ms": 415.0857999998152
+},
+"Hyperfibrinogenemia increases rates of femoropopliteal bypass thrombosis.": {
+"action": "bm25",
+"reason": "Exact medical term and condition mentioned",
+"ms": 418.9154000000599
+},
+"Hypertension is frequently observed in type 1 diabetes patients.": {
+"action": "dense",
+"reason": "paraphrased medical concept question",
+"ms": 426.37109999986933
+},
+"Hypocretin neurones induce panicprone state in rats.": {
+"action": "dense",
+"reason": "paraphrased question with technical terms",
+"ms": 409.0483999998469
+},
+"Hypoglycemia increases the risk of dementia.": {
+"action": "dense",
+"reason": "Question contains paraphrased concept, not exact keywords",
+"ms": 429.48770000020886
+},
+"Hypothalamic glutamate neurotransmission is crucial to energy balance.": {
+"action": "dense",
+"reason": "Conceptual question with paraphrased wording",
+"ms": 391.5413999998236
+},
+"IFIT1 restricts viral replication by sequestrating mis-capped viral RNAs.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 466.29429999984495
+},
+"IRG1 has antiviral effects against neurotropic viruses.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 391.21099999965736
+},
+"ITAM phosphorylation prevents the transfer of the T cell receptor (TCR) signal from the echo-domain to the cytoplasmic tail of the T cell receptor (TCR).": {
+"action": "dense",
+"reason": "paraphrased technical question with conceptual wording",
+"ms": 412.5669000000016
+},
+"IgA plasma cells that are specific for transglutaminase 2 accumulate in the duodenal mucosa on commencement of a gluten-free diet.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 506.91079999978683
+},
+"Immune complex triggered cell death leads to extracellular release of neutrophil protein HMGB1.": {
+"action": "dense",
+"reason": "Conceptual question with technical terms and biological process",
+"ms": 411.3093000000845
+},
+"Immune responses result in the development of inflammatory Th17 cells and anti-inflammatory iTregs.": {
+"action": "dense",
+"reason": "Conceptual question with technical terms and cell types",
+"ms": 410.8590999999251
+},
+"In adult tissue, most T cells are memory T cells.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 444.72730000006777
+},
+"In domesticated populations of Saccharomyces cerevisiae, whole chromosome aneuploidy is very uncommon.": {
+"action": "bm25",
+"reason": "Exact species name and technical term used",
+"ms": 394.0502000000379
+},
+"In mice, P. chabaudi parasites are able to proliferate faster early in infection when inoculated at lower numbers than when inoculated at high numbers.": {
+"action": "dense",
+"reason": "parasite proliferation rate varies with inoculum size",
+"ms": 432.84629999971
+},
+"In mouse models, the loss of CSF1R facilitates MOZ-TIF2-induced leuekmogenesis.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 411.90050000022893
+},
+"In transgenic mice harboring green florescent protein under the control of the Sox2 promoter, less than ten percent of the cells with green florescent colocalize with cell proliferation markers.": {
+"action": "bm25",
+"reason": "Exact names and technical terms require keyword search",
+"ms": 414.6869000001061
+},
+"In young and middle-aged adults, current or remote uses of ADHD medications do not increase the risk of serious cardiovascular events.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 467.81730000020616
+},
+"Incidence of heart failure decreased by 10% in women since 1979.": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language terms",
+"ms": 398.36520000017117
+},
+"Incidence rates of cervical cancer have decreased.": {
+"action": "dense",
+"reason": "Question contains general information and conceptual wording",
+"ms": 456.9191000000501
+},
+"Incidence rates of cervical cancer have increased due to nationwide screening programs based primarily on cytology to detect uterine cervical cancer.": {
+"action": "dense",
+"reason": "Question contains paraphrased and conceptual wording",
+"ms": 457.99099999976534
+},
+"Increased microtubule acetylation repairs LRRK2 Roc-COR domain mutation induced locomotor deficits.": {
+"action": "bm25",
+"reason": "Exact names and technical terms present in the question.",
+"ms": 512.3755999998139
+},
+"Increased vessel density along with a reduction in fibrosis decreases the efficacy of chemotherapy treatments.": {
+"action": "dense",
+"reason": "Conceptual question with paraphrased wording and technical terms",
+"ms": 504.5591999996759
+},
+"Individuals with low serum vitamin D concentrations have increased risk of multiple sclerosis.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 451.3206999999966
+},
+"Infection of human T-cell lymphotropic virus type 1 is most frequent in individuals of African origin.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 454.2109999997592
+},
+"Inositol lipid 3-phosphatase PTEN converts Ptdlns(3,4)P 2 into phosphatidylinositol 4-phosphate.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 448.28770000003715
+},
+"Input from  mental and physical health care professionals is effective at decreasing homelessness.": {
+"action": "dense",
+"reason": "Question contains paraphrased concept of healthcare impact on homelessness",
+"ms": 528.4510999999839
+},
+"Insomnia can be effectively treated with cognitive behavioral therapy.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 453.9159999999356
+},
+"Insulin increases risk of severe kidney failure.": {
+"action": "dense",
+"reason": "Question contains paraphrased concept, not exact keyword",
+"ms": 512.0090999998865
+},
+"Integrating classroom-based collaborative learning with Web-based collaborative learning leads to subpar class performance": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 457.77300000008836
+},
+"Ivermectin is used to treat lymphatic filariasis.": {
+"action": "bm25",
+"reason": "Exact name and disease mentioned in the question",
+"ms": 462.75040000000445
+},
+"Ivermectin is used to treat onchocerciasis.": {
+"action": "bm25",
+"reason": "Exact name and disease mentioned in the question",
+"ms": 464.1785000003438
+},
+"LDL cholesterol has no involvement in the development of cardiovascular disease.": {
+"action": "dense",
+"reason": "Question contains conceptual and paraphrased wording",
+"ms": 443.5954999999012
+},
+"Lack of clpC does not affect sporulation efficiency in Bacillus subtilis cells.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 442.4192999999832
+},
+"Less than 10% of the gabonese children with Schimmelpenning-Feuerstein-Mims syndrome (SFM) had a plasma lactate of more than 5mmol/L.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 448.6599000001661
+},
+"Leukemia associated Rho guanine nucleotide-exchange factor represses RhoA in response to SRC activation.": {
+"action": "bm25",
+"reason": "Exact names and technical terms present in the question.",
+"ms": 523.8221999998132
+},
+"Leuko-increased blood increases infectious complications in red blood cell transfusion.": {
+"action": "dense",
+"reason": "Question contains paraphrased wording and conceptual query",
+"ms": 470.4879000000801
+},
+"Leuko-reduced blood reduces infectious complications in red blood cell transfusion.": {
+"action": "dense",
+"reason": "paraphrased medical concept search",
+"ms": 423.33000000007814
+},
+"Localization of PIN1 in the Arabidopsis embryo does not require VPS9a": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 446.37879999982033
+},
+"Localization of PIN1 in the roots of Arabidopsis does not require VPS9a": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 439.50760000006994
+},
+"Low expression of miR7a does represses target genes and exerts a biological function in ovaries.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 441.6391999998268
+},
+"Low expression of miR7a exerts a biological function in testis.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 448.1086000000687
+},
+"Low nucleosome occupancy correlates with low methylation levels across species.": {
+"action": "dense",
+"reason": "Conceptual question with paraphrased wording, not exact keyword search",
+"ms": 552.1556999997301
+},
+"Lupus-prone mice infected with curliproducing bacteria have higher autoantibody titers compared to controls.": {
+"action": "bm25",
+"reason": "Exact names and identifiers present in the question.",
+"ms": 487.9473999999391
+},
+"Ly49Q directs the organization of neutrophil migration to inflammation sites by regulating membrane raft functions.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 533.8326999999481
+},
+"Ly6C hi monocytes have a lower inflammatory capacity compared to their Ly6C lo counterparts.": {
+"action": "dense",
+"reason": "Question contains paraphrased and conceptual wording",
+"ms": 440.47169999976177
+},
+"Ly6C hi monocytes have a lower inflammatory capacity than Ly6C lo monocytes.": {
+"action": "dense",
+"reason": "Question contains paraphrased and conceptual wording",
+"ms": 440.34770000007484
+},
+"Lymphadenopathy is observed in knockin mouse lacking the SHP-2 MAPK pathway.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 530.6057999996483
+},
+"Macrolides have no protective effect against myocardial infarction.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 530.3133000002163
+},
+"Macrolides protect against myocardial infarction.": {
+"action": "dense",
+"reason": "Question contains paraphrased concept and natural language",
+"ms": 462.6797999999326
+},
+"Macropinocytosis contributes to a cell's supply of amino acids via the intracellular uptake of protein.": {
+"action": "dense",
+"reason": "Conceptual question with technical terms and biological process",
+"ms": 470.65470000006826
+},
+"Many proteins in human cells can be post-translationally modified at lysine residues via acetylation.": {
+"action": "dense",
+"reason": "Conceptual question about post-translational modification in human cells",
+"ms": 532.4860999999146
+},
+"Mathematical models predict that using Artemisinin-based combination therapy over nongametocytocidal drugs have a dramatic impact in reducing malaria transmission.": {
+"action": "dense",
+"reason": "paraphrased question with technical terms",
+"ms": 443.85390000024927
+},
+"Mercaptopurine is anabolized into the inactive methylmercaptopurine by thiopurine methyltrasnferase (TPMT).": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 532.1030999998584
+},
+"Metastatic colorectal cancer treated with a single agent fluoropyrimidines resulted in reduced efficacy and lower quality of life when compared with oxaliplatin-based chemotherapy in elderly patients.": {
+"action": "dense",
+"reason": "Question contains paraphrased and conceptual wording",
+"ms": 446.19950000014796
+},
+"Mice defective for deoxyribonucleic acid (DNA) polymerase I (polI) reveal increased sensitivity to ionizing radiation (IR).": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 445.32159999971554
+},
+"Mice that lack Interferon-\u03b3 or its receptor exhibit high resistance to experimental autoimmune myocarditis.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 528.6334000002171
+},
+"Mice without IFN-\u03b3 or its receptor are resistant to EAM induced with \u03b1-MyHC/CFA.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 423.6647999996421
+},
+"MicroRNA is involved in the regulation of Neural Stem Cell (NSC) differentiation and proliferation dynamic homeostasis": {
+"action": "dense",
+"reason": "Conceptual question with paraphrased wording and technical terms",
+"ms": 510.8457000001181
+},
+"Microarray results from culture-amplified mixtures of serotypes correlate poorly with microarray results from uncultured mixtures.": {
+"action": "dense",
+"reason": "paraphrased technical question requires semantic understanding",
+"ms": 463.6792000001151
+},
+"Mitochondria are uninvolved in apoptosis.": {
+"action": "dense",
+"reason": "Conceptual question with paraphrased wording",
+"ms": 440.5286999999589
+},
+"Modifying the epigenome in the brain affects the normal human aging process by affecting certain genes related to neurogenesis.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 444.3670000000566
+},
+"Monoclonal antibody targeting of N-cadherin inhibits metastasis.": {
+"action": "dense",
+"reason": "Conceptual question with technical terms and abstract concept",
+"ms": 467.05249999968146
+},
+"Most termination events in Okazaki fragments are sequence specific.": {
+"action": "bm25",
+"reason": "Exact technical term 'Okazaki fragments' used in question",
+"ms": 570.3053000002001
+},
+"Mutant mice lacking SVCT2 have greatly increased ascorbic acid levels in both brain and adrenals.": {
+"action": "bm25",
+"reason": "Exact names and identifiers mentioned in the question.",
+"ms": 491.489300000012
+},
+"Mutations in G-Beta protein GNB2 are present in many cancers, resulting in loss of interaction with G-alpha subunits and concomitant activation of AKT pathway.": {
+"action": "dense",
+"reason": "Technical terms and complex biological concepts require semantic search",
+"ms": 468.9968000002409
+},
+"N-terminal cleavage increases success identifying transcription start sites.": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 445.38320000037857
+},
+"N-terminal cleavage reduces success identifying transcription start sites.": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 449.8905999998897
+},
+"N348I mutations cause resistance to zidovudine (AZT).": {
+"action": "bm25",
+"reason": "Exact mutation and drug name specified",
+"ms": 442.42149999990943
+},
+"NF2 (Merlin) causes phosphorylation and subsequent cytoplasmic sequestration of YAP in Drosophila by activating LATS1/2 kinases.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 534.4752000000881
+},
+"NF2 (Merlin) prevents phosphorylation and subsequent cytoplasmic sequestration of YAP in Drosophila.": {
+"action": "bm25",
+"reason": "Exact names and identifiers mentioned in the question.",
+"ms": 491.5829000001395
+},
+"NFAT4 activation requires IP3R-mediated Ca2+ mobilization.": {
+"action": "bm25",
+"reason": "Exact technical term and specific molecular process mentioned.",
+"ms": 491.42180000035296
+},
+"NOX2-independent pathways can generate peroxynitrite by reacting with nitrogen intermediates.": {
+"action": "dense",
+"reason": "paraphrased question with technical terms",
+"ms": 444.9547999997776
+},
+"NR5A2 is important in development of endometrial tissues.": {
+"action": "bm25",
+"reason": "Exact gene name and technical term used in question",
+"ms": 485.41119999981674
+},
+"Nanoparticles can be targeted against specific cell types by incorporating aptamers into lipid nanoparticles.": {
+"action": "dense",
+"reason": "Conceptual question with technical terms and abstract concept",
+"ms": 481.80360000014844
+},
+"Neutrophil extracellular traps (NETs) are released by ANCA-stimulated neutrophils.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question.",
+"ms": 467.9580000001806
+},
+"New drugs for tuberculosis often do not penetrate the necrotic portion of a tuberculosis lesion in high concentrations.": {
+"action": "dense",
+"reason": "Conceptual question about tuberculosis treatment and drug penetration",
+"ms": 464.8176999999123
+},
+"Non-invasive ventilation use should be decreased if there is inadequate response to conventional treatment.": {
+"action": "bm25",
+"reason": "Exact keywords and technical terms used in the question",
+"ms": 486.0983999997188
+},
+"Normal expression of RUNX1 has tumor-promoting effects.": {
+"action": "dense",
+"reason": "Question contains paraphrased concept of RUNX1 gene function",
+"ms": 530.8829999999034
+},
+"Obesity decreases life quality.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 444.796000000224
+},
+"Obesity is determined solely by environmental factors.": {
+"action": "dense",
+"reason": "Question contains paraphrased concept, not exact keywords",
+"ms": 492.95359999996435
+},
+"Occupancy of ribosomes by IncRNAs do not make functional peptides.": {
+"action": "bm25",
+"reason": "Exact technical term 'IncRNAs' and 'ribosomes' used in question",
+"ms": 647.932999999739
+},
+"Occupancy of ribosomes by IncRNAs mirror 5 0-UTRs": {
+"action": "bm25",
+"reason": "Exact technical term and identifier mentioned",
+"ms": 423.9471999999296
+},
+"Omnivores produce less trimethylamine N-oxide from dietary I-carnitine than vegetarians.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 447.16690000041126
+},
+"Only a minority of cells survive development after differentiation into stress-resistant spores.": {
+"action": "bm25",
+"reason": "Exact technical term 'stress-resistant spores'",
+"ms": 489.5616999997401
+},
+"PD-1 triggering on monocytes reduces IL-10 production by monocytes.": {
+"action": "bm25",
+"reason": "Exact technical term PD-1 and specific biological process mentioned",
+"ms": 531.4434000001711
+},
+"PDPN promotes efficient motility along stromal surfaces by activating the C-type lectin receptor to rearrange the actin cytoskeleton in dendritic cells.": {
+"action": "dense",
+"reason": "Conceptual question with technical terms and complex wording",
+"ms": 466.32050000016534
+},
+"PGE 2 promotes intestinal tumor growth by altering the expression of tumor suppressing and DNA repair genes.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 442.32049999982337
+},
+"PKG-la plays an essential role in expression of pain hypersensitivity in PGK-la knockout mice.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question.",
+"ms": 465.36809999997786
+},
+"PPAR-RXRs are inhibited by PPAR ligands.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question.",
+"ms": 475.005499999952
+},
+"PPAR-RXRs can be activated by PPAR ligands.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 450.5521000000954
+},
+"Participating in six months of physical activity improves cognitive functioning.": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 451.1231999999836
+},
+"Patients in stable partnerships have a faster progression from HIV to AIDS.": {
+"action": "dense",
+"reason": "Question contains paraphrased concept of HIV progression",
+"ms": 477.37969999980123
+},
+"Peroxynitrite is required for nitration of TCR/CD8.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 537.4750999999378
+},
+"Pleiotropic coupling of GLP-1R to intracellular effectors promotes distinct profiles of cellular signaling.": {
+"action": "dense",
+"reason": "paraphrased technical question with conceptual wording",
+"ms": 465.5216000001019
+},
+"Podocytes are motile and migrate in the presence of injury.": {
+"action": "dense",
+"reason": "Question contains conceptual and technical terms requiring semantic search",
+"ms": 463.4799999998904
+},
+"Polymeal nutrition reduces cardiovascular mortality.": {
+"action": "dense",
+"reason": "Question contains paraphrased concept of Polymeal diet",
+"ms": 517.6800999997795
+},
+"Pretreatment with the Arp2/3 inhibitor CK-666 affects lamelliopodia formation.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 530.4774000001089
+},
+"Primary cervical cancer screening with HPV detection has higher longitudinal sensitivity than conventional cytology to detect cervical intraepithelial neoplasia grade 2.": {
+"action": "dense",
+"reason": "paraphrased technical question with conceptual wording",
+"ms": 467.27149999969697
+},
+"Primary pro-inflammatory cytokines induce secondary pro- and anti-inflammatory mediators.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 441.104500000165
+},
+"Proteins synthesized at the growth cone are ubiquitinated at a higher rate than proteins from the cell body.": {
+"action": "bm25",
+"reason": "Technical term 'growth cone' and 'ubiquitinated' indicate specific knowledge",
+"ms": 638.5712000001149
+},
+"Pseudogene PTENP1 regulates the expression of PTEN by functioning as an miRNA decoy.": {
+"action": "bm25",
+"reason": "Exact names and identifiers mentioned in the question.",
+"ms": 486.8672000002334
+},
+"Pyridostatin destabilizes the G - quadruplex in the telomeric region.": {
+"action": "bm25",
+"reason": "Exact chemical name and technical term used",
+"ms": 461.95480000005773
+},
+"Radioiodine treatment of non-toxic multinodular goitre reduces thyroid volume.": {
+"action": "bm25",
+"reason": "Exact medical term and condition mentioned",
+"ms": 423.0536000000029
+},
+"Rapamycin decreases the concentration of triacylglycerols in fruit flies.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 526.39790000012
+},
+"Rapid phosphotransfer rates govern fidelity in two component systems": {
+"action": "bm25",
+"reason": "Exact technical term 'two component systems' specified",
+"ms": 482.8373999998803
+},
+"Rapid up-regulation and higher basal expression of interferon-induced genes increase survival of granule cell neurons that are infected by West Nile virus.": {
+"action": "bm25",
+"reason": "Exact names and identifiers present in the question.",
+"ms": 490.71719999983543
+},
+"Rapid up-regulation and higher basal expression of interferon-induced genes reduce survival of granule cell neurons that are infected by West Nile virus.": {
+"action": "bm25",
+"reason": "Exact names and identifiers present in the question.",
+"ms": 495.71659999992335
+},
+"Recurrent mutations occur frequently within CTCF anchor sites adjacent to oncogenes.": {
+"action": "dense",
+"reason": "paraphrased technical question with conceptual terms",
+"ms": 475.8183999997527
+},
+"Reduced responsiveness to interleukin-2 in regulatory T cells is associated with greater resistance to autoimmune diseases such as Type 1 Diabetes.": {
+"action": "dense",
+"reason": "Conceptual question with paraphrased wording and technical terms",
+"ms": 525.6516999997984
+},
+"Replacement of histone H2A with H2A.Z slows gene activation in yeasts by stabilizing +1 nucleosomes.": {
+"action": "bm25",
+"reason": "Technical term 'H2A.Z' and specific biological process mentioned",
+"ms": 587.4633000003087
+},
+"Ribosomopathies have a low degree of cell and tissue specific pathology.": {
+"action": "dense",
+"reason": "Conceptual question with paraphrased wording",
+"ms": 469.47680000039327
+},
+"S-nitrosylated GAPDH physiologically transnitrosylates histone deacetylases.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 550.0510000001668
+},
+"Sildenafil improves erectile function in men who experience sexual dysfunction as a result of the use of SSRI antidepressants.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 458.16859999968074
+},
+"Silencing of Bcl2 is important for the maintenance and progression of tumors.": {
+"action": "dense",
+"reason": "Conceptual question with technical terms and abstract concept",
+"ms": 483.8083999998162
+},
+"Smc5/6 engagment drives the activation of SUMO E3 ligase Mms21 by ATP-dependent remolding.": {
+"action": "bm25",
+"reason": "Exact technical term and specific molecular process mentioned",
+"ms": 482.1967000002587
+},
+"Statins decrease blood cholesterol.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 466.6946000002099
+},
+"Statins increase blood cholesterol.": {
+"action": "bm25",
+"reason": "Exact names and function are mentioned in the question.",
+"ms": 532.8509999999369
+},
+"Stroke patients with prior use of direct oral anticoagulants have a lower risk of in-hospital mortality than stroke patients with prior use of warfarin.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 550.4986000000827
+},
+"Subcutaneous fat depots undergo extensive browning processes after cold exposure.": {
+"action": "dense",
+"reason": "Technical term and concept-based question",
+"ms": 406.2616999999591
+},
+"Suboptimal nutrition is not predictive of chronic disease": {
+"action": "bm25",
+"reason": "Exact phrase match in question",
+"ms": 421.10939999975017
+},
+"Synaptic activity enhances local release of brain derived neurotrophic factor from postsynaptic dendrites.": {
+"action": "dense",
+"reason": "Conceptual question with technical terms and paraphrased wording",
+"ms": 510.1414000000659
+},
+"T regulatory cells (tTregs) lacking \u03b1v\u03b28 are more adept at suppressing pathogenic T-cell responses during active inflammation.": {
+"action": "dense",
+"reason": "paraphrased question with technical terms",
+"ms": 450.08439999992333
+},
+"TCR/CD3 microdomains are a required to induce the immunologic synapse to activate T cells.": {
+"action": "dense",
+"reason": "paraphrased technical question with conceptual wording",
+"ms": 469.78230000013355
+},
+"TNFAIP3 is a tumor suppressor in glioblastoma.": {
+"action": "bm25",
+"reason": "Exact gene name and medical terminology used",
+"ms": 442.0972999996593
+},
+"Taking 400mg of \u03b1-tocopheryl acetate helps to prevent prostate cancer.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 451.06810000015685
+},
+"Taxation of sugar-sweetened beverages had no effect on the incidence rate of type II diabetes in India.": {
+"action": "dense",
+"reason": "Question contains paraphrased wording and conceptual query",
+"ms": 477.82210000013947
+},
+"Teaching hospitals do not provide better care than non-teaching hospitals.": {
+"action": "dense",
+"reason": "Question contains conceptual and paraphrased wording",
+"ms": 444.07549999959883
+},
+"Tetraspanin-3 is a causative factor in the development of acute myelogenous leukemia": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 442.70879999976387
+},
+"The DdrB protein from Deinococcus radiodurans is an alternative SSB.": {
+"action": "bm25",
+"reason": "Exact protein name and species mentioned",
+"ms": 426.72840000022916
+},
+"The PPR MDA5 has two N-terminal CARD domains.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 448.85070000009364
+},
+"The PRR MDA5 has a central DExD/H RNA helices domain.": {
+"action": "bm25",
+"reason": "Exact name and technical term in question",
+"ms": 445.0592000002871
+},
+"The PRR MDA5 is a sensor of RNA virus infection.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question.",
+"ms": 461.46600000020044
+},
+"The US health care system can save up to $750 million if 7% of patients waiting for kidney transplants participate in the optimized national kidney paired donation program.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 448.6608000001979
+},
+"The YAP1 and TEAD complex tanslocates into the nucleus where it interacts with transcription factors and DNA-binding proteins that modulate target gene transcription.": {
+"action": "dense",
+"reason": "paraphrased technical question with complex wording",
+"ms": 471.9625999996424
+},
+"The amount of publicly available DNA data doubles every 10 years.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 444.1965999999411
+},
+"The arm density of TatAd complexes is due to structural rearrangements within Class1 TatAd complexes such as the 'charge zipper mechanism'.": {
+"action": "dense",
+"reason": "Technical term and structural concept involved",
+"ms": 406.382499999836
+},
+"The availability of safe places to study is effective at decreasing homelessness.": {
+"action": "dense",
+"reason": "Question contains conceptual wording, not exact names or identifiers",
+"ms": 498.8559999997051
+},
+"The availability of safe places to study is not effective at decreasing homelessness.": {
+"action": "dense",
+"reason": "Question contains conceptual and paraphrased wording",
+"ms": 446.5592999999899
+},
+"The benefits of colchicine were achieved with effective widespread use of secondary prevention strategies such as high-dose statins.": {
+"action": "bm25",
+"reason": "Exact names and technical terms mentioned",
+"ms": 425.49989999997706
+},
+"The binding orientation of the ML-SA1 activator at hTRPML2 is different from the binding orientation of the ML-SA1 activator at hTRPML1.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 449.20689999980823
+},
+"The center of the granuloma in an immune cell induces a pro-inflammatory immune response.": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 453.1338000001597
+},
+"The combination of H3K4me3 and H3K79me2 is found in quiescent hair follicle stem cells.": {
+"action": "dense",
+"reason": "paraphrased technical question with specific histone marks",
+"ms": 517.0938000001115
+},
+"The composition of myosin-II isoform switches from the polarizable B isoform to the more homogenous A isoform during hematopoietic differentiation.": {
+"action": "dense",
+"reason": "paraphrased technical question with conceptual terms",
+"ms": 470.9584000001996
+},
+"The deregulated and prolonged activation of monocytes has deleterious effects in inflammatory diseases.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 445.02630000033605
+},
+"The extracellular domain of TMEM27 is cleaved in human beta cells.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 447.32139999996434
+},
+"The genomic aberrations found in matasteses are very similar to those found in the primary tumor.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 449.1101000003255
+},
+"The locus rs647161 is associated with colorectal carcinoma.": {
+"action": "bm25",
+"reason": "Exact name and identifier in question",
+"ms": 425.74789999980567
+},
+"The loss of the TET protein functions may have dire biological consequences, such as myeloid cancers.": {
+"action": "dense",
+"reason": "Question contains paraphrased concept and natural language",
+"ms": 488.803100000041
+},
+"The minor G allele of FOXO3 is related to more severe symptoms of Crohn's Disease.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 468.5217000001103
+},
+"The myocardial lineage develops from cardiac progenitors of mesodermal origin.": {
+"action": "dense",
+"reason": "paraphrased technical question with conceptual wording",
+"ms": 469.83989999989717
+},
+"The one-child policy has been successful in lowering population growth.": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 443.69300000016665
+},
+"The relationship between a breast cancer patient's capacity to metabolize tamoxifen and treatment outcome is dependent on the patient's genetic make-up.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 450.60249999960433
+},
+"The repair of Cas9-induced double strand breaks in human DNA is error-prone.": {
+"action": "bm25",
+"reason": "Exact technical term 'Cas9-induced double strand breaks'",
+"ms": 530.5823000003329
+},
+"The risk of breast cancer among parous women increases with placental weight of pregnancies, and this association is strongest for premenopausal breast cancer.": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language terms",
+"ms": 430.3032000002531
+},
+"The risk of male prisoners harming themselves is ten times that of female prisoners.": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 451.75170000038634
+},
+"The severity of cardiac involvement in amyloidosis can be described by the degree of transmurality of late gadolinium enhancement in MRI.": {
+"action": "dense",
+"reason": "Technical term with specific medical context requires semantic search",
+"ms": 467.02470000036556
+},
+"The single flash-evoked ERG b-wave is generated by activity of ON-bipolar cells.": {
+"action": "dense",
+"reason": "Technical term with specific biological context",
+"ms": 399.60649999966336
+},
+"The sliding activity of kinesin-8 protein Kip3 promotes bipolar spindle assembly.": {
+"action": "bm25",
+"reason": "Exact protein name and technical term Kip3 mentioned",
+"ms": 505.9958000001643
+},
+"The tip of the inner tube of the toxic type VI secretion system (T6SS) antibacterial effector in Escherichia coli (E. coli) carries toxic effector proteins.": {
+"action": "bm25",
+"reason": "Exact names and identifiers are present in the question.",
+"ms": 511.84360000024753
+},
+"The treatment of cancer patients with co-IR blockade does not cause any adverse autoimmune events.": {
+"action": "dense",
+"reason": "Question contains paraphrased technical concept",
+"ms": 422.142100000201
+},
+"The treatment of cancer patients with co-IR blockade precipitates adverse autoimmune events.": {
+"action": "dense",
+"reason": "paraphrased question with technical terms",
+"ms": 443.45479999992676
+},
+"The ureABIEFGH gene cluster encodes urease maturation proteins : UreD/UreH, UreE, UreF, and UreG.": {
+"action": "bm25",
+"reason": "Exact gene cluster and protein names specified",
+"ms": 448.0735000001914
+},
+"The ureABIEFGH gene cluster is induced by nickel (II) ion.": {
+"action": "bm25",
+"reason": "Exact gene cluster name and metal ion mentioned",
+"ms": 462.46249999967404
+},
+"Therapeutic use of the drug Dapsone to treat pyoderma gangrenous is based on anecdotal evidence.": {
+"action": "bm25",
+"reason": "Exact drug and disease names suggest keyword search",
+"ms": 465.0024999996276
+},
+"There is an inverse relationship between hip fractures and statin use.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 442.5803999997697
+},
+"There is no association between HNF4A mutations and diabetes risks.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 444.7816000001694
+},
+"Thigh-length graduated compression stockings (GCS) did not reduce deep vein thrombosis in patients admitted to hospital who are immobile because of acute stroke.": {
+"action": "dense",
+"reason": "Question contains paraphrased technical term and medical concept",
+"ms": 486.8356000001768
+},
+"Tirasemtiv has no effect on fast-twitch muscle.": {
+"action": "bm25",
+"reason": "Exact name of drug mentioned in the question",
+"ms": 468.3457000000999
+},
+"Transferred UCB T cells acquire a memory-like phenotype in recipients.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 530.086300000221
+},
+"Transplanted human glial cells can differentiate within the host animal.": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding",
+"ms": 399.7435999999652
+},
+"Transplanted human glial progenitor cells are incapable of forming a neural network with host animals' neurons.": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding of neural networks",
+"ms": 462.7104999999574
+},
+"Tumor necrosis factor alpha (TNF-\u03b1) and interleukin-1 (IL-1) are pro-inflammatory cytokines that inhibit IL-6 and IL-10.": {
+"action": "dense",
+"reason": "Question contains paraphrased and conceptual wording",
+"ms": 444.9206999997841
+},
+"UCB T cells maintain high TCR diversity after transplantation.": {
+"action": "bm25",
+"reason": "Exact names and technical terms present in the question.",
+"ms": 505.4440999997496
+},
+"UCB T cells reduce TCR diversity after transplantation.": {
+"action": "bm25",
+"reason": "Exact names and technical terms present in the question.",
+"ms": 504.6351000000868
+},
+"Ubiquitin ligase UBC13 generates a K63-linked polyubiquitin moiety at PCNA K164.": {
+"action": "bm25",
+"reason": "Exact names and technical terms are used in the question.",
+"ms": 529.6299000001454
+},
+"Ultrasound guidance significantly raises the number of traumatic procedures when attempting needle insertion.": {
+"action": "bm25",
+"reason": "Exact technical term 'ultrasound guidance' requires precise search",
+"ms": 530.7211000003917
+},
+"Up-regulation of the p53 pathway and related molecular events casues cancer resistance and results in a significantly shortened lifespan marked by senescent cells and accelerated organismal aging.": {
+"action": "dense",
+"reason": "Conceptual question with paraphrased wording and complex molecular events",
+"ms": 535.5533000001742
+},
+"Upregulation of mosGCTL-1 is induced upon infection with West Nile virus.": {
+"action": "bm25",
+"reason": "Exact names and identifiers present in the question.",
+"ms": 489.1625999998723
+},
+"Varenicline monotherapy is more effective after 12 weeks of treatment compared to combination nicotine replacement therapies with varenicline or bupropion.": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 447.0470999999634
+},
+"Venules have a larger lumen diameter than arterioles.": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 441.256500000236
+},
+"Venules have a thinner or absent smooth layer compared to arterioles.": {
+"action": "bm25",
+"reason": "Exact anatomical terms used in the question",
+"ms": 464.85930000017106
+},
+"Vitamin D deficiency effects the term of delivery.": {
+"action": "dense",
+"reason": "Question contains paraphrased wording and conceptual query",
+"ms": 463.08189999990645
+},
+"Vitamin D deficiency is unrelated to birth weight.": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 440.56970000019646
+},
+"Women with a higher birth weight are more likely to develop breast cancer later in life.": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 439.465299999938
+},
+"aPKCz causes tumour enhancement by affecting glutamine metabolism.": {
+"action": "dense",
+"reason": "paraphrased question with technical terms and concepts",
+"ms": 488.13269999982367
+},
+"cSMAC formation enhances weak ligand signalling.": {
+"action": "bm25",
+"reason": "Exact technical term 'cSMAC' requires keyword search",
+"ms": 527.1808000002238
+},
+"mTORC2 regulates intracellular cysteine levels through xCT inhibition.": {
+"action": "bm25",
+"reason": "Exact technical term and protein name mentioned",
+"ms": 440.38030000001527
+},
+"p16INK4A accumulation is  linked to an abnormal wound response caused by the microinvasive step of advanced Oral Potentially Malignant Lesions (OPMLs).": {
+"action": "dense",
+"reason": "paraphrased technical question with specific terms",
+"ms": 468.5816999999588
+}
+}

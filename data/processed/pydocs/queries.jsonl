@@ -1,0 +1,300 @@
+{"_id": "pd041", "text": "How do I ensure that a database connection is closed properly when I'm done with it?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd196", "text": "What is the curve_name parameter in the SSLContext class?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd108", "text": "How to use str.translate() with a mapping or sequence?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd118", "text": "What is the return type of yeardatescalendar(year, width=3)?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd033", "text": "How can I check if the Python interpreter I'm using was built with threading support?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd251", "text": "How can I prevent typos in my unit test assertions from causing errors?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd040", "text": "What happens if name is a relative module name but package is a false value in importlib.util.find_spec()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd006", "text": "What is the effect of passing 0 to the time.sleep function on Windows?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd109", "text": "What happens when a program tries to access a variable that doesn't exist?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd256", "text": "What is the purpose of the `is_safe` parameter in the `uuid.UUID` class?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd190", "text": "How to raise an auditing event with sys.unraisablehook?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd261", "text": "How do I check if a string ends with one or more specific words or phrases?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd088", "text": "What is the effect of maxsplit=0 in str.split()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd203", "text": "How do I ensure that my time zone implementation always returns the same offset for a given date and time?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd026", "text": "How to replace mktemp() usage with NamedTemporaryFile() in Python?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd285", "text": "How can I get the total amount of memory being used by a memory view?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd225", "text": "What is the highest version of the Decimal Arithmetic Specification that this library supports?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd104", "text": "How to use symlinks with EnvBuilder", "metadata": {"qtype": "identifier"}}
+{"_id": "pd074", "text": "how to use testfile() function in doctest", "metadata": {"qtype": "identifier"}}
+{"_id": "pd027", "text": "How do I get the string representation of a logging level, like 'INFO' or 'DEBUG', from its numeric value?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd291", "text": "How can I work with file paths in my Python code without actually accessing the operating system?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd102", "text": "What is the purpose of the Purpose.SERVER_AUTH option in ssl.create_default_context()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd235", "text": "How do I wait for a specific child process to terminate?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd282", "text": "What is the purpose of the `TextWrapper.break_long_words` attribute?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd221", "text": "How can I safely compare two secret strings without an attacker being able to figure out their length or type?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd146", "text": "How to use os.readinto() with a file descriptor?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd016", "text": "How to use getLogRecordFactory() in Python?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd046", "text": "What is the meaning of Request.unverifiable?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd238", "text": "What is the effect of os.AT_STATX_SYNC_AS_STAT on the kernel?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd100", "text": "What is the purpose of the `return_annotation` parameter in the `Signature` class?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd244", "text": "What is the difference in the semantics of the default locals namespace in filter() and locals() in Python 3.13?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd170", "text": "What is the purpose of urllib.request.HTTPPasswordMgrWithDefaultRealm?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd049", "text": "What happens if I try to use the same context manager instance multiple times in a program?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd069", "text": "How can I temporarily change the values of a dictionary or object that's being used elsewhere in my code?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd179", "text": "What does it mean when a code object is marked as optimized?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd158", "text": "What is the purpose of the digest() method in hashlib?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd107", "text": "How do I make sure a virtual environment has access to the system Python packages?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd231", "text": "How do I specify the mode for reading and writing a gzip file?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd281", "text": "How do I make sure a mock object behaves exactly like a real object, with the same attributes and method signatures?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd183", "text": "How can I create a new path that is a child of an existing path?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd009", "text": "What happens when a context manager is exited multiple times, such as when using a nested stack of context managers?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd173", "text": "How do I get the numerical value of a character?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd182", "text": "What is the purpose of the `_reconstruct` class method in the `ZeroCopyByteArray` class?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd258", "text": "How to use the set() constructor in Python?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd243", "text": "How do I get the name of a timezone that is not UTC?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd270", "text": "What is the effect of passing a list containing a zero value to the harmonic_mean function?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd215", "text": "How does creating a symbolic link on Windows behave differently from other platforms?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd155", "text": "What types of hash algorithms are available in this module?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd083", "text": "How can I use the shell to execute a command from Python, and what are the potential risks of doing so?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd103", "text": "What is the purpose of using a decorator to indicate that a class method or property is abstract?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd255", "text": "How do I control who owns the files when extracting a tar archive?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd169", "text": "How can I add custom type conversion methods to a config parser?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd226", "text": "How to use inspect.signature() function?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd290", "text": "How to use importlib.util.find_spec() to check if a module can be imported?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd252", "text": "What is the meaning of tm_isdst in mktime()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd128", "text": "How to use as_completed() with create_task() and open_connection()", "metadata": {"qtype": "identifier"}}
+{"_id": "pd167", "text": "How do I find out which line of code caused an error?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd174", "text": "How to register a new type or callable with the manager class using BaseManager.register()", "metadata": {"qtype": "identifier"}}
+{"_id": "pd044", "text": "How to create a new module based on spec using spec.loader.create_module?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd219", "text": "How do I customize where warnings are written to, and what options do I have for customizing the warning message?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd057", "text": "How do I set the precision for decimal calculations so I don't get too many decimal places?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd249", "text": "How can I wait for a thread to finish running without blocking indefinitely?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd014", "text": "What does SSLSocket.getpeercert(binary_form=False) return if the SSL handshake hasn't been done yet?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd005", "text": "How can I make a mock return different values depending on the input it receives?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd098", "text": "What happens if dirs_exist_ok is False and dst already exists when using shutil.copytree?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd042", "text": "How to use Path.walk() with follow_symlinks set to true?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd199", "text": "How do I know what type of event a Kevent object is tracking?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd063", "text": "How can I avoid repeating setup code for multiple tests?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd093", "text": "What are the sources of information about the security and usage of cryptographic hash functions?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd021", "text": "How do I set up and clean up resources needed for a group of tests?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd112", "text": "What is the return value of anext(async_iterator) if the iterator is exhausted?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd007", "text": "How can I convert a number to a complex number in Python?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd060", "text": "socket.if_nametoindex()", "metadata": {"qtype": "identifier"}}
+{"_id": "pd114", "text": "What is the behavior of Path.rename() when target exists on Windows?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd207", "text": "What happens when I try to represent a negative time period as a string?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd210", "text": "What is the effect of re.X in Python regular expressions?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd124", "text": "What is the effect of ssl.VerifyFlags.ACCEPT_UNAUTHORIZED_ROOTS?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd272", "text": "How to print chained exceptions with TracebackException?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd230", "text": "What is the difference between select.select() and wait() in multiprocessing?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd087", "text": "What happens when an interval timer expires, and how can I handle it?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd133", "text": "What's the best data structure to use when I need to add or remove elements from both ends of a collection efficiently?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd292", "text": "What is the difference between OrderedDict and dict in Python?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd277", "text": "How do I get the command line arguments passed to my script?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd271", "text": "What happens if I pass a non-integer value to the exit function?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd162", "text": "What is the return value of bytes.translate(table, /, delete=b'') if the delete argument is not provided?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd051", "text": "How does Python determine the directories it searches for modules when I run a script from the command line?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd160", "text": "What is the signal sent by signal.ITIMER_PROF?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd227", "text": "How can I manually set the outcome of a task that's been running in parallel?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd286", "text": "What is ssl.HAS_TLSv1_1?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd250", "text": "What is the effect of setting chunksize to a positive integer in ProcessPoolExecutor?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd045", "text": "How can I create a class that can work with different types of data?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd032", "text": "What is the return type of time.clock_gettime(clk_id, /)?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd161", "text": "How can I check if a queue has any items in it without blocking?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd126", "text": "What is the effect of calling task_done() on the count of unfinished tasks in a queue?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd273", "text": "How can I use the debugger to step through a Python script that's been generated from a docstring?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd208", "text": "What is the purpose of the @unittest.skip decorator in Python?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd157", "text": "How can I estimate the probability of a certain event happening in a large number of trials, where the probability of the event happening in each trial is not the same?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd110", "text": "What is the effect of setting 'uid' to 'None' in TarInfo?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd147", "text": "How can I save the data from an in-memory SQLite database to a file?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd233", "text": "How can I temporarily change the behavior of warnings in my Python code without affecting the rest of the program?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd298", "text": "How to use suppress with FileNotFoundError?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd186", "text": "How to use ignore_patterns() helper with copytree() function?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd156", "text": "What is the default value of the depth parameter in sys._getframemodulename()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd294", "text": "What is the current standard for Uniform Resource Identifiers (URI) that urllib.parse module conforms to?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd064", "text": "What is the effect of subprocess.CREATE_NO_WINDOW on subprocess creation?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd293", "text": "How does the csv module determine the type of values in a CSV file?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd036", "text": "What is the purpose of the group() method in the match object?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd241", "text": "How can I check if my code is using outdated features from libraries I'm using?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd264", "text": "What is the purpose of doModuleCleanups() in unittest?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd187", "text": "How can I get the value of a specific extra piece of information stored on a file in Linux?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd067", "text": "How do I delete a directory and all its contents without stopping if some files can't be removed?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd152", "text": "How to use ProxyBasicAuthHandler with urllib.request?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd175", "text": "What happens if an exception is raised in the method that sets up the test environment?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd201", "text": "How can I configure a mock object with specific return values and side effects when patching a module or class?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd070", "text": "What is the effect of changing Context.prec before threads are started?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd232", "text": "What is the potential danger of using os.getpid() in a file-like object?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd000", "text": "What does the readline() function do in Python?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd132", "text": "What is the purpose of con.execute() in the sqlite3 module?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd159", "text": "How do I define a function that can work with different types of data, like strings and numbers?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd269", "text": "What are the different types of high-resolution timers available in Python?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd198", "text": "What is the default action when the dictionary passed to writerow() method contains a key not found in fieldnames?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd130", "text": "What is the difference between bytes.replace and bytearray.replace methods?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd267", "text": "How does the order of the output combinations relate to the order of the input elements?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd184", "text": "How to get the name of the subparser invoked using add_subparsers()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd214", "text": "How to set the precision of the Decimal context using the getcontext().prec attribute?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd181", "text": "What happens if a data URL is missing padding in its base64 encoding?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd079", "text": "Why do I see warnings when I compile my Python code but not when I run it?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd275", "text": "How can I check if a string contains only numeric characters that can be used to form numbers in base 10?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd095", "text": "How do I make a path relative to another path, even if they're not in the same directory?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd116", "text": "What is the purpose of the acquire() method in multiprocessing.Lock?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd129", "text": "How do I make a path look like it was entered directly, without any symbolic links or complicated directory names?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd217", "text": "Can I mix bytes and bytearray objects in operations without getting errors?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd002", "text": "urllib.Request auditing event arguments", "metadata": {"qtype": "identifier"}}
+{"_id": "pd038", "text": "What is the purpose of the `addTest` method in `unittest.TestSuite`?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd017", "text": "How do I list the files in a directory if I have a file descriptor for it instead of the directory path?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd059", "text": "How do I create an enum class namespace in Python, and what are the implications of using it?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd168", "text": "format(Fraction(1, 7), '.^+10')", "metadata": {"qtype": "identifier"}}
+{"_id": "pd177", "text": "What happens to a thread's resources when the program shuts down?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd001", "text": "How can I run a Python script with additional options, like debugging or optimization?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd012", "text": "How to use pickle.dump() function in Python?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd019", "text": "How do I set the process group ID of a specific process on a Unix system?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd008", "text": "How to use threading.serialize_iterator()", "metadata": {"qtype": "identifier"}}
+{"_id": "pd134", "text": "What is the purpose of the check_unused_args function in string formatting?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd015", "text": "How do I create a new object that is a copy of an existing object, but with some fields changed?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd138", "text": "What is the effect of reading multiple configurations into a single ConfigParser?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd047", "text": "What happens when I compare two NaN values in a Python program?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd259", "text": "How do I capture both the standard output and error of a command when using this function?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd139", "text": "How do I make sure my CSV file is formatted in a way that's compatible with other applications?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd035", "text": "How do I get the largest number that is smaller than a given number?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd151", "text": "How do I get a list of all the attributes that a dataclass has?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd090", "text": "What is the return value of asyncio.Task.cancelled()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd043", "text": "How do I automatically create both a positive and a negative option for a boolean flag?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd117", "text": "How do I make sure my SSL connection is properly set up before reading or writing data?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd202", "text": "bytes.title()", "metadata": {"qtype": "identifier"}}
+{"_id": "pd299", "text": "How can I safely pass arguments to a batch file on Windows without it being interpreted by the system shell?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd254", "text": "What is the formula for the Standard Score using the NormalDist object?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd086", "text": "create_decimal_from_float(f, /) function behavior", "metadata": {"qtype": "identifier"}}
+{"_id": "pd278", "text": "What is the default stream used by unittest.TextTestRunner?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd220", "text": "What is the difference between os.rename() and os.replace()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd204", "text": "What is the meaning of os.TFD_NONBLOCK?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd145", "text": "How do I set a timer to fire at a specific time in the future, rather than after a certain number of seconds?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd222", "text": "What is the return value of SSLSocket.shared_ciphers()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd058", "text": "What is the purpose of the encoding parameter in subprocess.getoutput()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd245", "text": "How do I calculate the product of all numbers in a list?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd050", "text": "What is the purpose of io.text_encoding() when encoding is None?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd039", "text": "What happens to archives created with older versions of the tarfile module when I try to extract them with the default settings in a newer version?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd075", "text": "How do I categorize groups of characters in a string to prepare it for a compiler or interpreter?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd274", "text": "How to implement __setstate__ in a TextReader class?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd289", "text": "How can I temporarily replace a module or class with a mock object in my tests?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd149", "text": "What happens when a socket operation takes too long and I've set a timeout?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd197", "text": "What happens to the type information of a generic class when it's used in a way that's different from how it was defined?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd188", "text": "What is the effect of exist_ok=True in Path.touch()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd004", "text": "How to use catch_warnings context manager with async functions?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd037", "text": "How can I prevent my Python script from abbreviating long option names when parsing arguments?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd056", "text": "What is the effect of passing eager_start=None to asyncio.create_task()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd144", "text": "What is the difference between prefixmatch() and match() in Python's re module?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd011", "text": "How do I create a method that behaves like a normal function when used as a method?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd105", "text": "How can I customize the way JSON numbers are decoded?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd080", "text": "What is the meaning of the SIMPLE flag in inspect.BufferFlags?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd239", "text": "How do I create a new ZIP archive from files on my computer?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd200", "text": "os.path.samefile() function implementation on Windows", "metadata": {"qtype": "identifier"}}
+{"_id": "pd081", "text": "What happens after all tests in a class have finished running?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd120", "text": "What is the purpose of asyncio.TaskGroup.cancel()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd025", "text": "How can I call a special method that belongs to a class, but can also be called on an instance of that class?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd206", "text": "What is the purpose of the `elements()` method in a Counter object?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd127", "text": "What happens to a path's meaning when I remove the trailing separator?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd131", "text": "How can I measure the time it takes for a specific piece of code to run, while also setting up some variables that are used in that code?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd092", "text": "What is the type of the 'arguments' attribute in BoundArguments in Python 3.9?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd066", "text": "How to customize Unpickler.find_class()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd078", "text": "What is the purpose of os.environb in Python?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd091", "text": "How can I modify the contents of a BytesIO object without having to copy the data?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd166", "text": "How to use discover in unittest with a package name like 'myproject.subpackage.test'?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd136", "text": "What is the purpose of sys.remote_exec(pid, script)?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd288", "text": "How to use unittest.FunctionTestCase to wrap an existing test function?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd097", "text": "How do I rotate the digits of a number to the left or right by a certain number of places?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd072", "text": "assertRaisesRegex() usage", "metadata": {"qtype": "identifier"}}
+{"_id": "pd082", "text": "What is the meaning of st_file_attributes on Windows systems?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd141", "text": "How do I add extra information to a type annotation without disabling type checking?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd061", "text": "Can I share data between different threads in a program, or will each thread have its own separate data?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd101", "text": "How do I left-justify a numeric value when formatting a string?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd246", "text": "How to set a custom LogRecord factory in Python?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd180", "text": "How to use the warn() function in Python?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd228", "text": "How to use the fallback argument with config.get() method in configparser?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd178", "text": "How to cancel an asyncio task using asyncio.run_coroutine_threadsafe()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd248", "text": "What is the meaning of sys.argv[0] in a Python script?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd240", "text": "What is the format of the ciphersuites argument in SSLContext.set_ciphersuites()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd193", "text": "How can I make a thread wait for a specific condition to be met?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd191", "text": "How can I temporarily stop seeing warnings when I know they're safe to ignore?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd030", "text": "What is the effect of calling getresponse() if an exception was raised?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd189", "text": "How can I check if a certain word is followed by another word in a string?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd296", "text": "What is the default value of the fallback parameter in shutil.get_terminal_size()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd054", "text": "What is the format of the stat information returned by os.stat(path)?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd003", "text": "How do I get the day of the week from a date in Python?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd077", "text": "How do I write the column headers to the CSV file?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd085", "text": "What should I do if a URL doesn't match any specific handler?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd053", "text": "How do I extract all files from a zip archive to a specific directory?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd122", "text": "How to customize pickling of a class using `pickle.Pickler`?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd055", "text": "How do I calculate the median age in a grouped age distribution, where people are assumed to be evenly distributed within each age group?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd143", "text": "How can I create a custom list-like class in Python that can inherit from an existing class and add new behaviors to lists?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd171", "text": "What happens if I try to parse a date string with a day that doesn't exist for a given month?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd262", "text": "What is the difference between server_name_callback and sni_callback in SSL contexts?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd150", "text": "issubclass(obj, typing.Union[int, str])", "metadata": {"qtype": "identifier"}}
+{"_id": "pd194", "text": "How to use sqlite3.connect() to create a database connection?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd297", "text": "What are the different ways to start a new process in Python, and how do they affect the resources inherited by the child process?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd234", "text": "How to redirect sys.stderr output to a file?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd018", "text": "What is the return value of barrier.wait()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd223", "text": "How can I customize the way JSON data is encoded and decoded in Python?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd010", "text": "What is the meaning of the flags argument in os.preadv()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd229", "text": "What does the return code mean when I run a command with the shell enabled?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd284", "text": "What is the difference between random.randrange and random.randint in Python?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd172", "text": "What is the effect of removing a file from the directory after creating the iterator for Path.iterdir()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd096", "text": "What does WIFSTOPPED() return if the waitpid() call was done using WUNTRACED option?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd068", "text": "What is the default value of the skipkeys parameter in json.dump()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd013", "text": "How can I efficiently add an item to a heap and then immediately remove the smallest item?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd048", "text": "What is the effect of setting block to False in multiprocessing.Lock.acquire()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd212", "text": "What is the difference between using typing.Dict and dict in Python annotations?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd185", "text": "What happens if I try to access a key that doesn't exist in a custom dictionary class?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd137", "text": "What's the problem with using a self-signed certificate to secure a server?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd023", "text": "How do I tell a queue that a task is finished, so that other processes can know it's done and continue running?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd263", "text": "What happens when I press Ctrl+C during a test run?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd216", "text": "What is the purpose of the breakpoint() function?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd260", "text": "What does the ZipInfo.date_time tuple contain?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd236", "text": "What is the purpose of the comb(n, k) function in the math module?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd020", "text": "urlsplit missing_as_none=True", "metadata": {"qtype": "identifier"}}
+{"_id": "pd165", "text": "When I create a type variable with certain constraints, when are these constraints actually checked?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd084", "text": "What is the effect of the follow_symlinks argument on os.chown()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd052", "text": "What is the default optimization level of the compiler when using compile() function?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd065", "text": "How do I make sure that log messages from multiple processes don't get mixed up?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd062", "text": "What is the effect of the recursive parameter in glob.glob()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd099", "text": "What happens when a user enters an invalid argument choice?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd034", "text": "What is the effect of doctest.IGNORE_EXCEPTION_DETAIL when expecting exceptions?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd135", "text": "What information about the system's floating-point numbers is available?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd142", "text": "What is the difference between Path.stat() and Path.lstat()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd106", "text": "What is the difference between re.prefixmatch() and re.search()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd247", "text": "How do I convert a date string in a specific format to a datetime object in Python?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd280", "text": "What is the effect of view.ndim == 0 on len(view) in Python 3.12?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd029", "text": "How can I avoid using a flag variable to determine whether cleanup code should run?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd237", "text": "What happens if I use this function with a coroutine or generator that doesn't support introspection?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd283", "text": "What happens when I try to use an object in a way that doesn't match its type?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd265", "text": "How do I escape special characters in a string so it can be used as a pattern in a regular expression?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd115", "text": "What happens when I try to acquire a lock that's already owned by another process or thread?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd123", "text": "What happens when a certain condition is encountered during a computation?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd242", "text": "What is the return type of tzinfo.dst(dt) in Python?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd094", "text": "How to close a sqlite3.Blob object?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd192", "text": "What is the default behavior of str.split() when sep is not specified?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd279", "text": "How do I get the total CPU time used by my current thread?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd076", "text": "What is the precision of the time() function?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd209", "text": "How can I use the Python debugger to step through a doctest example?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd213", "text": "How can I specify the number of times each element appears in the sample?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd287", "text": "How can I get the arguments passed to a mock object when it was called?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd268", "text": "How to include exception notes in TracebackException output?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd195", "text": "How do I get the path where Python's site-specific files are installed?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd176", "text": "What is the effect of setting module_relative to False in the function?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd024", "text": "What is the default value of SSLContext.hostname_checks_common_name?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd253", "text": "What are the main categories of exceptions in Python and how are they related to each other?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd218", "text": "What are the available flags for the os.unshare function?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd089", "text": "How do I make sure that my patching affects all parts of the code that use the object I'm trying to mock?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd031", "text": "How do I insert a new element into a sorted list while maintaining its sorted order?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd140", "text": "json.dumps()", "metadata": {"qtype": "identifier"}}
+{"_id": "pd153", "text": "How does Python decide which implementation of a function to use when it's called with different types of arguments?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd211", "text": "What happens to the callbacks I register with a context manager when the 'with' statement is exited?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd113", "text": "How do I open a tar file for reading, so that it automatically handles any compression that might be used?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd266", "text": "What is the difference between os.getenv() and os.getenvb()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd073", "text": "How do I create a custom aggregate function in SQLite that can handle multiple arguments?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd154", "text": "What is the effect of isolation_level on executescript() method in sqlite3?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd121", "text": "What operating systems support the additional socket constants added in Python 3.3 and later versions?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd164", "text": "How to use EnvBuilder.create() method to create a virtualized Python environment?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd163", "text": "How can I use a deque to keep track of a limited number of recent items?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd295", "text": "What happens if I try to release a lock that is already unlocked?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd148", "text": "How to implement a custom persistent_load() method for unpickling external objects?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd257", "text": "How can I limit the time a long-running asynchronous task takes to complete?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd071", "text": "How do I specify a directory containing CA certificates when creating an SSL context?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd028", "text": "What is the meaning of Path.suffixes in Python?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd111", "text": "How does the stack summary handle repeated frames in the call stack?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd276", "text": "What does int(x) return if x defines __int__()?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd119", "text": "How can I create an iterator that repeats a single value indefinitely?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd224", "text": "How to use patch.multiple() as a context manager in unittest.mock?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd205", "text": "How can I make SQLite store and retrieve custom point coordinates as floats?", "metadata": {"qtype": "conceptual"}}
+{"_id": "pd022", "text": "What is the bytearray.fromhex() method used for?", "metadata": {"qtype": "identifier"}}
+{"_id": "pd125", "text": "How do I make a thread run in the background when it's finished with its task?", "metadata": {"qtype": "conceptual"}}

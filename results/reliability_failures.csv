@@ -1,0 +1,1099 @@
+qid,query,chosen,oracle,ndcg_loss,qtype,ident,dataset
+1,0-dimensional biomaterials show inductive properties.,hybrid,bm25,0.0,statement,False,scifact
+3,"1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.",dense,bm25,0.36907024642854247,statement,False,scifact
+5,1/2000 in UK have abnormal PrP positivity.,bm25,bm25,0.0,statement,False,scifact
+13,5% of perinatal mortality is due to low birth weight.,dense,dense,0.0,statement,False,scifact
+36,A deficiency of vitamin B12 increases blood levels of homocysteine.,bm25,dense,0.0328153151808101,statement,False,scifact
+42,A high microerythrocyte count raises vulnerability to severe anemia in homozygous alpha (+)- thalassemia trait subjects.,dense,dense,0.0,statement,False,scifact
+48,"A total of 1,000 people in the UK are asymptomatic carriers of vCJD infection.",bm25,bm25,0.0,statement,True,scifact
+49,ADAR1 binds to Dicer to cleave pre-miRNA.,dense,bm25,0.0,statement,True,scifact
+50,AIRE is expressed in some skin tumors.,bm25,bm25,0.0,statement,False,scifact
+51,ALDH1 expression is associated with better breast cancer outcomes.,bm25,bm25,0.0,statement,True,scifact
+53,ALDH1 expression is associated with poorer prognosis in breast cancer.,bm25,bm25,0.0,statement,True,scifact
+54,AMP-activated protein kinase (AMPK) activation increases inflammation-related fibrosis in the lungs.,bm25,dense,0.6131471927654584,statement,False,scifact
+56,APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation causing GABA neuron degeneration.,dense,bm25,0.0,statement,True,scifact
+57,"APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation, delaying GABA neuron degeneration.",dense,bm25,0.0,statement,True,scifact
+70,Activation of PPM1D suppresses p53 function.,bm25,bm25,0.0,statement,True,scifact
+72,Activator-inhibitor pairs are provided dorsally by Admpchordin.,hybrid,dense,0.0,statement,False,scifact
+75,"Active H. pylori urease has a polymeric structure that compromises two subunits, UreA and UreB.",hybrid,dense,0.0,statement,False,scifact
+94,Albendazole is used to treat lymphatic filariasis.,hybrid,bm25,0.0,statement,False,scifact
+99,Alizarin forms hydrogen bonds with residues involved in PGAM1 substrate binding.,dense,bm25,0.0,statement,True,scifact
+100,All hematopoietic stem cells segregate their chromosomes randomly.,dense,bm25,0.0,statement,False,scifact
+113,Angiotensin converting enzyme inhibitors are associated with increased risk for functional renal insufficiency.,dense,bm25,0.0,statement,False,scifact
+115,Anthrax spores can be disposed of easily after they are dispersed.,dense,bm25,0.0,statement,False,scifact
+118,Antibiotic induced alterations in the gut microbiome reduce resistance against Clostridium difficile,dense,bm25,0.0,statement,False,scifact
+124,Antiretroviral therapy reduces rates of tuberculosis across a broad range of CD4 strata.,bm25,bm25,0.0,statement,True,scifact
+127,Arginine 90 in p150n is important for interaction with EB1.,bm25,hybrid,0.36907024642854247,statement,True,scifact
+128,Arterioles have a larger lumen diameter than venules.,dense,bm25,0.5,statement,False,scifact
+129,Articles published in open access format are less likely to be cited than traditional journals.,dense,bm25,0.0,statement,False,scifact
+130,Articles published in open access format are more likely to be cited than traditional journals.,dense,bm25,0.0,statement,False,scifact
+132,Aspirin inhibits the production of PGE2.,dense,bm25,0.0,statement,True,scifact
+133,"Assembly of invadopodia is triggered by focal generation of phosphatidylinositol-3,4-biphosphate and the activation of the nonreceptor tyrosine kinase Src.",hybrid,hybrid,0.0,statement,False,scifact
+137,Asymptomatic visual impairment screening in elderly populations does not lead to improved vision.,dense,bm25,0.0,statement,False,scifact
+141,Auditory entrainment is strengthened when people see congruent visual and auditory information.,dense,bm25,0.06937588361343294,statement,False,scifact
+142,Autologous transplantation of mesenchymal stem cells causes a higher rate of opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.,hybrid,bm25,0.0,statement,False,scifact
+143,Autologous transplantation of mesenchymal stem cells causes fewer opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.,hybrid,bm25,0.0,statement,False,scifact
+146,Autologous transplantation of mesenchymal stem cells has lower rates of rejection than induction therapy with anti-interleukin-2 receptor antibodies.,hybrid,bm25,0.0,statement,False,scifact
+148,Autophagy declines in aged organisms.,dense,bm25,0.0,statement,False,scifact
+163,Bariatric surgery has a positive impact on mental health.,dense,bm25,0.0,statement,False,scifact
+171,Basophils counteract disease development in patients with systemic lupus erythematosus (SLE).,dense,bm25,0.0,statement,False,scifact
+179,Birth-weight is positively associated with breast cancer.,bm25,dense,0.3633175612671683,statement,False,scifact
+180,Blocking the interaction between TDP-43 and respiratory complex I proteins ND3 and ND6 leads to increased TDP-43-induced neuronal loss.,dense,bm25,0.0,statement,True,scifact
+183,Bone marrow cells contribute to adult macrophage compartments.,hybrid,hybrid,0.0,statement,False,scifact
+185,Breast cancer development is determined exclusively by genetic factors.,dense,hybrid,0.5693234419266069,statement,False,scifact
+198,CCL19 is absent within dLNs.,bm25,bm25,0.0,statement,True,scifact
+208,CHEK2 is not associated with breast cancer.,bm25,bm25,0.0,statement,True,scifact
+212,CR is associated with higher methylation age.,bm25,hybrid,0.14161173175550518,statement,False,scifact
+213,CRP is not predictive of postoperative mortality following Coronary Artery Bypass Graft (CABG) surgery.,dense,hybrid,0.030645620126519446,statement,False,scifact
+216,CX3CR1 on the Th2 cells impairs T cell survival,bm25,bm25,0.0,statement,True,scifact
+217,CX3CR1 on the Th2 cells promotes T cell survival,bm25,bm25,0.0,statement,True,scifact
+218,CX3CR1 on the Th2 cells promotes airway inflammation.,bm25,bm25,0.0,statement,True,scifact
+219,CX3CR1 on the Th2 cells suppresses airway inflammation.,bm25,bm25,0.0,statement,True,scifact
+230,Carriers of the alcohol aldehyde dehydrogenase deficiency mutation drink less that non-carries.,dense,bm25,0.0,statement,False,scifact
+232,Cataract and trachoma are the primary cause of blindness in Southern Sudan.,dense,bm25,0.0,statement,False,scifact
+233,Cell autonomous sex determination in somatic cells does not occur in Galliformes.,hybrid,bm25,0.0,statement,False,scifact
+236,Cell autonomous sex determination in somatic cells occurs in Passeriformes.,hybrid,bm25,0.0,statement,False,scifact
+237,Cells lacking clpC have a defect in sporulation efficiency in Bacillus subtilis.,hybrid,bm25,0.0,statement,False,scifact
+238,Cells undergoing methionine restriction may activate miRNAs.,hybrid,bm25,0.0,statement,True,scifact
+239,Cellular aging closely links to an older appearance.,dense,hybrid,0.3333333333333333,statement,False,scifact
+248,Chenodeosycholic acid treatment increases whole-body energy expenditure.,hybrid,bm25,0.0,statement,False,scifact
+249,Chenodeosycholic acid treatment reduces whole-body energy expenditure.,hybrid,dense,0.0,statement,False,scifact
+261,"Chronic aerobic exercise alters endothelial function, improving vasodilating mechanisms mediated by NO.",hybrid,bm25,0.031549479838923034,statement,False,scifact
+268,Cold exposure increases BAT recruitment.,bm25,dense,0.36907024642854247,statement,False,scifact
+269,Cold exposure reduces BAT recruitment.,bm25,dense,0.36907024642854247,statement,False,scifact
+274,Combination nicotine replacement therapies with varenicline or bupropion lead to significantly higher long-term abstinence rates at 52 weeks than varenicline monotherapy.,dense,bm25,0.0,statement,False,scifact
+275,Combining phosphatidylinositide 3-kinase and MEK 1/2 inhibitors is effective at treating KRAS mutant tumors.,hybrid,dense,0.07821312100379274,statement,False,scifact
+279,Commelina yellow mottle virus' (ComYMV) genome consists of 7489 baise pairs.,dense,bm25,0.0,statement,True,scifact
+294,Crossover hot spots are not found within gene promoters in Saccharomyces cerevisiae.,dense,bm25,0.7109351736821121,statement,False,scifact
+295,Crosstalk between dendritic cells (DCs) and innate lymphoid cells (ILCs) is important in the regulation of intestinal homeostasis.,hybrid,bm25,0.0,statement,False,scifact
+298,Cytochrome c is released from the mitochondrial intermembrane space to cytosol during apoptosis.,dense,bm25,0.0,statement,False,scifact
+300,Cytosolic proteins bind to iron-responsive elements on mRNAs coding for DMT1. Cytosolic proteins bind to iron-responsive elements on mRNAs coding for proteins involved in iron uptake.,dense,bm25,0.6309297535714575,statement,True,scifact
+303,DMRT1 is a sex-determining gene that is epigenetically regulated by the MHM region.,dense,bm25,0.0,statement,True,scifact
+312,De novo assembly of sequence data has more specific contigs than unassembled sequence data.,dense,bm25,0.3562071871080222,statement,False,scifact
+314,Deamination of cytidine to uridine on the minus strand of viral DNA results in catastrophic G-to-A mutations in the viral genome.,dense,bm25,0.21093517368211212,statement,False,scifact
+324,Deleting Raptor reduces G-CSF levels.,bm25,hybrid,0.06932344192660694,statement,False,scifact
+327,Deletion of αvβ8 does not result in a spontaneous inflammatory phenotype.,bm25,bm25,0.0,statement,False,scifact
+338,Dexamethasone decreases risk of postoperative bleeding.,dense,bm25,0.0,statement,False,scifact
+343,Diabetic patients with acute coronary syndrome experience increased short-term and long-term risk for bleeding events.,bm25,hybrid,0.34907907019286744,statement,False,scifact
+350,Discrimination between the initiator and elongation tRNAs depends on the translation initiation factor IF3.,dense,bm25,0.0,statement,True,scifact
+354,Downregulation and mislocalization of Scribble prevents cell transformation and mammary tumorigenesis.,hybrid,bm25,0.0,statement,False,scifact
+362,During the primary early antibody response activated B cells migrate toward the inner-and outer paracortical areas where oxysterol accumulation is generated by stromal cells.,hybrid,bm25,0.0,statement,False,scifact
+380,Enhanced early production of inflammatory chemokines improves viral control in the lung.,bm25,bm25,0.0,statement,False,scifact
+384,Epidemiological disease burden from noncommunicable diseases is more prevalent in low economic settings.,bm25,dense,0.3562071871080222,statement,False,scifact
+385,Epigenetic modulating agents (EMAs) modulate antitumor immune response in a cancer model system.,bm25,dense,0.2956702691443497,statement,False,scifact
+386,Errors in peripheral IV drug administration are most common during bolus administration and multiple-step medicine preparations.,dense,bm25,0.0,statement,False,scifact
+388,Ethanol stress decreases the expression of IBP in bacteria.,bm25,dense,0.13092975357145753,statement,False,scifact
+399,Exposure to fine particulate air pollution is relate to anxiety prevalence.,dense,bm25,0.0,statement,False,scifact
+410,Febrile seizures increase the threshold for development of epilepsy.,dense,bm25,0.0,statement,False,scifact
+411,Febrile seizures reduce the threshold for development of epilepsy.,dense,bm25,0.0,statement,False,scifact
+415,Female carriers of the Apolipoprotein E4 (APOE4) allele have increased risk for dementia.,dense,hybrid,0.31546487678572877,statement,True,scifact
+421,Flexible molecules experience greater steric hindrance in the tumor microenviroment than rigid molecules.,dense,bm25,0.0,statement,False,scifact
+431,FoxO3a activation in neuronal death is mediated by reactive oxygen species (ROS).,hybrid,dense,0.5,statement,False,scifact
+436,Free histones are degraded by a Rad53-dependent mechanism once DNA has been replicated.,dense,bm25,0.0,statement,False,scifact
+437,Functional consequences of genomic alterations due to Myelodysplastic syndrome (MDS) are poorly understood due to the lack of an animal model.,dense,bm25,0.0,statement,False,scifact
+439,Fz/PCP-dependent Pk localizes to the anterior membrane of neuroectoderm cells during zebrafish neuralation,hybrid,dense,0.0,statement,False,scifact
+440,Fz/PCP-dependent Pk localizes to the anterior membrane of notochord cells during zebrafish neuralation.,hybrid,dense,0.0,statement,False,scifact
+443,GATA-3 is important for hematopoietic stem cell (HSC) function.,bm25,bm25,0.0,statement,False,scifact
+452,Gene expression does not vary appreciably across genetically identical cells.,hybrid,dense,0.6131471927654584,statement,False,scifact
+475,Glycolysis is one of the primary glycometabolic pathways in cells.,bm25,hybrid,0.3333333333333333,statement,False,scifact
+478,Golli-deficient T-cells prefer to differentiate into an anergic phenotype in the adaptive immune response when there are increased levels of Ca2+ in the cytosol.,hybrid,bm25,0.0,statement,False,scifact
+491,HNF4A mutations can cause diabetes in mutant carriers by the age of 14 years,bm25,bm25,0.0,statement,True,scifact
+501,Headaches are not correlated with cognitive impairment.,dense,bm25,0.0,statement,False,scifact
+502,"Healthcare delivery efficiency in crowded delivery centers is impaired by improving structural, logistical, and interpersonal elements.",dense,bm25,0.0,statement,False,scifact
+507,Helminths interfere with immune system control of macrophages activated by IL-4 favor Mycobacterium tuberculosis replication.,hybrid,bm25,0.0,statement,False,scifact
+508,Hematopoietic Stem Cell purification reaches purity rate of up to 50%.,dense,dense,0.0,statement,False,scifact
+513,High cardiopulmonary fitness causes increased mortality rate.,bm25,bm25,0.0,statement,False,scifact
+514,High dietary calcium intakes are unnecessary for prevention of secondary hyperparathyroidism in subjects with 25(OH)D levels above 75 nmol/liter.,dense,dense,0.0,statement,False,scifact
+516,High levels of CRP reduces the risk of exacerbations in chronic obstructive pulmonary disease (COPD).,bm25,bm25,0.0,statement,False,scifact
+517,High levels of copeptin decrease risk of diabetes.,bm25,bm25,0.0,statement,False,scifact
+521,High-sensitivity cardiac troponin T (HSCT-T) dosage may not be diagnostic if the onset of symptoms occurs less than 3 hours before acute myocardial injury (AMI).,dense,bm25,0.0,statement,False,scifact
+525,Histone demethylase recruitment and a transient decrease in histone methylation is necessary for ligand-dependent induction of transcription by nuclear receptors.,dense,bm25,0.0,statement,False,scifact
+527,Homozygous deletion of murine Sbds gene from osterix-expressing mesenchymal stem and progenitor cells (MPCs) prevents oxidative stress.,hybrid,dense,0.0,statement,False,scifact
+528,Human T-lymphotropic virus type-I-associated myelopathy / tropical spastic paraparesis (HAM/TSP) patients produce Immunoglobulin G (IgG) antibodies which cross-react with an immunodominant epitope in Tax.,dense,bm25,0.0,statement,False,scifact
+532,Hyperfibrinogenemia decreases rates of femoropopliteal bypass thrombosis.,dense,bm25,0.0,statement,False,scifact
+533,Hyperfibrinogenemia increases rates of femoropopliteal bypass thrombosis.,dense,bm25,0.0,statement,False,scifact
+535,Hypertension is frequently observed in type 1 diabetes patients.,bm25,dense,0.3333333333333333,statement,False,scifact
+536,Hypocretin neurones induce panicprone state in rats.,hybrid,bm25,0.0,statement,False,scifact
+539,Hypoglycemia increases the risk of dementia.,bm25,bm25,0.0,statement,False,scifact
+540,Hypothalamic glutamate neurotransmission is crucial to energy balance.,dense,dense,0.0,statement,False,scifact
+544,IFIT1 restricts viral replication by sequestrating mis-capped viral RNAs.,dense,dense,0.0,statement,True,scifact
+549,IRG1 has antiviral effects against neurotropic viruses.,hybrid,bm25,0.0,statement,True,scifact
+551,ITAM phosphorylation prevents the transfer of the T cell receptor (TCR) signal from the echo-domain to the cytoplasmic tail of the T cell receptor (TCR).,hybrid,bm25,0.11314719276545837,statement,False,scifact
+552,IgA plasma cells that are specific for transglutaminase 2 accumulate in the duodenal mucosa on commencement of a gluten-free diet.,hybrid,bm25,0.0,statement,False,scifact
+554,Immune complex triggered cell death leads to extracellular release of neutrophil protein HMGB1.,bm25,dense,0.03230333766935212,statement,True,scifact
+560,Immune responses result in the development of inflammatory Th17 cells and anti-inflammatory iTregs.,hybrid,bm25,0.0,statement,True,scifact
+569,"In adult tissue, most T cells are memory T cells.",hybrid,bm25,0.0,statement,False,scifact
+575,"In domesticated populations of Saccharomyces cerevisiae, whole chromosome aneuploidy is very uncommon.",dense,bm25,0.36907024642854247,statement,False,scifact
+577,"In mice, P. chabaudi parasites are able to proliferate faster early in infection when inoculated at lower numbers than when inoculated at high numbers.",dense,hybrid,0.13092975357145753,statement,False,scifact
+578,"In mouse models, the loss of CSF1R facilitates MOZ-TIF2-induced leuekmogenesis.",dense,bm25,0.0,statement,True,scifact
+587,"In transgenic mice harboring green florescent protein under the control of the Sox2 promoter, less than ten percent of the cells with green florescent colocalize with cell proliferation markers.",hybrid,dense,0.5,statement,False,scifact
+589,"In young and middle-aged adults, current or remote uses of ADHD medications do not increase the risk of serious cardiovascular events.",dense,bm25,0.0,statement,False,scifact
+593,Incidence of heart failure decreased by 10% in women since 1979.,bm25,bm25,0.0,statement,False,scifact
+597,Incidence rates of cervical cancer have decreased.,bm25,hybrid,0.012388982050484776,statement,False,scifact
+598,Incidence rates of cervical cancer have increased due to nationwide screening programs based primarily on cytology to detect uterine cervical cancer.,dense,dense,0.0,statement,False,scifact
+613,Increased microtubule acetylation repairs LRRK2 Roc-COR domain mutation induced locomotor deficits.,hybrid,bm25,0.0,statement,True,scifact
+619,Increased vessel density along with a reduction in fibrosis decreases the efficacy of chemotherapy treatments.,dense,bm25,0.0,statement,False,scifact
+623,Individuals with low serum vitamin D concentrations have increased risk of multiple sclerosis.,bm25,dense,0.3010299956639812,statement,False,scifact
+628,Infection of human T-cell lymphotropic virus type 1 is most frequent in individuals of African origin.,bm25,dense,0.36907024642854247,statement,False,scifact
+636,"Inositol lipid 3-phosphatase PTEN converts Ptdlns(3,4)P 2 into phosphatidylinositol 4-phosphate.",hybrid,dense,0.36907024642854247,statement,False,scifact
+637,Input from  mental and physical health care professionals is effective at decreasing homelessness.,dense,bm25,0.5,statement,False,scifact
+641,Insomnia can be effectively treated with cognitive behavioral therapy.,dense,dense,0.0,statement,False,scifact
+644,Insulin increases risk of severe kidney failure.,bm25,bm25,0.0,statement,False,scifact
+649,Integrating classroom-based collaborative learning with Web-based collaborative learning leads to subpar class performance,dense,dense,0.0,statement,False,scifact
+659,Ivermectin is used to treat lymphatic filariasis.,hybrid,bm25,0.0,statement,False,scifact
+660,Ivermectin is used to treat onchocerciasis.,bm25,bm25,0.0,statement,False,scifact
+674,LDL cholesterol has no involvement in the development of cardiovascular disease.,bm25,bm25,0.0,statement,False,scifact
+684,Lack of clpC does not affect sporulation efficiency in Bacillus subtilis cells.,hybrid,bm25,0.0,statement,False,scifact
+690,Less than 10% of the gabonese children with Schimmelpenning-Feuerstein-Mims syndrome (SFM) had a plasma lactate of more than 5mmol/L.,dense,hybrid,0.6845351232142712,statement,False,scifact
+691,Leukemia associated Rho guanine nucleotide-exchange factor represses RhoA in response to SRC activation.,dense,bm25,0.36907024642854247,statement,False,scifact
+692,Leuko-increased blood increases infectious complications in red blood cell transfusion.,bm25,bm25,0.0,statement,False,scifact
+693,Leuko-reduced blood reduces infectious complications in red blood cell transfusion.,bm25,bm25,0.0,statement,False,scifact
+700,Localization of PIN1 in the Arabidopsis embryo does not require VPS9a,hybrid,dense,0.0,statement,True,scifact
+702,Localization of PIN1 in the roots of Arabidopsis does not require VPS9a,hybrid,dense,0.0,statement,True,scifact
+715,Low expression of miR7a does represses target genes and exerts a biological function in ovaries.,hybrid,hybrid,0.0,statement,False,scifact
+716,Low expression of miR7a exerts a biological function in testis.,hybrid,bm25,0.0,statement,False,scifact
+718,Low nucleosome occupancy correlates with low methylation levels across species.,dense,dense,0.0,statement,False,scifact
+721,Lupus-prone mice infected with curliproducing bacteria have higher autoantibody titers compared to controls.,dense,bm25,0.0,statement,False,scifact
+723,Ly49Q directs the organization of neutrophil migration to inflammation sites by regulating membrane raft functions.,hybrid,bm25,0.0,statement,False,scifact
+727,Ly6C hi monocytes have a lower inflammatory capacity compared to their Ly6C lo counterparts.,dense,bm25,0.16666666666666669,statement,False,scifact
+728,Ly6C hi monocytes have a lower inflammatory capacity than Ly6C lo monocytes.,dense,dense,0.0,statement,False,scifact
+729,Lymphadenopathy is observed in knockin mouse lacking the SHP-2 MAPK pathway.,hybrid,dense,0.0,statement,False,scifact
+742,Macrolides have no protective effect against myocardial infarction.,dense,bm25,0.0,statement,False,scifact
+743,Macrolides protect against myocardial infarction.,dense,bm25,0.0,statement,False,scifact
+744,Macropinocytosis contributes to a cell's supply of amino acids via the intracellular uptake of protein.,hybrid,bm25,0.0,statement,False,scifact
+756,Many proteins in human cells can be post-translationally modified at lysine residues via acetylation.,hybrid,dense,0.13092975357145753,statement,False,scifact
+759,Mathematical models predict that using Artemisinin-based combination therapy over nongametocytocidal drugs have a dramatic impact in reducing malaria transmission.,dense,dense,0.0,statement,False,scifact
+768,Mercaptopurine is anabolized into the inactive methylmercaptopurine by thiopurine methyltrasnferase (TPMT).,dense,bm25,0.31546487678572877,statement,False,scifact
+770,Metastatic colorectal cancer treated with a single agent fluoropyrimidines resulted in reduced efficacy and lower quality of life when compared with oxaliplatin-based chemotherapy in elderly patients.,dense,bm25,0.0,statement,False,scifact
+775,Mice defective for deoxyribonucleic acid (DNA) polymerase I (polI) reveal increased sensitivity to ionizing radiation (IR).,dense,bm25,0.0,statement,False,scifact
+781,Mice that lack Interferon-γ or its receptor exhibit high resistance to experimental autoimmune myocarditis.,hybrid,dense,0.36907024642854247,statement,False,scifact
+783,Mice without IFN-γ or its receptor are resistant to EAM induced with α-MyHC/CFA.,dense,hybrid,0.04382375083885143,statement,True,scifact
+784,MicroRNA is involved in the regulation of Neural Stem Cell (NSC) differentiation and proliferation dynamic homeostasis,hybrid,bm25,0.0,statement,True,scifact
+785,Microarray results from culture-amplified mixtures of serotypes correlate poorly with microarray results from uncultured mixtures.,dense,bm25,1.0,statement,False,scifact
+793,Mitochondria are uninvolved in apoptosis.,dense,bm25,0.36907024642854247,statement,False,scifact
+800,Modifying the epigenome in the brain affects the normal human aging process by affecting certain genes related to neurogenesis.,dense,dense,0.0,statement,False,scifact
+805,Monoclonal antibody targeting of N-cadherin inhibits metastasis.,dense,bm25,0.0,statement,False,scifact
+808,Most termination events in Okazaki fragments are sequence specific.,dense,bm25,0.0,statement,False,scifact
+811,Mutant mice lacking SVCT2 have greatly increased ascorbic acid levels in both brain and adrenals.,hybrid,bm25,0.0,statement,True,scifact
+814,"Mutations in G-Beta protein GNB2 are present in many cancers, resulting in loss of interaction with G-alpha subunits and concomitant activation of AKT pathway.",hybrid,bm25,0.0,statement,True,scifact
+820,N-terminal cleavage increases success identifying transcription start sites.,dense,bm25,0.0,statement,False,scifact
+821,N-terminal cleavage reduces success identifying transcription start sites.,dense,bm25,0.0,statement,False,scifact
+823,N348I mutations cause resistance to zidovudine (AZT).,dense,bm25,0.0,statement,False,scifact
+830,NF2 (Merlin) causes phosphorylation and subsequent cytoplasmic sequestration of YAP in Drosophila by activating LATS1/2 kinases.,dense,hybrid,0.09778798091665375,statement,True,scifact
+831,NF2 (Merlin) prevents phosphorylation and subsequent cytoplasmic sequestration of YAP in Drosophila.,dense,hybrid,0.3010299956639812,statement,True,scifact
+832,NFAT4 activation requires IP3R-mediated Ca2+ mobilization.,bm25,bm25,0.0,statement,True,scifact
+834,NOX2-independent pathways can generate peroxynitrite by reacting with nitrogen intermediates.,dense,bm25,0.0,statement,True,scifact
+837,NR5A2 is important in development of endometrial tissues.,hybrid,bm25,0.0,statement,True,scifact
+839,Nanoparticles can be targeted against specific cell types by incorporating aptamers into lipid nanoparticles.,hybrid,bm25,0.0,statement,False,scifact
+845,Neutrophil extracellular traps (NETs) are released by ANCA-stimulated neutrophils.,dense,bm25,0.5693234419266069,statement,False,scifact
+847,New drugs for tuberculosis often do not penetrate the necrotic portion of a tuberculosis lesion in high concentrations.,dense,bm25,0.0,statement,False,scifact
+852,Non-invasive ventilation use should be decreased if there is inadequate response to conventional treatment.,dense,hybrid,0.5,statement,False,scifact
+859,Normal expression of RUNX1 has tumor-promoting effects.,bm25,bm25,0.0,statement,True,scifact
+870,Obesity decreases life quality.,bm25,bm25,0.0,statement,False,scifact
+873,Obesity is determined solely by environmental factors.,dense,hybrid,0.012271382377366802,statement,False,scifact
+879,Occupancy of ribosomes by IncRNAs do not make functional peptides.,dense,bm25,0.0,statement,True,scifact
+880,Occupancy of ribosomes by IncRNAs mirror 5 0-UTRs,dense,bm25,0.6666666666666667,statement,True,scifact
+882,Omnivores produce less trimethylamine N-oxide from dietary I-carnitine than vegetarians.,dense,bm25,0.0,statement,False,scifact
+887,Only a minority of cells survive development after differentiation into stress-resistant spores.,hybrid,bm25,0.07138793044881286,statement,False,scifact
+903,PD-1 triggering on monocytes reduces IL-10 production by monocytes.,hybrid,bm25,0.0,statement,False,scifact
+904,PDPN promotes efficient motility along stromal surfaces by activating the C-type lectin receptor to rearrange the actin cytoskeleton in dendritic cells.,hybrid,bm25,0.0,statement,False,scifact
+907,PGE 2 promotes intestinal tumor growth by altering the expression of tumor suppressing and DNA repair genes.,dense,bm25,0.0,statement,False,scifact
+911,PKG-la plays an essential role in expression of pain hypersensitivity in PGK-la knockout mice.,hybrid,bm25,0.0,statement,False,scifact
+913,PPAR-RXRs are inhibited by PPAR ligands.,dense,dense,0.0,statement,False,scifact
+914,PPAR-RXRs can be activated by PPAR ligands.,dense,dense,0.0,statement,False,scifact
+921,Participating in six months of physical activity improves cognitive functioning.,dense,bm25,0.0,statement,False,scifact
+922,Patients in stable partnerships have a faster progression from HIV to AIDS.,dense,bm25,0.0,statement,False,scifact
+936,Peroxynitrite is required for nitration of TCR/CD8.,dense,bm25,0.0,statement,True,scifact
+956,Pleiotropic coupling of GLP-1R to intracellular effectors promotes distinct profiles of cellular signaling.,hybrid,dense,0.0,statement,False,scifact
+957,Podocytes are motile and migrate in the presence of injury.,dense,bm25,0.0,statement,False,scifact
+960,Polymeal nutrition reduces cardiovascular mortality.,dense,bm25,0.0,statement,False,scifact
+967,Pretreatment with the Arp2/3 inhibitor CK-666 affects lamelliopodia formation.,hybrid,dense,0.0,statement,False,scifact
+971,Primary cervical cancer screening with HPV detection has higher longitudinal sensitivity than conventional cytology to detect cervical intraepithelial neoplasia grade 2.,dense,dense,0.0,statement,False,scifact
+975,Primary pro-inflammatory cytokines induce secondary pro- and anti-inflammatory mediators.,hybrid,bm25,0.0,statement,False,scifact
+982,Proteins synthesized at the growth cone are ubiquitinated at a higher rate than proteins from the cell body.,hybrid,bm25,0.0,statement,False,scifact
+985,Pseudogene PTENP1 regulates the expression of PTEN by functioning as an miRNA decoy.,dense,bm25,0.0,statement,True,scifact
+993,Pyridostatin destabilizes the G - quadruplex in the telomeric region.,dense,bm25,0.0,statement,False,scifact
+1012,Radioiodine treatment of non-toxic multinodular goitre reduces thyroid volume.,dense,bm25,0.0,statement,False,scifact
+1014,Rapamycin decreases the concentration of triacylglycerols in fruit flies.,dense,bm25,0.0,statement,False,scifact
+1019,Rapid phosphotransfer rates govern fidelity in two component systems,dense,bm25,0.0,statement,False,scifact
+1020,Rapid up-regulation and higher basal expression of interferon-induced genes increase survival of granule cell neurons that are infected by West Nile virus.,hybrid,bm25,0.0,statement,False,scifact
+1021,Rapid up-regulation and higher basal expression of interferon-induced genes reduce survival of granule cell neurons that are infected by West Nile virus.,hybrid,bm25,0.0,statement,False,scifact
+1024,Recurrent mutations occur frequently within CTCF anchor sites adjacent to oncogenes.,dense,bm25,0.5,statement,False,scifact
+1029,Reduced responsiveness to interleukin-2 in regulatory T cells is associated with greater resistance to autoimmune diseases such as Type 1 Diabetes.,bm25,dense,0.3547386075942439,statement,False,scifact
+1041,Replacement of histone H2A with H2A.Z slows gene activation in yeasts by stabilizing +1 nucleosomes.,dense,hybrid,0.032317443196413775,statement,True,scifact
+1049,Ribosomopathies have a low degree of cell and tissue specific pathology.,hybrid,dense,0.055177191444040985,statement,False,scifact
+1062,S-nitrosylated GAPDH physiologically transnitrosylates histone deacetylases.,dense,bm25,0.0,statement,False,scifact
+1086,Sildenafil improves erectile function in men who experience sexual dysfunction as a result of the use of SSRI antidepressants.,hybrid,bm25,0.0,statement,False,scifact
+1088,Silencing of Bcl2 is important for the maintenance and progression of tumors.,dense,dense,0.0,statement,False,scifact
+1089,Smc5/6 engagment drives the activation of SUMO E3 ligase Mms21 by ATP-dependent remolding.,hybrid,bm25,0.0,statement,False,scifact
+1099,Statins decrease blood cholesterol.,bm25,bm25,0.0,statement,False,scifact
+1100,Statins increase blood cholesterol.,bm25,bm25,0.0,statement,False,scifact
+1104,Stroke patients with prior use of direct oral anticoagulants have a lower risk of in-hospital mortality than stroke patients with prior use of warfarin.,bm25,bm25,0.0,statement,False,scifact
+1107,Subcutaneous fat depots undergo extensive browning processes after cold exposure.,dense,bm25,0.5,statement,False,scifact
+1110,Suboptimal nutrition is not predictive of chronic disease,dense,bm25,0.0,statement,False,scifact
+1121,Synaptic activity enhances local release of brain derived neurotrophic factor from postsynaptic dendrites.,hybrid,dense,0.0,statement,False,scifact
+1130,T regulatory cells (tTregs) lacking αvβ8 are more adept at suppressing pathogenic T-cell responses during active inflammation.,bm25,bm25,0.0,statement,True,scifact
+1132,TCR/CD3 microdomains are a required to induce the immunologic synapse to activate T cells.,hybrid,dense,0.20438239758848606,statement,True,scifact
+1137,TNFAIP3 is a tumor suppressor in glioblastoma.,dense,bm25,0.0,statement,True,scifact
+1140,Taking 400mg of α-tocopheryl acetate helps to prevent prostate cancer.,dense,bm25,0.0,statement,False,scifact
+1144,Taxation of sugar-sweetened beverages had no effect on the incidence rate of type II diabetes in India.,dense,bm25,0.0,statement,False,scifact
+1146,Teaching hospitals do not provide better care than non-teaching hospitals.,dense,bm25,0.0,statement,False,scifact
+1150,Tetraspanin-3 is a causative factor in the development of acute myelogenous leukemia,dense,bm25,0.0,statement,False,scifact
+1163,The DdrB protein from Deinococcus radiodurans is an alternative SSB.,dense,bm25,0.0,statement,False,scifact
+1175,The PPR MDA5 has two N-terminal CARD domains.,dense,bm25,0.0,statement,True,scifact
+1179,The PRR MDA5 has a central DExD/H RNA helices domain.,dense,hybrid,0.2890648263178879,statement,True,scifact
+1180,The PRR MDA5 is a sensor of RNA virus infection.,dense,hybrid,0.06932344192660694,statement,True,scifact
+1185,The US health care system can save up to $750 million if 7% of patients waiting for kidney transplants participate in the optimized national kidney paired donation program.,dense,bm25,0.0,statement,False,scifact
+1187,The YAP1 and TEAD complex tanslocates into the nucleus where it interacts with transcription factors and DNA-binding proteins that modulate target gene transcription.,hybrid,bm25,0.0,statement,True,scifact
+1191,The amount of publicly available DNA data doubles every 10 years.,bm25,bm25,0.0,statement,False,scifact
+1194,The arm density of TatAd complexes is due to structural rearrangements within Class1 TatAd complexes such as the 'charge zipper mechanism'.,dense,dense,0.0,statement,True,scifact
+1196,The availability of safe places to study is effective at decreasing homelessness.,bm25,dense,0.2440769463369159,statement,False,scifact
+1197,The availability of safe places to study is not effective at decreasing homelessness.,bm25,dense,0.2440769463369159,statement,False,scifact
+1199,The benefits of colchicine were achieved with effective widespread use of secondary prevention strategies such as high-dose statins.,dense,bm25,0.0,statement,False,scifact
+1200,The binding orientation of the ML-SA1 activator at hTRPML2 is different from the binding orientation of the ML-SA1 activator at hTRPML1.,hybrid,dense,0.6131471927654584,statement,True,scifact
+1202,The center of the granuloma in an immune cell induces a pro-inflammatory immune response.,hybrid,bm25,0.0,statement,False,scifact
+1204,The combination of H3K4me3 and H3K79me2 is found in quiescent hair follicle stem cells.,hybrid,bm25,0.0,statement,False,scifact
+1207,The composition of myosin-II isoform switches from the polarizable B isoform to the more homogenous A isoform during hematopoietic differentiation.,hybrid,bm25,0.0,statement,False,scifact
+1213,The deregulated and prolonged activation of monocytes has deleterious effects in inflammatory diseases.,hybrid,bm25,0.0,statement,False,scifact
+1216,The extracellular domain of TMEM27 is cleaved in human beta cells.,hybrid,bm25,0.0,statement,True,scifact
+1221,The genomic aberrations found in matasteses are very similar to those found in the primary tumor.,dense,dense,0.0,statement,False,scifact
+1225,The locus rs647161 is associated with colorectal carcinoma.,dense,bm25,0.0,statement,False,scifact
+1226,"The loss of the TET protein functions may have dire biological consequences, such as myeloid cancers.",bm25,dense,0.38685280723454163,statement,False,scifact
+1232,The minor G allele of FOXO3 is related to more severe symptoms of Crohn's Disease.,dense,bm25,0.0,statement,True,scifact
+1241,The myocardial lineage develops from cardiac progenitors of mesodermal origin.,hybrid,bm25,0.0,statement,False,scifact
+1245,The one-child policy has been successful in lowering population growth.,dense,bm25,1.0,statement,False,scifact
+1259,The relationship between a breast cancer patient's capacity to metabolize tamoxifen and treatment outcome is dependent on the patient's genetic make-up.,dense,bm25,0.0,statement,False,scifact
+1262,The repair of Cas9-induced double strand breaks in human DNA is error-prone.,dense,bm25,0.0,statement,False,scifact
+1266,"The risk of breast cancer among parous women increases with placental weight of pregnancies, and this association is strongest for premenopausal breast cancer.",dense,bm25,0.36907024642854247,statement,False,scifact
+1270,The risk of male prisoners harming themselves is ten times that of female prisoners.,dense,bm25,0.0,statement,False,scifact
+1271,The severity of cardiac involvement in amyloidosis can be described by the degree of transmurality of late gadolinium enhancement in MRI.,dense,bm25,0.0,statement,False,scifact
+1272,The single flash-evoked ERG b-wave is generated by activity of ON-bipolar cells.,hybrid,bm25,0.0,statement,False,scifact
+1273,The sliding activity of kinesin-8 protein Kip3 promotes bipolar spindle assembly.,hybrid,bm25,0.0,statement,False,scifact
+1274,The tip of the inner tube of the toxic type VI secretion system (T6SS) antibacterial effector in Escherichia coli (E. coli) carries toxic effector proteins.,hybrid,hybrid,0.0,statement,False,scifact
+1278,The treatment of cancer patients with co-IR blockade does not cause any adverse autoimmune events.,bm25,hybrid,1.0,statement,False,scifact
+1279,The treatment of cancer patients with co-IR blockade precipitates adverse autoimmune events.,dense,hybrid,0.36907024642854247,statement,False,scifact
+1280,"The ureABIEFGH gene cluster encodes urease maturation proteins : UreD/UreH, UreE, UreF, and UreG.",dense,dense,0.0,statement,True,scifact
+1281,The ureABIEFGH gene cluster is induced by nickel (II) ion.,bm25,bm25,0.0,statement,True,scifact
+1282,Therapeutic use of the drug Dapsone to treat pyoderma gangrenous is based on anecdotal evidence.,hybrid,bm25,0.0,statement,False,scifact
+1290,There is an inverse relationship between hip fractures and statin use.,dense,bm25,0.0,statement,False,scifact
+1292,There is no association between HNF4A mutations and diabetes risks.,bm25,bm25,0.0,statement,True,scifact
+1298,Thigh-length graduated compression stockings (GCS) did not reduce deep vein thrombosis in patients admitted to hospital who are immobile because of acute stroke.,dense,bm25,0.0,statement,False,scifact
+1303,Tirasemtiv has no effect on fast-twitch muscle.,hybrid,dense,0.0,statement,False,scifact
+1316,Transferred UCB T cells acquire a memory-like phenotype in recipients.,hybrid,hybrid,0.0,statement,False,scifact
+1319,Transplanted human glial cells can differentiate within the host animal.,hybrid,dense,0.0,statement,False,scifact
+1320,Transplanted human glial progenitor cells are incapable of forming a neural network with host animals' neurons.,hybrid,dense,0.0,statement,False,scifact
+1332,Tumor necrosis factor alpha (TNF-α) and interleukin-1 (IL-1) are pro-inflammatory cytokines that inhibit IL-6 and IL-10.,hybrid,bm25,0.0,statement,False,scifact
+1335,UCB T cells maintain high TCR diversity after transplantation.,bm25,bm25,0.0,statement,False,scifact
+1336,UCB T cells reduce TCR diversity after transplantation.,bm25,bm25,0.0,statement,False,scifact
+1337,Ubiquitin ligase UBC13 generates a K63-linked polyubiquitin moiety at PCNA K164.,dense,bm25,0.0,statement,True,scifact
+1339,Ultrasound guidance significantly raises the number of traumatic procedures when attempting needle insertion.,dense,bm25,0.0,statement,False,scifact
+1344,Up-regulation of the p53 pathway and related molecular events casues cancer resistance and results in a significantly shortened lifespan marked by senescent cells and accelerated organismal aging.,dense,dense,0.0,statement,False,scifact
+1352,Upregulation of mosGCTL-1 is induced upon infection with West Nile virus.,dense,bm25,0.0,statement,True,scifact
+1359,Varenicline monotherapy is more effective after 12 weeks of treatment compared to combination nicotine replacement therapies with varenicline or bupropion.,dense,bm25,0.0,statement,False,scifact
+1362,Venules have a larger lumen diameter than arterioles.,dense,bm25,0.5,statement,False,scifact
+1363,Venules have a thinner or absent smooth layer compared to arterioles.,dense,bm25,1.0,statement,False,scifact
+1368,Vitamin D deficiency effects the term of delivery.,bm25,dense,0.6309297535714575,statement,False,scifact
+1370,Vitamin D deficiency is unrelated to birth weight.,dense,bm25,0.5693234419266069,statement,False,scifact
+1379,Women with a higher birth weight are more likely to develop breast cancer later in life.,dense,dense,0.0,statement,False,scifact
+1382,aPKCz causes tumour enhancement by affecting glutamine metabolism.,bm25,dense,0.32989975790747633,statement,True,scifact
+1385,cSMAC formation enhances weak ligand signalling.,hybrid,bm25,0.0,statement,True,scifact
+1389,mTORC2 regulates intracellular cysteine levels through xCT inhibition.,hybrid,bm25,0.0,statement,True,scifact
+1395,p16INK4A accumulation is  linked to an abnormal wound response caused by the microinvasive step of advanced Oral Potentially Malignant Lesions (OPMLs).,dense,dense,0.0,statement,False,scifact
+8,How to deposit a cheque issued to an associate in my business into my business account?,bm25,bm25,0.0,how,False,fiqa
+15,Can I send a money order from USPS as a business?,dense,dense,0.0,yesno,False,fiqa
+18,1 EIN doing business under multiple business names,bm25,dense,0.38685280723454163,statement,False,fiqa
+26,Applying for and receiving business credit,hybrid,dense,0.059685724984104765,statement,False,fiqa
+34,401k Transfer After Business Closure,bm25,bm25,0.0,statement,False,fiqa
+42,What are the ins/outs of writing equipment purchases off as business expenses in a home based business?,hybrid,dense,0.07821312100379274,what,False,fiqa
+56,Can a entrepreneur hire a self-employed business owner?,hybrid,dense,0.08582281157056043,yesno,False,fiqa
+68,Intentions of Deductible Amount for Small Business,hybrid,bm25,0.0,statement,False,fiqa
+89,How can I deposit a check made out to my business into my personal account?,bm25,hybrid,0.15130120674940675,how,False,fiqa
+90,Filing personal with 1099s versus business s-corp?,bm25,dense,0.3333333333333333,statement,False,fiqa
+94,Using credit card points to pay for tax deductible business expenses,hybrid,bm25,0.0,statement,False,fiqa
+98,"How can I make $250,000.00 from trading/investing/business within 5 years?",bm25,dense,0.6131471927654584,how,False,fiqa
+104,Investing/business with other people's money: How does it work?,dense,dense,0.0,statement,False,fiqa
+106,What approaches are there for pricing a small business?,hybrid,dense,0.5693234419266069,what,False,fiqa
+109,How to account for money earned and spent prior to establishing business bank accounts?,bm25,dense,0.36907024642854247,how,False,fiqa
+475,Do I need a new EIN since I am hiring employees for my LLC?,dense,dense,0.0,yesno,False,fiqa
+503,Privacy preferences on creditworthiness data,hybrid,bm25,0.0,statement,False,fiqa
+504,Have plenty of cash flow but bad credit,dense,bm25,0.0,yesno,False,fiqa
+515,financial institution wants share member break down for single member LLC,hybrid,bm25,0.0,statement,False,fiqa
+529,Sole proprietorship or LLC?,hybrid,bm25,0.0,statement,False,fiqa
+547,What percentage of my company should I have if I only put money?,hybrid,bm25,0.0,what,False,fiqa
+549,Where to request ACH Direct DEBIT of funds from MY OWN personal bank account?,hybrid,dense,0.6989700043360187,wh_other,False,fiqa
+559,"Challenged an apparently bogus credit card charge, what happens now?",hybrid,bm25,0.0,statement,False,fiqa
+570,Employer options when setting up 401k for employees,bm25,bm25,0.0,statement,False,fiqa
+585,Following an investment guru a good idea?,dense,bm25,0.0,statement,False,fiqa
+588,Is there a reason to buy a 0% yield bond?,dense,dense,0.0,yesno,False,fiqa
+594,Should a retail trader bother about reading SEC filings,hybrid,bm25,0.0,yesno,False,fiqa
+603,Will one’s education loan application be rejected if one doesn't have a payslip providing collateral?,dense,dense,0.0,yesno,False,fiqa
+604,"Is there a dollar amount that, when adding Massachusetts Sales Tax, precisely equals $200?",hybrid,dense,0.5682661156016868,yesno,False,fiqa
+620,Is it wise to have plenty of current accounts in different banks?,dense,dense,0.0,yesno,False,fiqa
+622,"Accidentally opened a year term CD account, then realized I need the money sooner. What to do?",dense,bm25,0.0,statement,False,fiqa
+659,Buying from an aggressive salesperson,dense,dense,0.0,statement,False,fiqa
+672,Credit and Debit,dense,bm25,0.0,statement,False,fiqa
+684,"Beyond RRSP deductions, how does a high income earner save on taxes?",hybrid,bm25,0.0,statement,False,fiqa
+687,Online tool to connect to my bank account and tell me what I spend in different categories?,dense,bm25,0.0,statement,False,fiqa
+689,Receive credit card payment sending my customer details to a credit card processing company?,hybrid,bm25,0.0,statement,False,fiqa
+691,How to categorize credit card payments?,bm25,bm25,0.0,how,False,fiqa
+699,Prepaid Rent (Accrual Based Accounting),dense,dense,0.0,statement,False,fiqa
+701,What are the ins/outs of writing-off part of one's rent for working at home?,hybrid,bm25,0.0,what,False,fiqa
+715,what would you do with $100K saving?,dense,bm25,0.0,what,False,fiqa
+721,What are “upstream investments” and “downstream investments” in this context?,dense,dense,0.0,what,False,fiqa
+744,What options are available for a home loan with poor credit but a good rental history?,hybrid,dense,0.20210734650054757,what,False,fiqa
+750,Paid part of my state refund back last year; now must declare the initial amount as income?,hybrid,hybrid,0.0,statement,False,fiqa
+753,Taxes due for hobbyist Group Buy,dense,bm25,0.0,statement,False,fiqa
+766,Will the ex-homeowner still owe money after a foreclosure?,dense,dense,0.0,yesno,False,fiqa
+776,"Can saving/investing 15% of your income starting age 25, likely make you a millionaire?",dense,dense,0.0,yesno,False,fiqa
+810,Can I open a bank account in the US remotely? Will I pay taxes for the money on it?,bm25,hybrid,0.38685280723454163,yesno,False,fiqa
+813,Income Tax and Investments,dense,dense,0.0,statement,False,fiqa
+849,Accounting for reimbursements that exceed actual expenses,hybrid,dense,0.0,statement,False,fiqa
+852,Dalbar: How can the average investor lose money?,dense,bm25,0.5109561349898866,statement,False,fiqa
+853,What will my taxes be as self employed?,hybrid,hybrid,0.0,what,False,fiqa
+858,Is it bad practice to invest in stocks that fluctuate by single points throughout the day?,dense,bm25,0.0,yesno,False,fiqa
+859,"Any reason to keep around my account with my old, 'big' bank?",bm25,hybrid,0.18457569677956817,statement,False,fiqa
+864,Why use accounting software like Quickbooks instead of Excel spreadsheets?,hybrid,dense,0.055840773659939336,why,False,fiqa
+879,Capital improvement and depreciation in restaurant LLC,hybrid,bm25,0.0,statement,False,fiqa
+885,How long do credit cards keep working after you disappear?,bm25,bm25,0.0,how,False,fiqa
+895,California tells me I didn't file documents for an LLC that isn't mine. What do I do?,hybrid,bm25,0.0,statement,False,fiqa
+904,How do I set up Quickbooks for a small property rental company that holds its properties in separate LLC's?,bm25,bm25,0.0,how,False,fiqa
+928,How can I determine if a FHA loan refinance offer is from a reputable lender,bm25,dense,0.5109559939712153,how,False,fiqa
+929,Freelancer: Should I start a second bank account?,bm25,bm25,0.0,statement,False,fiqa
+932,Is freelance income earned by a U.S. citizen while living abroad subject to state income tax?,dense,hybrid,0.11314719276545837,yesno,True,fiqa
+939,How to correct a tax return filed electronically and already approved?,bm25,dense,0.6309297535714575,how,False,fiqa
+945,Paid by an American company but working from France: where should I pay taxes?,hybrid,bm25,0.0,statement,False,fiqa
+957,How can I withdraw money from my LLC?,dense,hybrid,0.46927872602275644,how,False,fiqa
+988,Where should I invest my savings?,dense,bm25,0.0,wh_other,False,fiqa
+1074,How common is “pass-through” health insurance?,bm25,dense,1.0,how,False,fiqa
+1085,How do disputed debts work on credit reports?,bm25,bm25,0.0,how,False,fiqa
+1090,Need a formula to determine monthly payments received at time t if I'm reinvesting my returns,dense,bm25,0.0,statement,False,fiqa
+1150,How are the best way to make and save money at 22 years old,bm25,bm25,0.0,how,False,fiqa
+1157,Personal taxes for Shopify / Paypal shop?,dense,bm25,0.0,statement,False,fiqa
+1159,what is the best way to do a freelancing job over the summer for a student,hybrid,bm25,0.0,what,False,fiqa
+1198,What are the consequences of IRS “reclassification” on both employer and employee?,hybrid,bm25,0.0,what,False,fiqa
+1230,How does Walmart account their expired food,bm25,bm25,0.0,how,False,fiqa
+1281,How FTB and IRS find mistakes in amended tax returns? Are their processes reliable?,bm25,bm25,0.0,how,False,fiqa
+1284,Tax consequences when foreign currency changes in value,hybrid,bm25,0.0,statement,False,fiqa
+1297,Why aren't there solutions for electronic itemized receipt for retail in-store purchases?,hybrid,hybrid,0.0,why,False,fiqa
+1306,"I made an investment with a company that contacted me, was it safe?",hybrid,hybrid,0.0,statement,False,fiqa
+1309,Why does FlagStar Bank harass you about payments within grace period?,dense,hybrid,0.0069419569764335165,why,True,fiqa
+1310,Is is possible to take a mortgage using Bitcoin as collateral?,dense,dense,0.0,yesno,False,fiqa
+1321,"Are social media accounts (e.g. YouTube, Twitter, Instagram, etc.) considered assets?",dense,bm25,0.0,yesno,True,fiqa
+1322,Is this follow-up after a car crash a potential scam?,dense,dense,0.0,yesno,False,fiqa
+1391,How is taxation for youtube/twitch etc monetization handled in the UK?,bm25,dense,0.16716045496620227,how,False,fiqa
+1393,"Which is better when working as a contractor, 1099 or incorporating?",hybrid,dense,0.4093525598125299,wh_other,False,fiqa
+1415,I am not VAT registered. Do I need to buy from my supplier with excl VAT prices or incl VAT?,hybrid,bm25,0.0,statement,False,fiqa
+1416,US resident with Canadian income via T4A-NR,bm25,bm25,0.0,statement,False,fiqa
+1441,What's the difference between Market Cap and NAV?,hybrid,dense,0.0,what,False,fiqa
+1451,"How do you find an ethical, honest independent insurance broker in Canada?",bm25,dense,0.6989700043360187,how,False,fiqa
+1469,Why do some companies report how well their EBITDA performed even if their overall net profit did equally well?,hybrid,bm25,0.0,why,False,fiqa
+1530,"What is the proper way to report additional income for taxes (specifically, Android development)?",hybrid,dense,0.17319681505689122,what,False,fiqa
+1670,Investing in hemp producers in advance of possible legalization in Canada?,dense,bm25,0.0,statement,False,fiqa
+1676,W2 vs 1099 Employee status,bm25,dense,0.1468495870503021,statement,False,fiqa
+1736,How can people have such high credit card debts?,bm25,hybrid,0.10699313236726382,how,False,fiqa
+1748,"How high should I set my KickStarter funding goal in order to have $35,000 left over?",dense,hybrid,0.14126697285982903,how,True,fiqa
+1783,Freelancing Tax implication,hybrid,bm25,0.0,statement,False,fiqa
+1812,splitting a joint mortgage - one owner in home,dense,dense,0.0,statement,False,fiqa
+1815,Rules for SEP contributions in an LLC?,dense,bm25,0.0,statement,False,fiqa
+1819,Found an old un-cashed paycheck. How long is it good for? What to do if it's expired?,dense,dense,0.0,statement,False,fiqa
+1824,Is there a way to open a U.S. bank account for my LLC remotely?,dense,dense,0.0,yesno,True,fiqa
+1826,"Is the contribution towards Employment Insurance (EI) wasted if I never get fired, or are my premiums refunded?",hybrid,dense,0.038000852940416996,yesno,False,fiqa
+1832,Warren Buffett and Charles Munger advice for small investors?,dense,bm25,0.20025319549806447,statement,False,fiqa
+1871,Is there any US bank that does not charge for incoming wire transfers?,hybrid,hybrid,0.0,yesno,False,fiqa
+1877,"As a Sole Proprietor, will “employer” Solo 401k contributions count towards gross income?",hybrid,bm25,0.0,statement,False,fiqa
+1889,Reporting financial gains from my online store,hybrid,bm25,0.0,statement,False,fiqa
+1915,Should I pay a company who failed to collect VAT from me over 6 months ago?,hybrid,hybrid,0.0,yesno,False,fiqa
+1920,Clarification on student expenses - To file the tax for the next year,hybrid,bm25,0.0,statement,False,fiqa
+1933,UK sole trader who often buys products/services on behalf of clients – do I deduct from declared income or claim as allowable expenses?,hybrid,bm25,0.0,statement,False,fiqa
+1948,Which colors can one use to fill out a check in the US?,hybrid,dense,0.0,wh_other,False,fiqa
+1994,Does the IRS reprieve those who have to commute for work?,dense,hybrid,0.22294011127043423,yesno,False,fiqa
+2010,Paypal website donations without being a charity,hybrid,dense,0.5414554869358603,statement,False,fiqa
+2051,Where to find the 5 or 10 year returns for a mutual fund?,dense,bm25,0.0,wh_other,False,fiqa
+2070,"Advantage of credit union or local community bank over larger nationwide banks such as BOA, Chase, etc.?",hybrid,bm25,0.2671713795222089,statement,False,fiqa
+2075,Are stories of turning a few thousands into millions by trading stocks real?,hybrid,dense,0.5341507619858867,yesno,False,fiqa
+2076,Can vet / veterinary bills be considered deductions (tax-deductible) for Income Tax purposes [Canada]?,hybrid,dense,1.0,yesno,False,fiqa
+2088,How would I go about selling the stock of a privately held company?,dense,bm25,0.0,how,False,fiqa
+2108,Can I pay taxes using bill pay from my on-line checking account?,bm25,bm25,0.0,yesno,False,fiqa
+2118,What happened in Argentina in 2001 bank sector? did the banks closed? all or some?,hybrid,bm25,0.0,what,False,fiqa
+2154,"What tax software automatically determines the best filing status, etc?",hybrid,bm25,0.0,what,False,fiqa
+2181,What are the risks & rewards of being a self-employed independent contractor / consultant vs. being a permanent employee?,hybrid,bm25,0.0,what,False,fiqa
+2183,Why are there many small banks and more banks in the U.S.?,dense,dense,0.0,why,True,fiqa
+2204,What's an economic explanation for why greeting cards are so expensive?,hybrid,dense,0.09677770877090586,what,False,fiqa
+2264,Personal Tax Return software for Linux?,dense,hybrid,0.22629438553091674,statement,False,fiqa
+2296,How does a bank make money on an interest free secured loan?,bm25,dense,0.15132063541529195,how,False,fiqa
+2306,To whom should I report fraud on both of my credit cards?,hybrid,bm25,0.0,statement,False,fiqa
+2316,What exchange rate does El Al use when converting final payment amount to shekels?,hybrid,bm25,0.0,what,False,fiqa
+2318,F1 student and eBay selling tax,dense,dense,0.0,statement,True,fiqa
+2330,How can I determine if a debt consolidation offer is real or a scam?,bm25,bm25,0.0,how,False,fiqa
+2334,How do you determine “excess cash” for Enterprise Value calculations from a balance sheet?,dense,dense,0.0,how,False,fiqa
+2348,Why can't you just have someone invest for you and split the profits (and losses) with him?,dense,hybrid,0.22054614322343458,why,False,fiqa
+2376,Why do gas stations charge different amounts in the same local area?,hybrid,dense,0.08431423425588569,why,False,fiqa
+2383,Should I Purchase Health Insurance Through My S-Corp,dense,bm25,0.22629438553091674,yesno,False,fiqa
+2384,Tax: 1099 paper form,bm25,dense,0.2440769463369159,statement,False,fiqa
+2385,"As director, can I invoice my self-owned company?",hybrid,bm25,0.0,statement,False,fiqa
+2388,Do financial advisors get better deals on mortgages?,dense,bm25,0.0,yesno,False,fiqa
+2395,Freelance site with lowest commission fees?,hybrid,bm25,0.36907024642854247,statement,False,fiqa
+2398,Frustrated Landlord,hybrid,bm25,0.0,statement,False,fiqa
+2399,Where do web sites get foreign exchange currency rate / quote information?,hybrid,dense,0.0,wh_other,False,fiqa
+2400,Will I be paid dividends if I own shares?,dense,dense,0.0,yesno,False,fiqa
+2407,How long to wait after getting a mortgage to increase my credit limit?,dense,bm25,0.24630238874073,how,False,fiqa
+2416,Why should a company go public?,dense,dense,0.0,why,False,fiqa
+2423,At what age should I start or stop saving money?,dense,dense,0.0,statement,False,fiqa
+2443,What are some way to transfer money from Hong Kong to India on a monthly basis?,dense,dense,0.0,what,False,fiqa
+2445,How do I notify the IRS of a new member to an LLC?,bm25,bm25,0.0,how,False,fiqa
+2460,What are the consequences of not respecting a notice period when leaving a job?,hybrid,dense,0.09397456446531771,what,False,fiqa
+2465,Can capital expenses for volunteer purposes be deducted from income?,hybrid,bm25,0.0,yesno,False,fiqa
+2472,How do I deal with a mistaken attempt to collect a debt from me that is owed by someone else?,bm25,dense,0.13565197343244778,how,False,fiqa
+2486,"Is working on a W2 basis, with benefits paid to me, a good idea?",bm25,dense,0.36907024642854247,yesno,False,fiqa
+2498,How do I calculate tax liability on the turnover of a small vendor?,dense,bm25,0.0,how,False,fiqa
+2513,How does revenue shared with someone else go into my tax return in Canada?,bm25,dense,0.43067655807339306,how,False,fiqa
+2516,Which banks have cash-deposit machines in Germany?,hybrid,dense,0.1301266833307005,wh_other,False,fiqa
+2549,How to graph the market year over year? for example Dow Jones Index,dense,dense,0.0,how,False,fiqa
+2551,How to find cheaper alternatives to a traditional home telephone line?,bm25,dense,1.0,how,False,fiqa
+2568,How to pay with cash when car shopping?,dense,dense,0.0,how,False,fiqa
+2579,What to do when a job offer is made but with a salary less than what was asked for?,hybrid,dense,0.15130120674940675,what,False,fiqa
+2580,Stock market vs. baseball card trading analogy,hybrid,bm25,0.0,statement,False,fiqa
+2587,Typically how many digits are in a cheque number?,dense,dense,0.0,statement,False,fiqa
+2589,How can I detect potential fraud in a company before investing in them?,bm25,dense,0.11454011842851253,how,False,fiqa
+2590,Are non-residents or foreigners permitted to buy or own shares of UK companies?,hybrid,dense,0.28773693348540375,yesno,False,fiqa
+2593,Am I “cheating the system” by opening up a tiny account with a credit union and then immediately applying for a huge loan?,hybrid,hybrid,0.0,statement,False,fiqa
+2598,Is it possible for US retail forex traders to trade exotic currencies?,hybrid,hybrid,0.0,yesno,False,fiqa
+2648,How does unemployment insurance work?,bm25,bm25,0.0,how,False,fiqa
+2676,Tax question about selling a car,hybrid,dense,0.20025319549806447,statement,False,fiqa
+2685,What ways are there for us to earn a little extra side money?,dense,dense,0.0,what,False,fiqa
+2695,"Buy a parking spot and rent it out, or invest savings in an interest-bearing account?",dense,bm25,0.0,statement,False,fiqa
+2713,Physical Checks - Mailing,hybrid,hybrid,0.0,statement,False,fiqa
+2724,How do you determine the dividend payout date for Mutual Funds?,dense,hybrid,0.29254855715305106,how,False,fiqa
+2737,What to do with an old building to get money,dense,dense,0.0,what,False,fiqa
+2747,What evidence do I need to declare tutoring income on my income tax?,hybrid,dense,0.030645620126519446,what,False,fiqa
+2749,Is it possible to create a self-managed superannuation fund to act as a mortage offset? (Australia),dense,dense,0.0,yesno,False,fiqa
+2790,Should I pay more than 20% down on a home?,dense,dense,0.0,yesno,False,fiqa
+2801,If I deposit money as cash does it count as direct deposit?,dense,dense,0.0,statement,False,fiqa
+2856,How can I cash out a check internationally?,bm25,dense,0.6542448095688422,how,False,fiqa
+2857,"I have around 60K $. Thinking about investing in Oil, how to proceed?",dense,dense,0.0,statement,False,fiqa
+2880,Can I transfer my investment property into a SMSF?,dense,bm25,0.0,yesno,False,fiqa
+2885,Merits of buying apartment houses and renting them,dense,bm25,0.0,statement,False,fiqa
+2891,May I claim money earned but not received in 2012,bm25,dense,0.5,statement,False,fiqa
+2895,Where should a young student put their money?,dense,bm25,0.0,wh_other,False,fiqa
+2903,How should I file my taxes as a contractor?,dense,bm25,0.0,how,False,fiqa
+2923,Should I give to charity by check or credit card?,bm25,dense,0.4412576003965277,yesno,False,fiqa
+2964,Unmarried Couple Splitting up with Joint Ownership of Home,dense,bm25,0.0,statement,False,fiqa
+2968,Should I prioritize retirement savings inside of my HSA?,dense,dense,0.0,yesno,False,fiqa
+2994,Work on the side for my wife's company,dense,hybrid,0.2671713795222089,statement,False,fiqa
+3006,"Strategies for putting away money for a child's future (college, etc.)?",dense,hybrid,0.11168154731987881,statement,False,fiqa
+3008,What are my chances at getting a mortgage with Terrible credit but High income,hybrid,dense,0.3903800499921017,what,False,fiqa
+3014,What investments are positively related to the housing market decline?,hybrid,hybrid,0.0,what,False,fiqa
+3033,Tax consequences of changing state residency?,hybrid,dense,0.22629438553091674,statement,False,fiqa
+3039,Can increasing my tax withholding from my full-time job cover FICA taxes for my freelance work?,hybrid,bm25,0.36907024642854247,yesno,False,fiqa
+3049,How to calculate my estimated taxes. 1099 MISC + Self Employment,bm25,dense,0.14469126912471347,how,False,fiqa
+3051,What items are exempt from the VAT? [U.K.],dense,dense,0.0,what,True,fiqa
+3067,Should I make extra payments to my under water mortgage or increase my savings?,dense,bm25,0.0,yesno,False,fiqa
+3085,How long can I convert 401(k) to Roth 401(k)?,bm25,dense,0.9197207891481876,how,False,fiqa
+3091,Am I considered in debt if I pay a mortgage?,hybrid,dense,0.3266002065243603,statement,False,fiqa
+3103,"AVS Address Verification System of BOTH Credit and Debit Cards - WHERE, HOW?",hybrid,dense,0.36907024642854247,statement,False,fiqa
+3115,How can I live outside of the rat race of American life with 300k?,bm25,hybrid,0.11706259313796358,how,False,fiqa
+3125,"Claiming mileage allowances, what are the rules/guidelines?",hybrid,dense,0.5693234419266069,statement,False,fiqa
+3148,Can a car company refuse to give me a copy of my contract or balance details?,hybrid,bm25,0.0,yesno,False,fiqa
+3149,Tips for insurance coverage for one-man-teams,dense,bm25,0.19342640361727081,statement,False,fiqa
+3177,Vanguard ETF vs mutual fund,dense,bm25,0.18154179253735267,statement,False,fiqa
+3179,"Calculation, timing, and taxes related to profit distribution of an S-corp?",dense,dense,0.0,statement,False,fiqa
+3186,United States Treasury Not Endorsing Checks,hybrid,hybrid,0.0,statement,False,fiqa
+3189,Diversify my retirement investments with a Roth IRA,dense,bm25,0.0,statement,False,fiqa
+3254,Why do people buy US dollars on the black market?,dense,hybrid,0.02589348210637321,why,False,fiqa
+3264,Pros and Cons of Interest Only Loans,dense,hybrid,0.08794381576609644,statement,False,fiqa
+3357,Why big clients want the contractor to be incorporated before giving them work,hybrid,hybrid,0.0,why,False,fiqa
+3369,Why should one only contribute up to the employer's match in a 401(k)?,dense,hybrid,0.08747171410140821,why,False,fiqa
+3394,What is the easiest way to back-test index funds and ETFs?,dense,dense,0.0,what,False,fiqa
+3404,"In US, is it a good idea to hire a tax consultant for doing taxes?",hybrid,hybrid,0.0,statement,False,fiqa
+3405,Non Resident aliens - Question of standard vs itemized,hybrid,dense,0.2890648263178879,statement,False,fiqa
+3446,What's the difference between Term and Whole Life insurance?,hybrid,dense,0.32044629769703364,what,False,fiqa
+3451,Should you keep your stocks if you are too late to sell?,dense,dense,0.0,yesno,False,fiqa
+3453,How does spot-futures arbitrage work in the gold market?,dense,bm25,0.44470182234908084,how,False,fiqa
+3480,Why is OkPay not allowed in the United States?,dense,dense,0.0,why,True,fiqa
+3490,Tax Witholding for Stock Sale,dense,bm25,0.0,statement,False,fiqa
+3500,Why invest in becoming a landlord?,dense,bm25,0.15605753335803135,why,False,fiqa
+3503,Is there any instance where less leverage will get you a better return on a rental property?,dense,dense,0.0,yesno,False,fiqa
+3512,"As an employee, when is it inappropriate to request to see your young/startup company's financial statements?",hybrid,dense,0.3065735963827292,statement,False,fiqa
+3528,"In the US, does getting a loan with a cosigner, help your credit rating?",hybrid,bm25,0.0,statement,False,fiqa
+3530,How to exclude stock from mutual fund,bm25,dense,0.2960819109658652,how,False,fiqa
+3534,Why do dishonour fees exist?,bm25,bm25,0.0,why,False,fiqa
+3566,"Where can I buy stocks if I only want to invest a little bit at a time, and not really be involved in trading?",hybrid,dense,0.16716045496620224,wh_other,False,fiqa
+3569,Funds in closed bank account have gone to the government,hybrid,hybrid,0.0,statement,False,fiqa
+3594,"If I were to get into a life situation where I would not be able to make regular payments, do lenders typically provide options other than default?",hybrid,hybrid,0.0,statement,False,fiqa
+3612,How can I buy and sell the same stock on the same day?,dense,dense,0.0,how,False,fiqa
+3615,My previous and current employers both use Fidelity for 401(k). Does it make sense to rollover?,dense,dense,0.0,statement,False,fiqa
+3625,What should I do with my paper financial documents?,hybrid,dense,0.2671713795222089,what,False,fiqa
+3682,Short selling - lender's motivation,dense,dense,0.0,statement,False,fiqa
+3683,Can I trust the Motley Fool?,dense,dense,0.0,yesno,False,fiqa
+3694,Has anyone created a documentary about folks who fail to save enough for retirement?,hybrid,bm25,0.0,yesno,False,fiqa
+3724,Should you always max out contributions to your 401k?,dense,dense,0.0,yesno,False,fiqa
+3735,Shorting Stocks And Margin Account Minimum,dense,dense,0.0,statement,False,fiqa
+3759,Simplifying money management,dense,bm25,0.0,statement,False,fiqa
+3767,What should I be doing to protect myself from identity theft?,hybrid,bm25,0.0,what,False,fiqa
+3771,Best way to buy Japanese yen for travel?,dense,dense,0.0,statement,False,fiqa
+3781,What is the rough estimate of salary value for a taxpayer to pay AMT?,hybrid,hybrid,0.0,what,False,fiqa
+3789,How to work around the Owner Occupancy Affidavit to buy another home in less than a year?,bm25,hybrid,0.029071356760341893,how,False,fiqa
+3791,"""When people say 'Interest rates are at all time low!"""" … Which interest rate are they actually referring to?""",hybrid,bm25,0.06747890804517598,statement,False,fiqa
+3801,Can a bunch of wealthy people force Facebook to go public?,dense,bm25,0.0,yesno,False,fiqa
+3822,How to change a large quantity of U.S. dollars into Euros?,dense,dense,0.0,how,True,fiqa
+3829,Are all VISA cards connected with bank accounts?,dense,bm25,0.0,yesno,False,fiqa
+3830,US citizen transferring money to Indian fiance to buy property,dense,bm25,0.5,statement,False,fiqa
+3837,"Opening a Roth IRA account, what is the fee structure for Vanguard, Scottrade and TIAA-CREF",hybrid,bm25,0.13092975357145753,statement,False,fiqa
+3859,Buying an investment property in Australia - what are the advantages and disadvantages of building a house vs buying an existing one?,hybrid,dense,0.43067655807339306,statement,False,fiqa
+3875,Does freedom to provide services allow me contracting in Germany without paying taxes there (but in my home EU country)?,hybrid,dense,0.0,yesno,False,fiqa
+3888,Why I can't view my debit card pre-authorized amounts?,dense,bm25,0.0,why,False,fiqa
+3909,How to rescue my money from negative interest?,dense,dense,0.0,how,False,fiqa
+3932,How do historically low interest rates affect real estate prices?,bm25,dense,0.3065735963827292,how,False,fiqa
+3934,Should market based health insurance premiums be factored into 6 months emergency fund savings?,hybrid,bm25,0.3903800499921017,yesno,False,fiqa
+3995,"I have more than $250,000 in a US Bank account… mistake?",bm25,bm25,0.0,statement,False,fiqa
+4007,What is a reasonable salary for the owner and sole member of a small S-Corp?,hybrid,hybrid,0.0,what,False,fiqa
+4011,How can I deal with a spouse who compulsively spends?,dense,dense,0.0,how,False,fiqa
+4019,How and Should I Invest (As a college 18 year old with minimal living expenses)?,bm25,hybrid,0.043970954719794814,how,False,fiqa
+4031,28 years old and just inherited large amount of money and real estate - unsure what to do with it,dense,bm25,0.0,statement,False,fiqa
+4037,How separate individual expenses from family expenses in Gnucash?,bm25,bm25,0.0,how,False,fiqa
+4047,Does doing your “research”/“homework” on stocks make any sense?,dense,bm25,0.044170406768245574,yesno,False,fiqa
+4071,"If our economy crashes, and cash is worthless, should i buy gold or silver",hybrid,bm25,0.0,statement,False,fiqa
+4084,What industries soar when oil prices go up?,hybrid,dense,0.6543153427995747,what,False,fiqa
+4102,How can I determine if my rate of return is “good” for the market I am in?,dense,dense,0.0,how,False,fiqa
+4103,What causes US Treasury I bond fixed interest to increase?,hybrid,bm25,0.0,what,False,fiqa
+4105,As an investor what are side effects of Quantitative Easing in US and in EU?,hybrid,bm25,0.0,statement,False,fiqa
+4116,Would the effects of an anticipated default by a nation be mostly symbolic?,hybrid,dense,0.3065735963827292,yesno,False,fiqa
+4125,Alternative means of salary for my employees,hybrid,bm25,0.0,statement,False,fiqa
+4142,Relation between inflation rates and interest rates,hybrid,dense,0.24630238874073007,statement,False,fiqa
+4153,How do I invest in emerging markets,dense,bm25,0.0,how,False,fiqa
+4179,Why could the serious financial woes of some EU member states lead to the end of the Euro?,dense,hybrid,0.31546487678572877,why,False,fiqa
+4188,Why is the stock market rising after Trump's attack on the TPP?,dense,bm25,0.0,why,False,fiqa
+4205,How and why does the exchange rate of a currency change almost everyday?,bm25,dense,0.2960819109658652,how,False,fiqa
+4233,"Are personal finance / money management classes taught in high school, anywhere?",dense,dense,0.0,yesno,False,fiqa
+4265,Does it make any sense to directly contribute to reducing the US national debt?,dense,hybrid,0.09982846295547665,yesno,False,fiqa
+4286,"Given advice “buy term insurance and invest the rest”, how should one “invest the rest”?",dense,dense,0.0,statement,False,fiqa
+4289,Does the currency exchange rate contain any additional information at all?,hybrid,dense,0.6131471927654584,yesno,False,fiqa
+4306,How do currency markets work? What factors are behind why currencies go up or down?,dense,bm25,0.29509727947917697,how,False,fiqa
+4312,Is it true that 90% of investors lose their money?,dense,bm25,0.27290937793893755,yesno,False,fiqa
+4335,What is the US Fair Tax?,hybrid,dense,0.1510196182278053,what,False,fiqa
+4339,What could happen to Detroit Municipal bonds because of Detroit's filing for bankruptcy?,hybrid,dense,0.0,what,False,fiqa
+4394,"Transfer $50k to another person's account (in California, USA)",dense,bm25,0.0,statement,False,fiqa
+4409,My friend wants to put my name down for a house he's buying. What risks would I be taking?,dense,dense,0.0,statement,False,fiqa
+4411,How does the importance of a cash emergency fund change when you live in a country with nationalized healthcare?,bm25,bm25,0.0,how,False,fiqa
+4414,Do high interest rates lead to higher bond yields or lower?,hybrid,hybrid,0.0,yesno,False,fiqa
+4415,How much is inflation?,dense,bm25,0.0,how,False,fiqa
+4433,When should you use an actively managed mutual fund in a 401k?,dense,bm25,0.0,wh_other,False,fiqa
+4447,Should I always hold short term bonds till maturity?,dense,bm25,0.6845351232142712,yesno,False,fiqa
+4464,Are Australian mutual fund fees large compared to US?,hybrid,hybrid,0.0,yesno,False,fiqa
+4465,How to donate to charity that will make a difference?,dense,bm25,0.0,how,False,fiqa
+4484,Has the likelihood of getting a lower interest rate by calling & asking been reduced by recent credit card regulations?,hybrid,dense,0.13092975357145753,yesno,False,fiqa
+4499,Is investing exlusively in a small-cap index fund a wise investment?,bm25,bm25,0.0,yesno,False,fiqa
+4500,What to ask Warren Buffet at the Berkshire Hathaway shareholder meeting?,hybrid,bm25,0.0,what,False,fiqa
+4504,what is the best way of investment which gives returns forever?,dense,dense,0.0,what,False,fiqa
+4514,"What intrinsic, non-monetary value does gold have as a commodity?",hybrid,dense,0.07681821449897541,what,False,fiqa
+4523,What should I do with my $25k to invest as a 20 years old?,dense,hybrid,0.10699313236726378,what,False,fiqa
+4539,How should I save money if the real interest rate (after inflation) is negative?,dense,hybrid,0.17723928678404774,how,False,fiqa
+4571,"HSBC Hong Kong's “Deposit Plus” Product: What is it, and what strategies to employ?",dense,hybrid,0.026726854431316394,statement,False,fiqa
+4600,"Why government bonds fluctuate so much, even though interest rates don't change that often?",hybrid,dense,0.5,why,False,fiqa
+4605,"If the U.S. defaults on its debt, what will happen to my bank money?",dense,dense,0.0,statement,True,fiqa
+4615,Are solar cell panels and wind mills worth the money?,dense,hybrid,0.003232392379434401,yesno,False,fiqa
+4640,What can my relatives do to minimize their out of pocket expenses on their fathers estate,hybrid,bm25,0.0,what,False,fiqa
+4641,Where should I park my rainy-day / emergency fund?,dense,dense,0.0,wh_other,False,fiqa
+4678,"Finance, Cash or Lease?",dense,bm25,0.0,statement,False,fiqa
+4681,How to fix Finance::Quote to pull quotes in GnuCash,dense,bm25,0.0,how,True,fiqa
+4700,Better to get loan from finance company or bank considering the drop of credit score?,hybrid,bm25,0.0,statement,False,fiqa
+4714,Personal finance app where I can mark transactions as “reviewed”?,hybrid,hybrid,0.0,statement,False,fiqa
+4756,What is the formula for the Tesla Finance calculation?,hybrid,bm25,0.0,what,False,fiqa
+4767,New car: buy with cash or 0% financing,dense,bm25,0.13120507751234178,statement,False,fiqa
+4775,Should I finance a car to build credit for a mortgage next year?,dense,hybrid,0.31546487678572877,yesno,False,fiqa
+4777,How to finance necessary repairs to our home in order to sell it?,dense,bm25,0.0,how,False,fiqa
+4785,What is the difference between a structured collar and a normal collar in finance?,hybrid,hybrid,0.0,what,False,fiqa
+4804,How do financial services aimed at women differ from conventional services?,bm25,hybrid,0.6240505200038379,how,False,fiqa
+4813,Dealer Financing Fell Through on vehicle purchase: Scam?,hybrid,hybrid,0.0,statement,False,fiqa
+4823,"Close to retirement & we may move within 7 years. Should we re-finance our mortgage, or not?",hybrid,bm25,0.0,statement,False,fiqa
+4827,Are all financial advisors compensated in the same way?,hybrid,dense,0.6989700043360187,yesno,False,fiqa
+4837,"When applying for a mortgage, can it also cover outstanding debts?",hybrid,bm25,0.0,wh_other,False,fiqa
+4844,"How to read bond yield quotes? What do the time, coupon, price, yield, and time mean?",dense,hybrid,0.23719771276929624,how,False,fiqa
+4845,What is the difference between fund and portfolio?,hybrid,hybrid,0.0,what,False,fiqa
+4846,Is there anything comparable to/resembling CNN's Fear and Greed Index?,dense,dense,0.0,yesno,False,fiqa
+4863,How to calculate new price for bond if yield increases,dense,dense,0.0,how,False,fiqa
+4865,Why are historical prices of stocks different on different websites? Which one should I believe?,hybrid,bm25,0.0,why,False,fiqa
+4920,Does financing a portfolio on margin affect the variance of a portfolio?,hybrid,dense,0.0,yesno,False,fiqa
+4942,find stock composition of a publicly traded fund,dense,bm25,0.0,statement,False,fiqa
+4946,Something looks off about Mitsubishi financial data,hybrid,bm25,0.0,statement,False,fiqa
+4955,How to calculate the value of a bond that is priced to yield X%,dense,bm25,0.0,how,False,fiqa
+4962,Net Cash Flows from Selling the Bond and Investing,dense,bm25,0.0,statement,False,fiqa
+4968,Reasons behind a large price movement of a penny stock without any recent news releases?,hybrid,bm25,0.2890648263178879,statement,False,fiqa
+4981,Where can I find open source portfolio management software?,hybrid,bm25,0.0,wh_other,False,fiqa
+4999,Looking for a good source for Financial Statements,dense,dense,0.0,statement,False,fiqa
+5021,"Is there a more flexible stock chart service, e.g. permitting choice of colours when comparing multiple stocks?",dense,bm25,0.0,yesno,True,fiqa
+5030,Why pay for end-of-day historical prices?,hybrid,bm25,0.0,why,False,fiqa
+5045,Why are we taxed on revenue and companies on profit?,hybrid,hybrid,0.0,why,False,fiqa
+5054,How to stress test an investment plan?,dense,bm25,0.0,how,False,fiqa
+5061,What fiscal scrutiny can be expected from IRS in early retirement?,hybrid,bm25,0.0,what,False,fiqa
+5064,How much should a graduate student attempt to save?,dense,dense,0.0,how,False,fiqa
+5067,LLC: Where should the funds for initial startup costs come from?,hybrid,hybrid,0.0,statement,False,fiqa
+5080,Is there a standard or best practice way to handle money from an expiring UTMA account?,dense,bm25,0.0,yesno,False,fiqa
+5083,Co-signer deceased,hybrid,dense,0.6131471927654584,statement,False,fiqa
+5085,What is vested stock and yearly dividends?,dense,bm25,0.5,what,False,fiqa
+5086,Mortgage loan implications when tearing down existing house and building new one?,hybrid,dense,0.0,statement,False,fiqa
+5090,Should I take a student loan to pursue my undergraduate studies in France?,dense,hybrid,0.07949242579302271,yesno,False,fiqa
+5125,Regarding Australian CBS takeover of TEN,hybrid,bm25,1.0,statement,False,fiqa
+5134,Why does Yahoo Finance's data for a Vanguard fund's dividend per share not match the info from Vanguard?,dense,bm25,0.41972078914818756,why,False,fiqa
+5150,What credit card information are offline US merchants allowed to collect for purposes other than the transaction?,hybrid,bm25,0.0,what,False,fiqa
+5155,"For insurance, why should you refuse $4,000/year for only 10 years and prefer $500/year indefinitely?",bm25,hybrid,0.5,statement,False,fiqa
+5172,does interest payment on loan stay the same if I pay early,hybrid,bm25,0.0,yesno,False,fiqa
+5178,Formula that predicts whether one is better off investing or paying down debt,dense,hybrid,0.13120507751234178,statement,False,fiqa
+5185,Invest in low cost small cap index funds when saving towards retirement?,dense,bm25,0.0,statement,False,fiqa
+5196,I might use a credit card convenience check. What should I consider?,hybrid,hybrid,0.0,statement,False,fiqa
+5206,Is it a good idea to get an unsecured loan to pay off a credit card that won't lower a high rate?,dense,bm25,0.0,yesno,False,fiqa
+5228,How does the bank/IRS know whether a bank transfer over $14k is a gift or loan repayment?,bm25,bm25,0.0,how,False,fiqa
+5231,Where to find CSV or JSON data for publicly traded companies listed with their IPO date?,hybrid,bm25,0.0,wh_other,False,fiqa
+5241,Mortgage vs. Cash for U.S. home buy now,dense,dense,0.0,statement,True,fiqa
+5254,How do I calculate the quarterly returns of a stock index?,dense,dense,0.0,how,False,fiqa
+5255,Thrift Saving Plan (TSP) Share Price Charts,dense,hybrid,0.08659840752844572,statement,False,fiqa
+5264,Does a company's stock price give any indication to or affect their revenue?,hybrid,hybrid,0.0,yesno,False,fiqa
+5271,Why are auto leases stubbornly strict about visa status and how to work around that?,hybrid,hybrid,0.0,why,False,fiqa
+5331,Exercises of employee share options,dense,bm25,0.0,statement,False,fiqa
+5343,“International credit report” for French nationals?,hybrid,bm25,0.0,statement,False,fiqa
+5347,car loan life insurance,dense,dense,0.0,statement,False,fiqa
+5356,Historical stock prices: Where to find free / low cost data for offline analysis?,hybrid,dense,0.20795512776127434,statement,False,fiqa
+5369,Paying for things on credit and immediately paying them off: any help for credit rating?,hybrid,bm25,0.0,statement,False,fiqa
+5374,What were the main causes of the spike and drop of DRYS's stock price?,hybrid,bm25,0.0,what,False,fiqa
+5380,"Can somebody explain “leveraged debt investment positions” and “exposures” in this context for me, please?",hybrid,bm25,0.0,yesno,False,fiqa
+5402,Is it impossible to get a home loan with a poor credit history after a divorce?,dense,dense,0.0,yesno,False,fiqa
+5410,Dealership made me the secondary owner to my own car,hybrid,dense,0.14126697285982903,statement,False,fiqa
+5422,"What are some good books for learning stocks, bonds, derivatives e.t.c for beginner with a math background?",dense,hybrid,0.13905617951077562,what,True,fiqa
+5427,How do auto-loan payments factor into taxes for cars that are solely used by dependent(s)?,dense,bm25,0.0,how,False,fiqa
+5460,Paying off a loan with a loan to get a better interest rate,dense,bm25,0.0,statement,False,fiqa
+5464,Resources on Buying Rental Properties,dense,bm25,0.0,statement,False,fiqa
+5503,Tax considerations for selling a property below appraised value to family?,hybrid,bm25,0.042505473810138306,statement,False,fiqa
+5505,Can I deduct interest and fees on a loan for qualified medical expenses?,hybrid,bm25,0.0,yesno,False,fiqa
+5511,Pay off car loan entirely or leave $1 until the end of the loan period?,dense,bm25,0.0,statement,False,fiqa
+5534,How does “taking over payments” work?,bm25,dense,0.38685280723454163,how,False,fiqa
+5549,Pros / cons of being more involved with IRA investments [duplicate],dense,bm25,0.0,statement,False,fiqa
+5585,Is there any site you can find out about the 'bonus features' of credit cards?,dense,bm25,0.0,yesno,False,fiqa
+5592,Are “hard money loans” meant only for real estate?,dense,bm25,0.0,yesno,False,fiqa
+5616,How and where do companies publish financial reports?,bm25,hybrid,0.5,how,False,fiqa
+5620,What's the fuss about identity theft?,hybrid,bm25,0.0,what,False,fiqa
+5646,Do I need multiple credit monitoring services?,hybrid,dense,0.17538049206923123,yesno,False,fiqa
+5653,Steps and timing of the SEIS investment (in the UK),dense,bm25,0.0,statement,False,fiqa
+5683,What is the PEG ratio? How is the PEG ratio calculated? How is the PEG ratio useful for stock investing?,hybrid,hybrid,0.0,what,False,fiqa
+5710,Bucketing investments to track individual growths,dense,bm25,0.0,statement,False,fiqa
+5741,Learning investing and the stock market,dense,hybrid,0.21840743681816419,statement,False,fiqa
+5763,What is the best way to get a “rough” home appraisal prior to starting the refinance process?,hybrid,bm25,0.008385286524652869,what,False,fiqa
+5782,"Pay off credit cards in one lump sum, or spread over a few months?",dense,dense,0.0,statement,False,fiqa
+5790,FX losses on non-UK mortgage for UK property - tax deductable?,hybrid,bm25,0.0,statement,False,fiqa
+5808,How do you calculate return on investment for a share of stock?,dense,dense,0.0,how,False,fiqa
+5853,Paying Off Principal of Home vs. Investing In Mutual Fund,dense,hybrid,0.05773998410293796,statement,False,fiqa
+5862,Can I get a discount on merchandise by paying with cash instead of credit?,hybrid,dense,0.05493091258237359,yesno,False,fiqa
+5888,Interest charges on balance transfer when purchases are involved,hybrid,bm25,0.045660685754426694,statement,False,fiqa
+5903,"Fees aside, what factors could account for performance differences between U.S. large-cap index ETFs?",dense,bm25,0.0,statement,True,fiqa
+5906,0% APR first 12 months on new credit card. Can I exceed that 30% rule of thumb and not hurt my credit score?,hybrid,dense,0.16844537041637744,statement,False,fiqa
+5940,How does investment into a private company work?,bm25,bm25,0.0,how,False,fiqa
+5951,Why can't house prices be out of tune with salaries,hybrid,dense,0.016779415333904257,why,False,fiqa
+5970,How to calculate ownership for property with a partner,bm25,hybrid,0.2817005733947149,how,False,fiqa
+5981,Is it a good investment for a foreigner to purchase a flat/apartment in China?,dense,bm25,0.0,yesno,False,fiqa
+5993,Why would anyone want to pay off their debts in a way other than “highest interest” first?,hybrid,dense,0.0,why,False,fiqa
+6002,15 year mortgage vs 30 year paid off in 15,bm25,dense,0.40611610185643027,statement,False,fiqa
+6004,Put-Call parity - what is the difference between the two representations?,hybrid,bm25,0.0,statement,False,fiqa
+6005,Why might it be advisable to keep student debt vs. paying it off quickly?,hybrid,dense,0.02928984259535622,why,False,fiqa
+6009,Why can low volume move a stock price drastically?,hybrid,bm25,0.0,why,False,fiqa
+6041,Most effective Fundamental Analysis indicators for market entry,hybrid,dense,0.044170406768245574,statement,False,fiqa
+6080,Is ScholarShare a legitimate entity for a 529 plan in California?,dense,bm25,0.0,yesno,True,fiqa
+6110,Why does short selling require borrowing?,hybrid,dense,0.08647223868098641,why,False,fiqa
+6121,What are my best options if I don't have a lot of credit lines for housing loans?,hybrid,dense,0.2640681225725909,what,False,fiqa
+6122,Better to rent condo to daughter or put her on title?,dense,bm25,0.0,statement,False,fiqa
+6131,Is it ever a good idea to close credit cards?,dense,dense,0.0,yesno,False,fiqa
+6133,What happens to all of the options when they expire?,hybrid,dense,0.088166159564565,what,False,fiqa
+6142,How does stabilization work during an IPO?,dense,bm25,0.0,how,False,fiqa
+6146,Lost credit card replaced with new card and new numbers. Credit score affected?,hybrid,dense,0.38685280723454163,statement,False,fiqa
+6199,How can all these countries owe so much money?  Why & where did they borrow it from?,bm25,dense,0.24630238874073002,how,False,fiqa
+6219,Are there Investable Real Estate Indices which track Geographical Locations?,dense,bm25,0.08027921085181244,yesno,False,fiqa
+6221,"To pay off a student loan, should I save up a lump sum payoff payment or pay extra each month?",dense,bm25,0.0,statement,False,fiqa
+6252,"Is this mortgage advice good, or is it hooey?",dense,bm25,0.0,yesno,False,fiqa
+6262,Help required on estimating SSA benefit amounts,hybrid,dense,0.061442547954487,statement,False,fiqa
+6278,What is the best way to help my dad consolidate his credit card debt at a lower rate?,hybrid,hybrid,0.0,what,False,fiqa
+6395,Option settlement for calendar spreads,hybrid,bm25,0.0,statement,False,fiqa
+6410,Will an ETF immediately reflect a reconstitution of underlying index,hybrid,bm25,0.0,yesno,False,fiqa
+6420,Does the bid/ask concept exist in dealer markets?,hybrid,hybrid,0.0,yesno,False,fiqa
+6441,Trading with Settled / Unsettled Funds (T+3),dense,bm25,0.11521168128766429,statement,False,fiqa
+6467,Advice on strategy for when to sell,dense,bm25,0.0,statement,False,fiqa
+6468,Why deep in the money options have very low liquidity,dense,dense,0.0,why,False,fiqa
+6479,Trading on exchanges or via brokerage companies?,hybrid,bm25,0.0,statement,False,fiqa
+6525,Does it make sense to trade my GOOGL shares for GOOG and pocket the difference?,dense,bm25,0.23463936301137822,yesno,False,fiqa
+6554,"Mutual fund value went down, shares went up, no action taken by me",dense,hybrid,0.39473975594729416,statement,False,fiqa
+6562,"Cheapest way to “wire” money in an Australian bank account to a person in England, while I'm in Laos?",dense,dense,0.0,statement,False,fiqa
+6611,How does Vanguard determine the optimal asset allocation for their Target Retirement Funds?,dense,hybrid,0.19342640361727093,how,False,fiqa
+6612,"If I have a lot of debt and the housing market is rising, should I rent and slowly pay off my debt or buy and roll the debt into a mortgage?",hybrid,dense,0.0,statement,False,fiqa
+6625,What does a high theta mean for an option position?,hybrid,hybrid,0.0,what,False,fiqa
+6629,Tax treatment of a boxed trade?,dense,bm25,0.0,statement,False,fiqa
+6635,Why don't share prices of a company rise every other Friday when the company buys shares for its own employees?,hybrid,hybrid,0.0,why,False,fiqa
+6644,How to know precisely when a SWIFT is issued by a bank?,bm25,bm25,0.0,how,False,fiqa
+6647,What is meant by “priced in”?,hybrid,dense,0.2671713795222088,what,False,fiqa
+6668,Approximate IT company valuation (to proximate stock options value),hybrid,hybrid,0.0,statement,False,fiqa
+6679,Specifically when do options expire?,hybrid,hybrid,0.0,statement,False,fiqa
+6683,Who are the sellers for the new public stocks?,hybrid,hybrid,0.0,wh_other,False,fiqa
+6713,Will my father still be eligible for SNAP if I claim him as my dependent?,hybrid,bm25,0.0,yesno,False,fiqa
+6715,What does it mean if “IPOs - normally are sold with an `underwriting discount` (a built in commission)”,hybrid,hybrid,0.0,what,False,fiqa
+6746,What happens if stock purchased on margin plummets below what I have in the brokerage?,hybrid,dense,0.37594947999616213,what,False,fiqa
+6787,"Would it make sense to sell a stock, then repurchase it for tax purposes?",dense,bm25,0.0,yesno,False,fiqa
+6792,Where to find the full book of outstanding bids/asks for a stock?,hybrid,bm25,0.0,wh_other,False,fiqa
+6800,I don't live in America. How can I buy IPO stock of newly listed companies in the United States?,dense,dense,0.0,statement,False,fiqa
+6803,What are the common moving averages used in a “Golden Cross” stock evaluation?,hybrid,dense,0.029071356760341893,what,False,fiqa
+6807,How to incorporate dividends while calculating annual return of a Stock,bm25,dense,0.6437928128919779,how,False,fiqa
+6814,Selling Stock - All or Nothing?,dense,bm25,0.0,statement,False,fiqa
+6832,incorrect printed information on check stock,hybrid,hybrid,0.0,statement,False,fiqa
+6835,Are bond ETF capital gains taxed similar to stock or stock funds if held for more than 1 year?,dense,dense,0.0,yesno,False,fiqa
+6849,What do the points in a stock market index epresent?,hybrid,bm25,0.27472256646343535,what,False,fiqa
+6862,Canada discount stock brokers: Interactive Brokers vs. Questrade?,hybrid,dense,0.36907024642854247,statement,False,fiqa
+6867,Will there always be somebody selling/buying in every stock?,hybrid,hybrid,0.0,yesno,False,fiqa
+6875,Where to find free Thailand stock recommendations and research?,hybrid,bm25,0.0,wh_other,False,fiqa
+6890,Where does the money go when I buy stocks?,dense,dense,0.0,wh_other,False,fiqa
+6891,What is the theory behind Rick Van Ness's risk calculation in the video about diversification?,dense,bm25,0.0,what,False,fiqa
+6896,"Selling high, pay capital gains, re-purchase later",hybrid,bm25,0.0,statement,False,fiqa
+6901,Rules for Broker Behavior with Covered Calls,hybrid,bm25,0.0,statement,False,fiqa
+6907,Nominal value of shares,dense,hybrid,0.31546487678572877,statement,False,fiqa
+6909,Why do stocks priced above $2.00 on the ASX sometimes move in $0.005 increments?,dense,bm25,0.0,why,False,fiqa
+6959,What is the term for the quantity (high price minus low price) for a stock?,hybrid,bm25,0.0,what,False,fiqa
+6985,"Bed and Breakfast, Same Day Capital Gains UK",dense,bm25,0.0,statement,False,fiqa
+7017,Basic Algorithmic Trading Strategy,hybrid,bm25,0.0,statement,False,fiqa
+7068,Making money through CFD,dense,bm25,0.6400176025687531,statement,False,fiqa
+7071,ESPP strategy - Sell right away or hold?,dense,bm25,0.0,statement,False,fiqa
+7080,Wash sale rule with dividend reinvestment,hybrid,dense,0.04566068575442683,statement,False,fiqa
+7096,What's the formula for profits and losses when I delta hedge?,dense,hybrid,0.3333333333333333,what,False,fiqa
+7098,Can another tax loss be used to offset capital gains taxes? How does it work?,dense,dense,0.0,yesno,False,fiqa
+7105,What is the difference between fixed-income duration and equity duration?,hybrid,hybrid,0.0,what,False,fiqa
+7109,How do I analyse moving averages?,dense,hybrid,0.09638943948883238,how,False,fiqa
+7124,How come we can find stocks with a Price-to-Book ratio less than 1?,bm25,dense,0.3903800499921017,how,False,fiqa
+7141,Do investors go long option contracts when they cannot cover the exercise of the options?,dense,bm25,0.0,yesno,False,fiqa
+7145,Are there “buy and hold” passively managed funds?,dense,dense,0.0,yesno,False,fiqa
+7178,Should an ADR that is being delisted be sold off?,dense,dense,0.0,yesno,False,fiqa
+7188,What explains the enormous increase in gold price in the early 21st century?,hybrid,hybrid,0.0,what,False,fiqa
+7205,Is it possible to see option prices from the past?,dense,dense,0.0,yesno,False,fiqa
+7206,Who Bought A Large Number Of Shares?,hybrid,bm25,0.0,wh_other,False,fiqa
+7218,What margin is required to initiate and maintain a short sale,hybrid,hybrid,0.0,what,False,fiqa
+7221,How Technical Analysts react to non-market hours effects,bm25,bm25,0.0,how,False,fiqa
+7269,How do I track investment performance in Quicken across rollovers?,dense,dense,0.0,how,False,fiqa
+7279,"If I invest in securities denominated in a foreign currency, should I hedge my currency risk?",dense,dense,0.0,statement,False,fiqa
+7295,Selling non-dividend for dividend stocks,hybrid,bm25,0.0,statement,False,fiqa
+7311,"Finance, Social Capital IPOA.U",dense,bm25,0.0,statement,True,fiqa
+7326,Do brokers execute every trade on the exchange?,hybrid,bm25,0.0,yesno,False,fiqa
+7329,Does Implied Volatilty factor in all known future events?,hybrid,dense,0.6131471927654584,yesno,False,fiqa
+7344,How is the Dow divisor calculated?,dense,bm25,0.22629438553091674,how,False,fiqa
+7345,What do these numbers mean? (futures),hybrid,hybrid,0.0,what,False,fiqa
+7377,What type of returns Vanguard is quoting?,hybrid,hybrid,0.0,what,False,fiqa
+7431,Pay off mortgage or invest in high value saving account,dense,bm25,0.5,statement,False,fiqa
+7441,"Since many brokers disallow investors from shorting sub-$5 stocks, why don't all companies split their stock until it is sub-$5",hybrid,hybrid,0.0,statement,False,fiqa
+7445,IS it the wrong time to get into the equity market immediately after large gains?,dense,bm25,0.0,yesno,False,fiqa
+7448,"If an index goes up because an underlying company issues more shares, what happens to the ETF",hybrid,bm25,0.0,statement,False,fiqa
+7456,What is market order's relation to bid ask spread?,hybrid,bm25,0.0,what,False,fiqa
+7463,Pros/cons of borrowing money using a mortgage loan and investing it in a low-fee index fund?,dense,bm25,0.0,statement,False,fiqa
+7467,Stocks are traded on secondary markets?,dense,dense,0.0,statement,False,fiqa
+7484,Why sometimes payable date is BEFORE the ex-dividend date?,hybrid,bm25,0.0,why,False,fiqa
+7509,Investment Portfolio Setup for beginner,dense,bm25,0.0,statement,False,fiqa
+7512,understanding the process/payment of short sale dividends,hybrid,bm25,0.0,statement,False,fiqa
+7513,Where are Bogleheadian World ETFs or Index funds?,bm25,bm25,0.0,wh_other,False,fiqa
+7529,Does the expense ratio of a fund-of-funds include the expense ratios of its holdings?,hybrid,hybrid,0.0,yesno,False,fiqa
+7533,Investing tax (savings),dense,hybrid,0.0437713091520254,statement,False,fiqa
+7534,Can you explain why it's better to invest now rather than waiting for the market to dip?,dense,hybrid,0.46927872602275644,yesno,False,fiqa
+7590,Why are US target retirement funds weighted so heavily towards US stocks?,hybrid,dense,0.05340880104851775,why,False,fiqa
+7592,few question about debit credit and liabilities,hybrid,bm25,0.0,statement,False,fiqa
+7594,Converting annual interbank rates into monthly rates,hybrid,bm25,0.0,statement,False,fiqa
+7622,Best way to pay off debt?,dense,bm25,0.0,statement,False,fiqa
+7633,Can a trade happen “in between” the bid and ask price?,hybrid,bm25,0.0,yesno,False,fiqa
+7674,Choosing the limit when making a limit order?,dense,bm25,0.0,statement,False,fiqa
+7700,Should I re-allocate my portfolio now or let it balance out over time?,dense,bm25,0.0,yesno,False,fiqa
+7702,Bond ETFs vs actual bonds,dense,dense,0.0,statement,False,fiqa
+7705,Why would I pick a specific ETF over an equivalent Mutual Fund?,hybrid,hybrid,0.0,why,False,fiqa
+7734,Can PE ratio of stocks be compared to other investments?,dense,bm25,0.0,yesno,False,fiqa
+7747,What happens to bonds values when interest rates rise? [duplicate],hybrid,hybrid,0.0,what,False,fiqa
+7754,Inverse Relationship between Volatility and Beta,hybrid,dense,0.34186492725356965,statement,False,fiqa
+7758,Bid/ask spreads for index funds,dense,bm25,0.7109351736821121,statement,False,fiqa
+7801,What are some well known or well regarded arguments against investing?,hybrid,hybrid,0.0,what,False,fiqa
+7803,Can the Delta be used to calculate the option premium given a certain target?,dense,bm25,0.2640681225725909,yesno,False,fiqa
+7823,Retirement Funds: Betterment vs Vanguard Life strategy vs Target Retirement,hybrid,bm25,0.0,statement,False,fiqa
+7876,Why do stocks split?,dense,dense,0.0,why,False,fiqa
+7879,Any Tips on How to Get the Highest Returns Within 4 Months by Investing in Stocks?,dense,hybrid,0.14126697285982898,statement,False,fiqa
+7880,Are there index tracking funds that avoid the “buy high - sell low” problem?,dense,hybrid,0.3065735963827292,yesno,False,fiqa
+7911,What is the difference between a 'trader' and a 'stockbroker'?,hybrid,bm25,0.0,what,False,fiqa
+7925,Can I sell a stock immediately?,dense,bm25,0.0,yesno,False,fiqa
+7928,"If I believe a stock is going to fall, what options do I have to invest on this?",dense,hybrid,0.2672288556217367,statement,False,fiqa
+7936,Why naked call writing is risky compare to Covered call?,hybrid,dense,0.08655809848425428,why,False,fiqa
+7992,What type of pension should I get?,dense,hybrid,0.11314719276545837,what,False,fiqa
+8002,What is the tax treatment of scrip dividends in the UK?,hybrid,dense,0.1815417925373527,what,False,fiqa
+8005,Difference between Vanguard sp500 UCITS and Vanguard sp500,dense,bm25,0.0,statement,False,fiqa
+8013,Frequency of investments to maximise returns (and minimise fees),dense,bm25,0.0,statement,False,fiqa
+8017,Purchasing ETFs when (pretty much) everything else is maxed out,hybrid,dense,0.32989975790747633,statement,False,fiqa
+8034,What is the average cost of a portfolio on a trading site?,hybrid,dense,0.6845351232142712,what,False,fiqa
+8040,Best way to make most of savings with ISA and Offset mortgage,dense,bm25,0.0,statement,False,fiqa
+8072,"What does it mean “sell on ask” , “sell on bid” in stocks?",hybrid,hybrid,0.0,what,False,fiqa
+8079,Growth rate plus dividend yieid total?,bm25,hybrid,0.24201551994825032,statement,False,fiqa
+8102,When do I sell a stock that I hold as a long-term position?,hybrid,hybrid,0.0,wh_other,False,fiqa
+8116,A-B-C Class Shares: What's the difference?,dense,dense,0.0,statement,False,fiqa
+8121,Can I calculate stock value with Williams%R if I know the last set?,dense,dense,0.0,yesno,False,fiqa
+8202,What accounted for DXJR's huge drop in stock price?,hybrid,bm25,0.0,what,False,fiqa
+8230,Why would this kind of penny stock increase so much in value?,hybrid,bm25,0.0,why,False,fiqa
+8247,Tax on Stocks or ETF's,dense,bm25,0.0,statement,False,fiqa
+8271,Income in zero-interest environment,hybrid,bm25,0.0,statement,False,fiqa
+8275,Buy/Selling prices at the stock exchange represent someone Selling/Buying at that price?,hybrid,bm25,0.0,statement,False,fiqa
+8296,Can the beta of a stock be used as a lagging indicator for the stock w.r.t the market,dense,dense,0.0,yesno,True,fiqa
+8332,Why do put option prices go higher when the underlying stock tanks (drops)?,hybrid,hybrid,0.0,why,False,fiqa
+8351,What happens when a calendar spread is assigned in a non-margin account?,hybrid,bm25,0.41972078914818756,what,False,fiqa
+8378,Should I wait a few days to sell ESPP Stock?,dense,bm25,0.0,yesno,False,fiqa
+8456,What typically happens to unvested stock during an acquisition?,hybrid,bm25,0.0,what,False,fiqa
+8475,Why I cannot find a “Pure Cash” option in 401k investments?,dense,dense,0.0,why,False,fiqa
+8507,When to sell a stock?,dense,bm25,0.0,wh_other,False,fiqa
+8512,Is it possible to transfer stock I already own into my Roth IRA without having to sell the stock?,dense,hybrid,0.3010299956639812,yesno,False,fiqa
+8513,Buy on dip when earnings fail?,dense,bm25,0.0,statement,False,fiqa
+8532,What do these options trading terms mean?,hybrid,bm25,0.0,what,False,fiqa
+8537,What is an “Options Account”?,hybrid,dense,0.3333333333333333,what,False,fiqa
+8539,Can the risk of investing in an asset be different for different investors?,hybrid,dense,0.11284514134893527,yesno,False,fiqa
+8544,Strategies to recover from a bad short-term call options purchase where the underlying dropped instead?,hybrid,bm25,0.0,statement,False,fiqa
+8592,Tax implications of exercising ISOs and using proceeds to exercise more ISOs,hybrid,dense,0.0,statement,False,fiqa
+8632,"Is it best to exercise options shares when they vest, or wait",dense,dense,0.0,yesno,False,fiqa
+8635,Is there any flaw in this investment scheme?,dense,bm25,0.0,yesno,False,fiqa
+8702,Why is early exercise generally not recommended for an in-the-money option?,dense,dense,0.0,why,False,fiqa
+8779,How does a defined contribution plan work,bm25,bm25,0.0,how,False,fiqa
+8789,What does “profits to the shareholders jumped to 15 cents a share” mean?,hybrid,bm25,0.0,what,False,fiqa
+8795,Stock exchanges using open outcry,dense,bm25,0.0,statement,False,fiqa
+8832,Is it possible to buy commodity ETFs (e.g. silver) through Questrade?,dense,dense,0.0,yesno,True,fiqa
+8834,Pros/Cons of Buying Discounted Company Stock,hybrid,dense,0.11064253910908428,statement,False,fiqa
+8855,How do i get into investing stocks [duplicate],bm25,bm25,0.0,how,False,fiqa
+8874,When can you adjust for (and re-allow) a disallowed year-end (December) wash-sale loss?,hybrid,bm25,0.0,wh_other,False,fiqa
+8934,Dividend yield for multiple years?,dense,bm25,0.3065735963827292,statement,False,fiqa
+8937,“In-the-Money” vs “Out-of-the-Money” Call Options,hybrid,dense,0.38685280723454163,statement,False,fiqa
+8947,Can a Roth IRA be used as a savings account?,dense,dense,0.0,yesno,False,fiqa
+8959,How is the opening-day price of a stock decided?,dense,bm25,0.2890648263178879,how,False,fiqa
+8970,"What's the difference, if any, between stock appreciation and compound interest?",hybrid,hybrid,0.0,what,False,fiqa
+8974,"As a 22-year-old, how risky should I be with my 401(k) investments?",dense,dense,0.0,statement,False,fiqa
+8982,Are Exchange-Traded Funds (ETFs) less safe than regular mutual funds?,hybrid,bm25,0.0,yesno,False,fiqa
+9060,Buying puts without owning underlying,dense,dense,0.0,statement,False,fiqa
+9088,Brokerage account for charity,dense,bm25,0.0,statement,False,fiqa
+9108,"Starting an investment portfolio with Rs 5,000/-",bm25,dense,0.17723928678404774,statement,False,fiqa
+9115,Why does the calculation for percentage profit vary based on whether a position is short vs. long?,hybrid,hybrid,0.0,why,False,fiqa
+9126,Short an option - random assignment?,dense,bm25,0.0,statement,False,fiqa
+9164,Bonds vs equities: crash theory,hybrid,bm25,0.0,statement,False,fiqa
+9174,Which U.S. online discount broker is the best value for money?,dense,bm25,0.0,wh_other,True,fiqa
+9188,Selling mutual fund and buying equivalent ETF: Can I 1031 exchange?,dense,bm25,0.0,statement,False,fiqa
+9245,Stock Options for a company bought out in cash and stock,dense,bm25,0.0,statement,False,fiqa
+9275,Do I have to pay a capital gains tax if I rebuy the same stock within 30 days?,dense,bm25,0.0,yesno,False,fiqa
+9291,Are there any consequences for investing in Vanguard's Admiral Shares funds instead of ETF's in a Roth IRA?,dense,bm25,0.0,yesno,False,fiqa
+9296,Why would Two ETFs tracking Identical Indexes Produce different Returns?,hybrid,bm25,0.0,why,False,fiqa
+9329,Interactive Brokers: IOPTS and list of structured products,hybrid,bm25,0.0,statement,False,fiqa
+9332,What can I do with a physical stock certificate for a now-mutual company?,hybrid,bm25,0.030645620126519446,what,False,fiqa
+9381,Trade? Buy and hold? Or both?,dense,hybrid,0.5,statement,False,fiqa
+9385,Meaning of reinvestment,dense,hybrid,0.2890648263178879,statement,False,fiqa
+9391,Should I replace bonds in a passive investment strategy,dense,dense,0.0,yesno,False,fiqa
+9403,Abundance of Cash - What should I do?,dense,bm25,0.0,statement,False,fiqa
+9481,What are reasonable administrative fees for an IRA?,hybrid,dense,0.04250547381013825,what,False,fiqa
+9487,Is a public company allowed to issue new shares below market price without consulting shareholders?,hybrid,bm25,0.0,yesno,False,fiqa
+9548,"How do I research, analyze, and choose the right mutual fund for a roth ira?",bm25,bm25,0.0,how,False,fiqa
+9556,How does pre-market trading work?,bm25,bm25,0.0,how,False,fiqa
+9565,What are the tax benefits of dividends vs selling stock,hybrid,dense,0.3065735963827292,what,False,fiqa
+9598,How do index funds actually work?,bm25,bm25,0.0,how,False,fiqa
+9617,What differentiates index funds and ETFs?,hybrid,dense,0.17319681505689122,what,False,fiqa
+9633,Video recommendation for stock market education,dense,bm25,0.4087647951769723,statement,False,fiqa
+9643,Is there any public data available to determine an ETF's holdings?,dense,dense,0.0,yesno,False,fiqa
+9644,"If early exercise is a bad idea, why American option is more expensive than European [duplicate]",hybrid,dense,0.04382375083885143,statement,False,fiqa
+9646,Do common stocks and preferred stocks have any differences in terms of percentage of the company per unit they represent?,hybrid,dense,0.2175004691632465,yesno,False,fiqa
+9668,Do stock option prices predicate the underlying stock's movement?,dense,hybrid,0.1480409554829326,yesno,False,fiqa
+9701,How to bet against the London housing market?,dense,bm25,0.0,how,False,fiqa
+9733,Due Diligence - Dilution?,dense,bm25,0.0,statement,False,fiqa
+9735,What are “equity assets”?,hybrid,hybrid,0.0,what,False,fiqa
+9737,Long(100%)-Short(-100%) investment explanation,hybrid,hybrid,0.0,statement,False,fiqa
+9771,Is there any emprical research done on 'adding to a loser',bm25,bm25,0.0,yesno,False,fiqa
+9808,Selling To Close,dense,dense,0.0,statement,False,fiqa
+9824,Where can end-of-day data be downloaded for corporate bonds?,hybrid,dense,0.5693234419266069,wh_other,False,fiqa
+9871,What should I do with the 50k I have sitting in a European bank?,dense,bm25,0.0,what,False,fiqa
+9882,Money-market or cash-type ETFs for foreigners with U.S brokerage account,dense,bm25,0.0,statement,True,fiqa
+9925,What does Chapter 11 Bankruptcy mean to an investor holding shares of a Chapter 11 Company?,hybrid,dense,0.04250547381013825,what,False,fiqa
+9929,"Investing in commodities, pros and cons?",dense,dense,0.0,statement,False,fiqa
+9961,Employer rollover from 403b to 401k?,bm25,hybrid,0.5,statement,False,fiqa
+9979,What is the best way to invest in gold as a hedge against inflation without having to hold physical gold?,hybrid,dense,0.0,what,False,fiqa
+10034,Tax implications of holding EWU (or other such UK ETFs) as a US citizen?,dense,dense,0.0,statement,False,fiqa
+10039,Do individual investors use Google to obtain stock quotes?,dense,dense,0.0,yesno,False,fiqa
+10109,Why does Charles Schwab have a Mandatory Settlement Period after selling stocks?,hybrid,dense,0.10633668103022992,why,False,fiqa
+10122,Why diversify stocks/investments?,hybrid,dense,0.2513238704813261,why,False,fiqa
+10136,How to minimise the risk of a reduction in purchase power in case of Brexit for money held in a bank account?,dense,dense,0.0,how,False,fiqa
+10137,F-1 student investing in foreign markets,bm25,dense,0.43067655807339306,statement,False,fiqa
+10152,What does a high operating margin but a small but positive ROE imply about a company?,hybrid,dense,0.0,what,False,fiqa
+10183,How are various types of income taxed differently in the USA?,bm25,dense,0.17723928678404774,how,False,fiqa
+10213,Looking for good investment vehicle for seasonal work and savings,dense,bm25,0.0,statement,False,fiqa
+10246,Understanding the T + 3 settlement days rule,dense,bm25,0.0,statement,False,fiqa
+10267,How should I prepare for the next financial crisis?,dense,bm25,0.0,how,False,fiqa
+10414,What is considered high or low when talking about volume?,hybrid,hybrid,0.0,what,False,fiqa
+10447,Is there an advantage to a traditional but non-deductable IRA over a taxable account? [duplicate],hybrid,hybrid,0.0,yesno,False,fiqa
+10462,"Is it okay to be married, 30 years old and have no retirement?",dense,bm25,0.0,yesno,False,fiqa
+10482,Rollover into bond fund to do dollar cost averaging [duplicate],dense,bm25,0.0,statement,False,fiqa
+10497,Why would you elect to apply a refund to next year's tax bill?,dense,dense,0.0,why,False,fiqa
+10526,What extra information might be obtained from the next highest bids in an order book?,hybrid,dense,0.38685280723454163,what,False,fiqa
+10547,How much do brokerages pay exchanges per trade?,bm25,bm25,0.0,how,False,fiqa
+10558,Investment strategy for 401k when rolling over soon,dense,dense,0.0,statement,False,fiqa
+10596,Does a market maker sell (buy) at a bid or ask price?,hybrid,hybrid,0.0,yesno,False,fiqa
+10601,Bitcoin Cost Basis Purchases,dense,hybrid,0.5,statement,False,fiqa
+10628,"What happens with the “long” buyer of a stock when somebody else's short fails (that is, unlimited loss bankrupts short seller)",hybrid,dense,0.0,what,False,fiqa
+10639,Short term parking of a large inheritance?,dense,bm25,0.3391602052736161,statement,False,fiqa
+10645,Explain the details and benefits of rebalancing a retirement portfolio?,hybrid,dense,0.16061108843646074,statement,False,fiqa
+10674,How to sell a stock in a crashing market?,dense,hybrid,0.2638982915606425,how,False,fiqa
+10710,Probablity of touching In the money vs expiring in the money for an american option,hybrid,dense,0.6131471927654584,statement,False,fiqa
+10734,How do you translate a per year salary into a part-time per hour job?,bm25,hybrid,0.23877292085081497,how,False,fiqa
+10792,How can I calculate a “running” return using XIRR in a spreadsheet?,dense,dense,0.0,how,False,fiqa
+10808,What are a few sites that make it easy to invest in high interest rate mutual funds?,dense,dense,0.0,what,False,fiqa
+10809,Definitions of leverage and of leverage factor,hybrid,dense,0.0,statement,False,fiqa
+10812,Is is possible to dispute IRS underpayment penalties?,hybrid,hybrid,0.0,yesno,False,fiqa
+10827,How much should I be contributing to my 401k given my employer's contribution?,bm25,bm25,0.0,how,False,fiqa
+10845,"Rationale behind using 12, 26 and 9 to calculate MACD",dense,bm25,0.0,statement,False,fiqa
+10912,Forex independent investments,dense,dense,0.0,statement,False,fiqa
+10932,Transferring money from 403B to 401K?,dense,bm25,0.0,statement,False,fiqa
+10975,How to contribute to Roth IRA when income is at the maximum limit & you have employer-sponsored 401k plans?,bm25,bm25,0.0,how,False,fiqa
+10979,Closing a futures position,dense,bm25,0.16812753627111748,statement,False,fiqa
+10994,Net loss not distributed by mutual funds to their shareholders?,hybrid,bm25,0.0,statement,False,fiqa
+11039,Pay off credit card debt or earn employer 401(k) match?,bm25,dense,0.24390331138078206,statement,False,fiqa
+11054,Short Term Capital Gains tax vs. IRA Withdrawal Tax w/o Quarterly Est. Taxes,bm25,bm25,0.0,statement,False,fiqa
+11088,Am I required to have a lawyer create / oversee creation of my will?,hybrid,dense,0.36907024642854247,statement,False,fiqa
+pd090,What is the return value of asyncio.Task.cancelled()?,dense,dense,0.0,what,True,pydocs
+pd043,How do I automatically create both a positive and a negative option for a boolean flag?,bm25,bm25,0.0,how,False,pydocs
+pd117,How do I make sure my SSL connection is properly set up before reading or writing data?,hybrid,dense,0.36907024642854247,how,False,pydocs
+pd202,bytes.title(),dense,dense,0.0,statement,True,pydocs
+pd299,How can I safely pass arguments to a batch file on Windows without it being interpreted by the system shell?,hybrid,bm25,0.0,how,False,pydocs
+pd254,What is the formula for the Standard Score using the NormalDist object?,bm25,bm25,0.0,what,True,pydocs
+pd086,"create_decimal_from_float(f, /) function behavior",dense,bm25,0.5693234419266069,statement,True,pydocs
+pd278,What is the default stream used by unittest.TextTestRunner?,hybrid,bm25,0.0,what,True,pydocs
+pd220,What is the difference between os.rename() and os.replace()?,dense,bm25,0.0,what,True,pydocs
+pd204,What is the meaning of os.TFD_NONBLOCK?,dense,bm25,0.36907024642854247,what,True,pydocs
+pd145,"How do I set a timer to fire at a specific time in the future, rather than after a certain number of seconds?",bm25,bm25,0.0,how,False,pydocs
+pd222,What is the return value of SSLSocket.shared_ciphers()?,bm25,bm25,0.0,what,True,pydocs
+pd058,What is the purpose of the encoding parameter in subprocess.getoutput()?,bm25,bm25,0.0,what,True,pydocs
+pd245,How do I calculate the product of all numbers in a list?,bm25,dense,0.36907024642854247,how,False,pydocs
+pd050,What is the purpose of io.text_encoding() when encoding is None?,dense,bm25,0.36907024642854247,what,True,pydocs
+pd039,What happens to archives created with older versions of the tarfile module when I try to extract them with the default settings in a newer version?,hybrid,dense,0.0,what,False,pydocs
+pd075,How do I categorize groups of characters in a string to prepare it for a compiler or interpreter?,bm25,bm25,0.0,how,False,pydocs
+pd274,How to implement __setstate__ in a TextReader class?,bm25,dense,0.36907024642854247,how,True,pydocs
+pd289,How can I temporarily replace a module or class with a mock object in my tests?,hybrid,dense,0.31546487678572877,how,False,pydocs
+pd149,What happens when a socket operation takes too long and I've set a timeout?,dense,dense,0.0,what,False,pydocs
+pd197,What happens to the type information of a generic class when it's used in a way that's different from how it was defined?,dense,dense,0.0,what,False,pydocs
+pd188,What is the effect of exist_ok=True in Path.touch()?,hybrid,bm25,0.0,what,True,pydocs
+pd004,How to use catch_warnings context manager with async functions?,dense,bm25,0.06932344192660694,how,True,pydocs
+pd037,How can I prevent my Python script from abbreviating long option names when parsing arguments?,bm25,bm25,0.0,how,False,pydocs
+pd056,What is the effect of passing eager_start=None to asyncio.create_task()?,bm25,bm25,0.0,what,True,pydocs
+pd144,What is the difference between prefixmatch() and match() in Python's re module?,dense,bm25,0.04382375083885143,what,True,pydocs
+pd011,How do I create a method that behaves like a normal function when used as a method?,bm25,bm25,0.0,how,False,pydocs
+pd105,How can I customize the way JSON numbers are decoded?,bm25,bm25,0.0,how,False,pydocs
+pd080,What is the meaning of the SIMPLE flag in inspect.BufferFlags?,dense,bm25,0.0,what,True,pydocs
+pd239,How do I create a new ZIP archive from files on my computer?,dense,dense,0.0,how,False,pydocs
+pd200,os.path.samefile() function implementation on Windows,dense,bm25,0.0,statement,True,pydocs
+pd081,What happens after all tests in a class have finished running?,bm25,dense,0.6309297535714575,what,False,pydocs
+pd120,What is the purpose of asyncio.TaskGroup.cancel()?,bm25,hybrid,0.11314719276545837,what,True,pydocs
+pd025,"How can I call a special method that belongs to a class, but can also be called on an instance of that class?",bm25,dense,0.6309297535714575,how,False,pydocs
+pd206,What is the purpose of the `elements()` method in a Counter object?,dense,dense,0.0,what,True,pydocs
+pd127,What happens to a path's meaning when I remove the trailing separator?,dense,bm25,1.0,what,False,pydocs
+pd131,"How can I measure the time it takes for a specific piece of code to run, while also setting up some variables that are used in that code?",bm25,dense,0.6309297535714575,how,False,pydocs
+pd092,What is the type of the 'arguments' attribute in BoundArguments in Python 3.9?,dense,bm25,0.0,what,True,pydocs
+pd066,How to customize Unpickler.find_class()?,bm25,bm25,0.0,how,True,pydocs
+pd078,What is the purpose of os.environb in Python?,hybrid,bm25,0.0,what,True,pydocs
+pd091,How can I modify the contents of a BytesIO object without having to copy the data?,hybrid,bm25,0.0,how,True,pydocs
+pd166,How to use discover in unittest with a package name like 'myproject.subpackage.test'?,hybrid,bm25,0.0,how,True,pydocs
+pd136,"What is the purpose of sys.remote_exec(pid, script)?",dense,dense,0.0,what,True,pydocs
+pd288,How to use unittest.FunctionTestCase to wrap an existing test function?,hybrid,bm25,0.0,how,True,pydocs
+pd097,How do I rotate the digits of a number to the left or right by a certain number of places?,bm25,bm25,0.0,how,False,pydocs
+pd072,assertRaisesRegex() usage,dense,bm25,0.0,statement,True,pydocs
+pd082,What is the meaning of st_file_attributes on Windows systems?,dense,bm25,0.0,what,True,pydocs
+pd141,How do I add extra information to a type annotation without disabling type checking?,hybrid,dense,0.0,how,False,pydocs
+pd061,"Can I share data between different threads in a program, or will each thread have its own separate data?",dense,bm25,0.6309297535714575,yesno,False,pydocs
+pd101,How do I left-justify a numeric value when formatting a string?,bm25,bm25,0.0,how,False,pydocs
+pd246,How to set a custom LogRecord factory in Python?,dense,bm25,0.13092975357145753,how,True,pydocs
+pd180,How to use the warn() function in Python?,dense,hybrid,0.13092975357145753,how,True,pydocs
+pd228,How to use the fallback argument with config.get() method in configparser?,dense,dense,0.0,how,True,pydocs
+pd178,How to cancel an asyncio task using asyncio.run_coroutine_threadsafe()?,dense,bm25,0.0,how,True,pydocs
+pd248,What is the meaning of sys.argv[0] in a Python script?,hybrid,bm25,0.36907024642854247,what,True,pydocs
+pd240,What is the format of the ciphersuites argument in SSLContext.set_ciphersuites()?,hybrid,bm25,0.0,what,True,pydocs
+pd193,How can I make a thread wait for a specific condition to be met?,bm25,dense,0.2890648263178879,how,False,pydocs
+pd191,How can I temporarily stop seeing warnings when I know they're safe to ignore?,dense,bm25,0.0,how,False,pydocs
+pd030,What is the effect of calling getresponse() if an exception was raised?,bm25,bm25,0.0,what,True,pydocs
+pd189,How can I check if a certain word is followed by another word in a string?,dense,hybrid,0.20025319549806447,how,False,pydocs
+pd296,What is the default value of the fallback parameter in shutil.get_terminal_size()?,dense,bm25,0.0,what,True,pydocs
+pd054,What is the format of the stat information returned by os.stat(path)?,hybrid,bm25,0.43067655807339306,what,True,pydocs
+pd003,How do I get the day of the week from a date in Python?,dense,bm25,0.0,how,False,pydocs
+pd077,How do I write the column headers to the CSV file?,hybrid,dense,0.2975964202381242,how,False,pydocs
+pd085,What should I do if a URL doesn't match any specific handler?,dense,hybrid,0.0671423607901343,what,False,pydocs
+pd053,How do I extract all files from a zip archive to a specific directory?,dense,dense,0.0,how,False,pydocs
+pd122,How to customize pickling of a class using `pickle.Pickler`?,hybrid,bm25,0.6437928128919779,how,True,pydocs
+pd055,"How do I calculate the median age in a grouped age distribution, where people are assumed to be evenly distributed within each age group?",bm25,bm25,0.0,how,False,pydocs
+pd143,How can I create a custom list-like class in Python that can inherit from an existing class and add new behaviors to lists?,hybrid,bm25,0.0,how,False,pydocs
+pd171,What happens if I try to parse a date string with a day that doesn't exist for a given month?,dense,hybrid,0.055177191444040985,what,False,pydocs
+pd262,What is the difference between server_name_callback and sni_callback in SSL contexts?,bm25,bm25,0.0,what,True,pydocs
+pd150,"issubclass(obj, typing.Union[int, str])",dense,bm25,0.0,statement,True,pydocs
+pd194,How to use sqlite3.connect() to create a database connection?,hybrid,bm25,0.5,how,True,pydocs
+pd297,"What are the different ways to start a new process in Python, and how do they affect the resources inherited by the child process?",hybrid,bm25,0.0,what,False,pydocs
+pd234,How to redirect sys.stderr output to a file?,dense,bm25,0.0,how,True,pydocs
+pd018,What is the return value of barrier.wait()?,dense,bm25,0.0,what,True,pydocs
+pd223,How can I customize the way JSON data is encoded and decoded in Python?,bm25,dense,0.3333333333333333,how,False,pydocs
+pd010,What is the meaning of the flags argument in os.preadv()?,dense,bm25,0.36907024642854247,what,True,pydocs
+pd229,What does the return code mean when I run a command with the shell enabled?,dense,dense,0.0,what,False,pydocs
+pd284,What is the difference between random.randrange and random.randint in Python?,bm25,bm25,0.0,what,True,pydocs
+pd172,What is the effect of removing a file from the directory after creating the iterator for Path.iterdir()?,hybrid,bm25,0.0,what,True,pydocs
+pd096,What does WIFSTOPPED() return if the waitpid() call was done using WUNTRACED option?,bm25,bm25,0.0,what,True,pydocs
+pd068,What is the default value of the skipkeys parameter in json.dump()?,dense,bm25,0.36907024642854247,what,True,pydocs
+pd013,How can I efficiently add an item to a heap and then immediately remove the smallest item?,hybrid,bm25,0.0,how,False,pydocs
+pd048,What is the effect of setting block to False in multiprocessing.Lock.acquire()?,dense,dense,0.0,what,True,pydocs
+pd212,What is the difference between using typing.Dict and dict in Python annotations?,bm25,bm25,0.0,what,True,pydocs
+pd185,What happens if I try to access a key that doesn't exist in a custom dictionary class?,dense,dense,0.0,what,False,pydocs
+pd137,What's the problem with using a self-signed certificate to secure a server?,dense,dense,0.0,what,False,pydocs
+pd023,"How do I tell a queue that a task is finished, so that other processes can know it's done and continue running?",dense,dense,0.0,how,False,pydocs
+pd263,What happens when I press Ctrl+C during a test run?,bm25,dense,0.06932344192660694,what,False,pydocs
+pd216,What is the purpose of the breakpoint() function?,bm25,bm25,0.0,what,True,pydocs
+pd260,What does the ZipInfo.date_time tuple contain?,dense,bm25,0.36907024642854247,what,True,pydocs
+pd236,"What is the purpose of the comb(n, k) function in the math module?",bm25,bm25,0.0,what,False,pydocs
+pd020,urlsplit missing_as_none=True,dense,bm25,0.43067655807339306,statement,True,pydocs
+pd165,"When I create a type variable with certain constraints, when are these constraints actually checked?",bm25,bm25,0.0,wh_other,False,pydocs
+pd084,What is the effect of the follow_symlinks argument on os.chown()?,bm25,bm25,0.0,what,True,pydocs
+pd052,What is the default optimization level of the compiler when using compile() function?,dense,bm25,0.0,what,True,pydocs
+pd065,How do I make sure that log messages from multiple processes don't get mixed up?,dense,bm25,0.0,how,False,pydocs
+pd062,What is the effect of the recursive parameter in glob.glob()?,bm25,dense,0.5,what,True,pydocs
+pd099,What happens when a user enters an invalid argument choice?,bm25,bm25,0.0,what,False,pydocs
+pd034,What is the effect of doctest.IGNORE_EXCEPTION_DETAIL when expecting exceptions?,bm25,bm25,0.0,what,True,pydocs
+pd135,What information about the system's floating-point numbers is available?,dense,bm25,0.0,what,False,pydocs
+pd142,What is the difference between Path.stat() and Path.lstat()?,bm25,bm25,0.0,what,True,pydocs
+pd106,What is the difference between re.prefixmatch() and re.search()?,bm25,bm25,0.0,what,True,pydocs
+pd247,How do I convert a date string in a specific format to a datetime object in Python?,dense,bm25,0.0,how,False,pydocs
+pd280,What is the effect of view.ndim == 0 on len(view) in Python 3.12?,hybrid,bm25,0.0,what,True,pydocs
+pd029,How can I avoid using a flag variable to determine whether cleanup code should run?,bm25,bm25,0.0,how,False,pydocs
+pd237,What happens if I use this function with a coroutine or generator that doesn't support introspection?,dense,bm25,0.36907024642854247,what,False,pydocs
+pd283,What happens when I try to use an object in a way that doesn't match its type?,dense,dense,0.0,what,False,pydocs
+pd265,How do I escape special characters in a string so it can be used as a pattern in a regular expression?,hybrid,bm25,0.27472256646343535,how,False,pydocs
+pd115,What happens when I try to acquire a lock that's already owned by another process or thread?,dense,bm25,0.6131471927654584,what,False,pydocs
+pd123,What happens when a certain condition is encountered during a computation?,bm25,bm25,0.0,what,False,pydocs
+pd242,What is the return type of tzinfo.dst(dt) in Python?,dense,bm25,0.6437928128919779,what,True,pydocs
+pd094,How to close a sqlite3.Blob object?,hybrid,bm25,0.0,how,True,pydocs
+pd192,What is the default behavior of str.split() when sep is not specified?,bm25,bm25,0.0,what,True,pydocs
+pd279,How do I get the total CPU time used by my current thread?,dense,dense,0.0,how,False,pydocs
+pd076,What is the precision of the time() function?,bm25,hybrid,0.13092975357145753,what,True,pydocs
+pd209,How can I use the Python debugger to step through a doctest example?,hybrid,dense,0.36907024642854247,how,False,pydocs
+pd213,How can I specify the number of times each element appears in the sample?,bm25,dense,0.5,how,False,pydocs
+pd287,How can I get the arguments passed to a mock object when it was called?,bm25,dense,0.21093517368211212,how,False,pydocs
+pd268,How to include exception notes in TracebackException output?,bm25,bm25,0.0,how,True,pydocs
+pd195,How do I get the path where Python's site-specific files are installed?,dense,hybrid,0.5,how,False,pydocs
+pd176,What is the effect of setting module_relative to False in the function?,bm25,bm25,0.0,what,True,pydocs
+pd024,What is the default value of SSLContext.hostname_checks_common_name?,bm25,bm25,0.0,what,True,pydocs
+pd253,What are the main categories of exceptions in Python and how are they related to each other?,bm25,dense,0.3010299956639812,what,False,pydocs
+pd218,What are the available flags for the os.unshare function?,dense,dense,0.0,what,True,pydocs
+pd089,How do I make sure that my patching affects all parts of the code that use the object I'm trying to mock?,hybrid,dense,0.6437928128919779,how,False,pydocs
+pd031,How do I insert a new element into a sorted list while maintaining its sorted order?,hybrid,bm25,0.0,how,False,pydocs
+pd140,json.dumps(),dense,bm25,0.5,statement,True,pydocs
+pd153,How does Python decide which implementation of a function to use when it's called with different types of arguments?,dense,bm25,0.0,how,False,pydocs
+pd211,What happens to the callbacks I register with a context manager when the 'with' statement is exited?,dense,bm25,0.0,what,False,pydocs
+pd113,"How do I open a tar file for reading, so that it automatically handles any compression that might be used?",hybrid,bm25,0.07446937096537087,how,False,pydocs
+pd266,What is the difference between os.getenv() and os.getenvb()?,dense,bm25,0.0,what,True,pydocs
+pd073,How do I create a custom aggregate function in SQLite that can handle multiple arguments?,bm25,dense,0.36907024642854247,how,False,pydocs
+pd154,What is the effect of isolation_level on executescript() method in sqlite3?,bm25,bm25,0.0,what,True,pydocs
+pd121,What operating systems support the additional socket constants added in Python 3.3 and later versions?,hybrid,dense,0.0,what,False,pydocs
+pd164,How to use EnvBuilder.create() method to create a virtualized Python environment?,hybrid,bm25,0.0,how,True,pydocs
+pd163,How can I use a deque to keep track of a limited number of recent items?,hybrid,dense,0.06932344192660694,how,False,pydocs
+pd295,What happens if I try to release a lock that is already unlocked?,dense,bm25,0.7109351736821121,what,False,pydocs
+pd148,How to implement a custom persistent_load() method for unpickling external objects?,hybrid,dense,0.0,how,True,pydocs
+pd257,How can I limit the time a long-running asynchronous task takes to complete?,dense,bm25,0.0,how,False,pydocs
+pd071,How do I specify a directory containing CA certificates when creating an SSL context?,hybrid,bm25,0.36907024642854247,how,False,pydocs
+pd028,What is the meaning of Path.suffixes in Python?,hybrid,bm25,0.0,what,True,pydocs
+pd111,How does the stack summary handle repeated frames in the call stack?,bm25,bm25,0.0,how,False,pydocs
+pd276,What does int(x) return if x defines __int__()?,dense,dense,0.0,what,True,pydocs
+pd119,How can I create an iterator that repeats a single value indefinitely?,bm25,bm25,0.0,how,False,pydocs
+pd224,How to use patch.multiple() as a context manager in unittest.mock?,bm25,bm25,0.0,how,True,pydocs
+pd205,How can I make SQLite store and retrieve custom point coordinates as floats?,bm25,dense,0.6845351232142712,how,False,pydocs
+pd022,What is the bytearray.fromhex() method used for?,dense,bm25,0.36907024642854247,what,True,pydocs
+pd125,How do I make a thread run in the background when it's finished with its task?,dense,dense,0.0,how,False,pydocs

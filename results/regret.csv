@@ -1,0 +1,10 @@
+dataset,lambda,agent,final_regret,steps
+scifact,0.05,eps-greedy,218.23037690018336,2427
+scifact,0.05,lin-eps-greedy,203.0864644856369,2427
+scifact,0.05,linucb,196.22756922723067,2427
+fiqa,0.05,eps-greedy,229.79158375700794,3000
+fiqa,0.05,lin-eps-greedy,265.75007322101,3000
+fiqa,0.05,linucb,274.8006396063306,3000
+pydocs,0.05,eps-greedy,49.028640331982004,450
+pydocs,0.05,lin-eps-greedy,52.05194386017096,450
+pydocs,0.05,linucb,45.922594203946076,450

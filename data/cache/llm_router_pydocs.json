@@ -1,0 +1,752 @@
+{
+"What is the return value of asyncio.Task.cancelled()?": {
+"action": "bm25",
+"reason": "exact identifier and function name in question",
+"ms": 517.8376999997454
+},
+"How do I automatically create both a positive and a negative option for a boolean flag?": {
+"action": "bm25",
+"reason": "exact names and identifiers in question",
+"ms": 373.7951999996767
+},
+"How do I make sure my SSL connection is properly set up before reading or writing data?": {
+"action": "bm25",
+"reason": "Exact technical term 'SSL connection' requires keyword search",
+"ms": 451.285199999802
+},
+"bytes.title()": {
+"action": "bm25",
+"reason": "exact function name in question",
+"ms": 351.44110000010187
+},
+"How can I safely pass arguments to a batch file on Windows without it being interpreted by the system shell?": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 393.460999999661
+},
+"What is the formula for the Standard Score using the NormalDist object?": {
+"action": "bm25",
+"reason": "Exact formula and object name specified in the question",
+"ms": 429.51769999990574
+},
+"create_decimal_from_float(f, /) function behavior": {
+"action": "bm25",
+"reason": "exact function name and parameter mentioned",
+"ms": 371.9240999998874
+},
+"What is the default stream used by unittest.TextTestRunner?": {
+"action": "bm25",
+"reason": "exact name and identifier in question",
+"ms": 372.8780999999799
+},
+"What is the difference between os.rename() and os.replace()?": {
+"action": "bm25",
+"reason": "exact names and function names in question",
+"ms": 390.37610000013956
+},
+"What is the meaning of os.TFD_NONBLOCK?": {
+"action": "bm25",
+"reason": "exact identifier search",
+"ms": 315.36899999991874
+},
+"How do I set a timer to fire at a specific time in the future, rather than after a certain number of seconds?": {
+"action": "bm25",
+"reason": "exact technical term 'timer' and 'specific time'",
+"ms": 469.13580000000366
+},
+"What is the return value of SSLSocket.shared_ciphers()?": {
+"action": "bm25",
+"reason": "exact function name and identifier in question",
+"ms": 392.499399999906
+},
+"What is the purpose of the encoding parameter in subprocess.getoutput()?": {
+"action": "bm25",
+"reason": "exact parameter name mentioned in the question",
+"ms": 391.34029999968334
+},
+"How do I calculate the product of all numbers in a list?": {
+"action": "bm25",
+"reason": "Exact technical term 'product of all numbers'",
+"ms": 428.54699999998047
+},
+"What is the purpose of io.text_encoding() when encoding is None?": {
+"action": "bm25",
+"reason": "Exact function name and parameter mentioned in the question",
+"ms": 429.37780000011116
+},
+"What happens to archives created with older versions of the tarfile module when I try to extract them with the default settings in a newer version?": {
+"action": "bm25",
+"reason": "Exact technical term 'tarfile module' and version-specific question",
+"ms": 488.5946999997941
+},
+"How do I categorize groups of characters in a string to prepare it for a compiler or interpreter?": {
+"action": "bm25",
+"reason": "Exact technical terms and identifiers in the question",
+"ms": 411.79250000004686
+},
+"How to implement __setstate__ in a TextReader class?": {
+"action": "bm25",
+"reason": "Exact class and method name specified in the question",
+"ms": 429.5865000003687
+},
+"How can I temporarily replace a module or class with a mock object in my tests?": {
+"action": "bm25",
+"reason": "exact technical term 'mock object'",
+"ms": 390.32650000035574
+},
+"What happens when a socket operation takes too long and I've set a timeout?": {
+"action": "bm25",
+"reason": "Exact technical term 'socket operation' and specific scenario 'timeout'",
+"ms": 504.82899999997244
+},
+"What happens to the type information of a generic class when it's used in a way that's different from how it was defined?": {
+"action": "dense",
+"reason": "Question contains conceptual and paraphrased language",
+"ms": 391.48889999978564
+},
+"What is the effect of exist_ok=True in Path.touch()?": {
+"action": "bm25",
+"reason": "exact keyword search for technical term",
+"ms": 370.7420999999158
+},
+"How to use catch_warnings context manager with async functions?": {
+"action": "bm25",
+"reason": "Exact function name and context manager keyword",
+"ms": 390.87590000008277
+},
+"How can I prevent my Python script from abbreviating long option names when parsing arguments?": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 391.0227000001214
+},
+"What is the effect of passing eager_start=None to asyncio.create_task()?": {
+"action": "bm25",
+"reason": "exact keyword search required for technical terms and function names",
+"ms": 448.4659999998257
+},
+"What is the difference between prefixmatch() and match() in Python's re module?": {
+"action": "bm25",
+"reason": "Exact function names and technical terms mentioned",
+"ms": 392.4599000001763
+},
+"How do I create a method that behaves like a normal function when used as a method?": {
+"action": "dense",
+"reason": "Conceptual understanding of method behavior required",
+"ms": 373.57509999992544
+},
+"How can I customize the way JSON numbers are decoded?": {
+"action": "bm25",
+"reason": "Exact term 'JSON numbers' in question",
+"ms": 410.57920000002923
+},
+"What is the meaning of the SIMPLE flag in inspect.BufferFlags?": {
+"action": "bm25",
+"reason": "Exact flag name and identifier in question",
+"ms": 390.91689999986556
+},
+"How do I create a new ZIP archive from files on my computer?": {
+"action": "bm25",
+"reason": "Exact technical term 'ZIP archive' and specific action 'create'",
+"ms": 504.91280000005645
+},
+"os.path.samefile() function implementation on Windows": {
+"action": "bm25",
+"reason": "exact function name and technical term specified",
+"ms": 390.3610000002118
+},
+"What happens after all tests in a class have finished running?": {
+"action": "bm25",
+"reason": "Exact technical term 'class' and specific scenario 'after all tests have finished running'",
+"ms": 581.296399999701
+},
+"What is the purpose of asyncio.TaskGroup.cancel()?": {
+"action": "bm25",
+"reason": "exact function name and technical term",
+"ms": 372.2755999997389
+},
+"How can I call a special method that belongs to a class, but can also be called on an instance of that class?": {
+"action": "hybrid",
+"reason": "Mixed question requires both keyword and semantic search",
+"ms": 411.4475000001221
+},
+"What is the purpose of the `elements()` method in a Counter object?": {
+"action": "bm25",
+"reason": "Exact method name and object type specified",
+"ms": 391.35099999975864
+},
+"What happens to a path's meaning when I remove the trailing separator?": {
+"action": "bm25",
+"reason": "Exact technical term 'trailing separator'",
+"ms": 409.65490000007776
+},
+"How can I measure the time it takes for a specific piece of code to run, while also setting up some variables that are used in that code?": {
+"action": "hybrid",
+"reason": "mixed question with technical terms and conceptual understanding required",
+"ms": 432.2157999999945
+},
+"What is the type of the 'arguments' attribute in BoundArguments in Python 3.9?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 393.08130000017627
+},
+"How to customize Unpickler.find_class()?": {
+"action": "bm25",
+"reason": "Exact class name mentioned in the question",
+"ms": 390.74200000004566
+},
+"What is the purpose of os.environb in Python?": {
+"action": "bm25",
+"reason": "Exact name of Python function",
+"ms": 353.180600000087
+},
+"How can I modify the contents of a BytesIO object without having to copy the data?": {
+"action": "bm25",
+"reason": "Exact technical term: BytesIO object modification",
+"ms": 411.215699999957
+},
+"How to use discover in unittest with a package name like 'myproject.subpackage.test'?": {
+"action": "bm25",
+"reason": "exact package name and function name mentioned",
+"ms": 392.0936999998048
+},
+"What is the purpose of sys.remote_exec(pid, script)?": {
+"action": "bm25",
+"reason": "exact function name and parameter names in question",
+"ms": 409.8232999999709
+},
+"How to use unittest.FunctionTestCase to wrap an existing test function?": {
+"action": "bm25",
+"reason": "exact function name and class name mentioned",
+"ms": 390.23980000001757
+},
+"How do I rotate the digits of a number to the left or right by a certain number of places?": {
+"action": "dense",
+"reason": "Conceptual question, requires understanding of digit rotation",
+"ms": 412.81759999992573
+},
+"assertRaisesRegex() usage": {
+"action": "bm25",
+"reason": "Exact function name and keyword search",
+"ms": 372.32059999996636
+},
+"What is the meaning of st_file_attributes on Windows systems?": {
+"action": "bm25",
+"reason": "Exact identifier, technical term, and system specificity",
+"ms": 434.4109999997272
+},
+"How do I add extra information to a type annotation without disabling type checking?": {
+"action": "hybrid",
+"reason": "mixed technical and conceptual question",
+"ms": 357.2001000002274
+},
+"Can I share data between different threads in a program, or will each thread have its own separate data?": {
+"action": "bm25",
+"reason": "exact technical terms and thread management",
+"ms": 380.31920000003083
+},
+"How do I left-justify a numeric value when formatting a string?": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 394.87240000016754
+},
+"How to set a custom LogRecord factory in Python?": {
+"action": "bm25",
+"reason": "Exact technical term 'LogRecord' and Python context",
+"ms": 455.14779999984967
+},
+"How to use the warn() function in Python?": {
+"action": "bm25",
+"reason": "Exact function name in question",
+"ms": 355.8659999998781
+},
+"How to use the fallback argument with config.get() method in configparser?": {
+"action": "bm25",
+"reason": "exact method and argument names mentioned",
+"ms": 374.7613000000456
+},
+"How to cancel an asyncio task using asyncio.run_coroutine_threadsafe()?": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 397.0045000000937
+},
+"What is the meaning of sys.argv[0] in a Python script?": {
+"action": "bm25",
+"reason": "Exact identifier in question",
+"ms": 338.51889999959894
+},
+"What is the format of the ciphersuites argument in SSLContext.set_ciphersuites()?": {
+"action": "bm25",
+"reason": "exact names and identifiers in the question",
+"ms": 394.93050000010044
+},
+"How can I make a thread wait for a specific condition to be met?": {
+"action": "bm25",
+"reason": "Exact technical term 'thread' and condition 'wait' specified",
+"ms": 486.0060999999405
+},
+"How can I temporarily stop seeing warnings when I know they're safe to ignore?": {
+"action": "bm25",
+"reason": "Exact warning terminology used in the question",
+"ms": 392.1039000001656
+},
+"What is the effect of calling getresponse() if an exception was raised?": {
+"action": "bm25",
+"reason": "Exact keyword search for technical term getresponse()",
+"ms": 430.9321999999156
+},
+"How can I check if a certain word is followed by another word in a string?": {
+"action": "bm25",
+"reason": "Exact keyword search for technical term",
+"ms": 371.87020000010307
+},
+"What is the default value of the fallback parameter in shutil.get_terminal_size()?": {
+"action": "bm25",
+"reason": "exact parameter name and function reference",
+"ms": 372.8585999997449
+},
+"What is the format of the stat information returned by os.stat(path)?": {
+"action": "bm25",
+"reason": "exact names and identifiers in the question",
+"ms": 390.83869999967646
+},
+"How do I get the day of the week from a date in Python?": {
+"action": "bm25",
+"reason": "Exact technical term 'day of the week' and programming language 'Python'",
+"ms": 542.6054999998087
+},
+"How do I write the column headers to the CSV file?": {
+"action": "bm25",
+"reason": "Exact keyword search for technical term 'column headers'",
+"ms": 449.7787000000244
+},
+"What should I do if a URL doesn't match any specific handler?": {
+"action": "bm25",
+"reason": "Exact technical term 'handler' in question",
+"ms": 409.3960000000152
+},
+"How do I extract all files from a zip archive to a specific directory?": {
+"action": "bm25",
+"reason": "Exact technical term 'zip archive' and specific action 'extract files'",
+"ms": 521.6577000001053
+},
+"How to customize pickling of a class using `pickle.Pickler`?": {
+"action": "bm25",
+"reason": "exact class and function names mentioned",
+"ms": 370.7944000002499
+},
+"How do I calculate the median age in a grouped age distribution, where people are assumed to be evenly distributed within each age group?": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding of statistical concepts",
+"ms": 410.14510000013615
+},
+"How can I create a custom list-like class in Python that can inherit from an existing class and add new behaviors to lists?": {
+"action": "hybrid",
+"reason": "Mixed question with technical terms and conceptual understanding required",
+"ms": 429.6382000002268
+},
+"What happens if I try to parse a date string with a day that doesn't exist for a given month?": {
+"action": "bm25",
+"reason": "Exact error code and technical term search",
+"ms": 392.98510000026
+},
+"What is the difference between server_name_callback and sni_callback in SSL contexts?": {
+"action": "bm25",
+"reason": "Exact names and technical terms in the question",
+"ms": 409.5215000002099
+},
+"issubclass(obj, typing.Union[int, str])": {
+"action": "bm25",
+"reason": "exact class and type names specified",
+"ms": 371.7255000001387
+},
+"How to use sqlite3.connect() to create a database connection?": {
+"action": "bm25",
+"reason": "exact function name and database identifier",
+"ms": 372.1877000002678
+},
+"What are the different ways to start a new process in Python, and how do they affect the resources inherited by the child process?": {
+"action": "hybrid",
+"reason": "Technical question with specific terms and conceptual understanding required",
+"ms": 432.01909999970667
+},
+"How to redirect sys.stderr output to a file?": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 391.67289999977584
+},
+"What is the return value of barrier.wait()?": {
+"action": "bm25",
+"reason": "Exact function name and technical term",
+"ms": 373.0258999999023
+},
+"How can I customize the way JSON data is encoded and decoded in Python?": {
+"action": "bm25",
+"reason": "Exact term 'JSON' and 'encode' and 'decode' in question",
+"ms": 542.6619999998366
+},
+"What is the meaning of the flags argument in os.preadv()?": {
+"action": "bm25",
+"reason": "Exact keyword search for technical term",
+"ms": 372.58350000001883
+},
+"What does the return code mean when I run a command with the shell enabled?": {
+"action": "bm25",
+"reason": "exact return code and shell enabled keywords present",
+"ms": 408.78890000021784
+},
+"What is the difference between random.randrange and random.randint in Python?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 392.4332999999933
+},
+"What is the effect of removing a file from the directory after creating the iterator for Path.iterdir()?": {
+"action": "bm25",
+"reason": "exact file and directory names mentioned in the question",
+"ms": 427.3051000000123
+},
+"What does WIFSTOPPED() return if the waitpid() call was done using WUNTRACED option?": {
+"action": "bm25",
+"reason": "exact function name and option mentioned",
+"ms": 373.5188999999082
+},
+"What is the default value of the skipkeys parameter in json.dump()?": {
+"action": "bm25",
+"reason": "exact parameter name in question",
+"ms": 352.52760000003036
+},
+"How can I efficiently add an item to a heap and then immediately remove the smallest item?": {
+"action": "bm25",
+"reason": "exact technical terms and data structure names",
+"ms": 391.4803999996366
+},
+"What is the effect of setting block to False in multiprocessing.Lock.acquire()?": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 391.9409000000087
+},
+"What is the difference between using typing.Dict and dict in Python annotations?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 371.0535999998683
+},
+"What happens if I try to access a key that doesn't exist in a custom dictionary class?": {
+"action": "bm25",
+"reason": "Exact technical term, likely in documentation or code examples",
+"ms": 447.49019999972006
+},
+"What's the problem with using a self-signed certificate to secure a server?": {
+"action": "bm25",
+"reason": "Exact technical term, security context",
+"ms": 371.91889999985506
+},
+"How do I tell a queue that a task is finished, so that other processes can know it's done and continue running?": {
+"action": "bm25",
+"reason": "exact technical term 'queue' and 'task' in question",
+"ms": 487.00330000019676
+},
+"What happens when I press Ctrl+C during a test run?": {
+"action": "bm25",
+"reason": "Exact keyword search for Ctrl+C and test run",
+"ms": 428.1347999999525
+},
+"What is the purpose of the breakpoint() function?": {
+"action": "bm25",
+"reason": "Exact function name mentioned in the question",
+"ms": 389.6620000000439
+},
+"What does the ZipInfo.date_time tuple contain?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 389.509900000121
+},
+"What is the purpose of the comb(n, k) function in the math module?": {
+"action": "bm25",
+"reason": "Exact function name and module specified",
+"ms": 371.29559999993944
+},
+"urlsplit missing_as_none=True": {
+"action": "bm25",
+"reason": "exact function name and parameter specified",
+"ms": 370.61480000011215
+},
+"When I create a type variable with certain constraints, when are these constraints actually checked?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.064699999788
+},
+"What is the effect of the follow_symlinks argument on os.chown()?": {
+"action": "bm25",
+"reason": "exact argument and function name specified",
+"ms": 371.69219999987035
+},
+"What is the default optimization level of the compiler when using compile() function?": {
+"action": "bm25",
+"reason": "exact function name and technical term",
+"ms": 373.93510000038077
+},
+"How do I make sure that log messages from multiple processes don't get mixed up?": {
+"action": "bm25",
+"reason": "Exact technical term 'log messages' and 'processes' specified",
+"ms": 514.5321999998487
+},
+"What is the effect of the recursive parameter in glob.glob()?": {
+"action": "bm25",
+"reason": "exact parameter name mentioned in the question",
+"ms": 391.2808000000041
+},
+"What happens when a user enters an invalid argument choice?": {
+"action": "bm25",
+"reason": "Exact error code or technical term expected in question.",
+"ms": 447.44600000012724
+},
+"What is the effect of doctest.IGNORE_EXCEPTION_DETAIL when expecting exceptions?": {
+"action": "bm25",
+"reason": "exact keyword search for technical term",
+"ms": 372.1949000000677
+},
+"What information about the system's floating-point numbers is available?": {
+"action": "bm25",
+"reason": "Exact technical term 'floating-point numbers' suggests keyword search",
+"ms": 466.4038000000801
+},
+"What is the difference between Path.stat() and Path.lstat()?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 391.52899999999136
+},
+"What is the difference between re.prefixmatch() and re.search()?": {
+"action": "bm25",
+"reason": "Exact function names and technical terms present in the question",
+"ms": 445.75140000006286
+},
+"How do I convert a date string in a specific format to a datetime object in Python?": {
+"action": "bm25",
+"reason": "Exact technical term 'datetime object' and specific format",
+"ms": 449.7537000002012
+},
+"What is the effect of view.ndim == 0 on len(view) in Python 3.12?": {
+"action": "bm25",
+"reason": "Exact technical term and version specificity",
+"ms": 374.663099999907
+},
+"How can I avoid using a flag variable to determine whether cleanup code should run?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.8525999997655
+},
+"What happens if I use this function with a coroutine or generator that doesn't support introspection?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 392.39120000002004
+},
+"What happens when I try to use an object in a way that doesn't match its type?": {
+"action": "dense",
+"reason": "Conceptual question, may not contain exact technical terms",
+"ms": 427.8028999997332
+},
+"How do I escape special characters in a string so it can be used as a pattern in a regular expression?": {
+"action": "bm25",
+"reason": "exact technical term 'escape special characters'",
+"ms": 410.109200000079
+},
+"What happens when I try to acquire a lock that's already owned by another process or thread?": {
+"action": "bm25",
+"reason": "Exact technical term 'acquire lock' with specific scenario",
+"ms": 467.3874000000069
+},
+"What happens when a certain condition is encountered during a computation?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 392.153899999812
+},
+"What is the return type of tzinfo.dst(dt) in Python?": {
+"action": "bm25",
+"reason": "exact function name and parameter",
+"ms": 352.55529999994906
+},
+"How to close a sqlite3.Blob object?": {
+"action": "bm25",
+"reason": "exact identifier and function name in question",
+"ms": 390.1043999999274
+},
+"What is the default behavior of str.split() when sep is not specified?": {
+"action": "bm25",
+"reason": "Exact keyword search for function and parameter names",
+"ms": 408.67359999992914
+},
+"How do I get the total CPU time used by my current thread?": {
+"action": "bm25",
+"reason": "exact names and technical terms in the question",
+"ms": 409.15450000011333
+},
+"What is the precision of the time() function?": {
+"action": "bm25",
+"reason": "exact function name mentioned in the question",
+"ms": 389.51219999989917
+},
+"How can I use the Python debugger to step through a doctest example?": {
+"action": "bm25",
+"reason": "exact names, identifiers, function or file names mentioned",
+"ms": 446.1148999998841
+},
+"How can I specify the number of times each element appears in the sample?": {
+"action": "bm25",
+"reason": "exact term 'element' and 'specify' in question",
+"ms": 484.01079999985086
+},
+"How can I get the arguments passed to a mock object when it was called?": {
+"action": "bm25",
+"reason": "exact names and identifiers in question",
+"ms": 370.9478999999192
+},
+"How to include exception notes in TracebackException output?": {
+"action": "bm25",
+"reason": "Exact technical term in question",
+"ms": 352.39320000027874
+},
+"How do I get the path where Python's site-specific files are installed?": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 389.9308000000019
+},
+"What is the effect of setting module_relative to False in the function?": {
+"action": "bm25",
+"reason": "Exact function name and parameter mentioned",
+"ms": 370.3867999997783
+},
+"What is the default value of SSLContext.hostname_checks_common_name?": {
+"action": "bm25",
+"reason": "exact technical term and identifier in question",
+"ms": 389.6978000002491
+},
+"What are the main categories of exceptions in Python and how are they related to each other?": {
+"action": "bm25",
+"reason": "Exact names and technical terms in the question",
+"ms": 409.98899999976857
+},
+"What are the available flags for the os.unshare function?": {
+"action": "bm25",
+"reason": "exact function name and technical term",
+"ms": 372.02419999994163
+},
+"How do I make sure that my patching affects all parts of the code that use the object I'm trying to mock?": {
+"action": "hybrid",
+"reason": "Mixed question requires both keyword and semantic search",
+"ms": 411.9943000000603
+},
+"How do I insert a new element into a sorted list while maintaining its sorted order?": {
+"action": "bm25",
+"reason": "Exact technical term 'sorted list' and specific operation 'insert'",
+"ms": 504.1081000003942
+},
+"json.dumps()": {
+"action": "bm25",
+"reason": "exact function name in question",
+"ms": 351.9160999999258
+},
+"How does Python decide which implementation of a function to use when it's called with different types of arguments?": {
+"action": "dense",
+"reason": "Conceptual question, requires understanding of Python's function resolution",
+"ms": 449.9344000000747
+},
+"What happens to the callbacks I register with a context manager when the 'with' statement is exited?": {
+"action": "bm25",
+"reason": "Exact technical term 'context manager' and specific scenario 'with statement'",
+"ms": 524.9662000001081
+},
+"How do I open a tar file for reading, so that it automatically handles any compression that might be used?": {
+"action": "bm25",
+"reason": "exact technical term and file format specified",
+"ms": 393.6533999999483
+},
+"What is the difference between os.getenv() and os.getenvb()?": {
+"action": "bm25",
+"reason": "Exact function names and technical terms present in the question",
+"ms": 447.1884000004138
+},
+"How do I create a custom aggregate function in SQLite that can handle multiple arguments?": {
+"action": "bm25",
+"reason": "Exact function name and technical terms specified",
+"ms": 390.63000000032844
+},
+"What is the effect of isolation_level on executescript() method in sqlite3?": {
+"action": "bm25",
+"reason": "exact names and identifiers in the question",
+"ms": 392.44430000007924
+},
+"What operating systems support the additional socket constants added in Python 3.3 and later versions?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 390.5681999999615
+},
+"How to use EnvBuilder.create() method to create a virtualized Python environment?": {
+"action": "bm25",
+"reason": "Exact method name and technical terms present in the question",
+"ms": 448.0297000000064
+},
+"How can I use a deque to keep track of a limited number of recent items?": {
+"action": "bm25",
+"reason": "exact data structure name and specific use case",
+"ms": 408.9901000002101
+},
+"What happens if I try to release a lock that is already unlocked?": {
+"action": "bm25",
+"reason": "Exact technical term 'release a lock' and 'already unlocked'",
+"ms": 503.26989999985017
+},
+"How to implement a custom persistent_load() method for unpickling external objects?": {
+"action": "bm25",
+"reason": "Exact method name and technical term used in question",
+"ms": 428.760499999953
+},
+"How can I limit the time a long-running asynchronous task takes to complete?": {
+"action": "bm25",
+"reason": "Exact technical term 'long-running asynchronous task'",
+"ms": 428.1341999999313
+},
+"How do I specify a directory containing CA certificates when creating an SSL context?": {
+"action": "bm25",
+"reason": "exact technical term 'SSL context' and 'CA certificates'",
+"ms": 484.1704000000391
+},
+"What is the meaning of Path.suffixes in Python?": {
+"action": "bm25",
+"reason": "Exact identifier and function name in question",
+"ms": 390.39079999975
+},
+"How does the stack summary handle repeated frames in the call stack?": {
+"action": "bm25",
+"reason": "Exact technical term 'stack summary' and 'call stack'",
+"ms": 484.9003999997876
+},
+"What does int(x) return if x defines __int__()?": {
+"action": "bm25",
+"reason": "exact function name and special method __int__",
+"ms": 427.4457999999868
+},
+"How can I create an iterator that repeats a single value indefinitely?": {
+"action": "bm25",
+"reason": "Exact technical term 'iterator' and concept 'indefinitely'",
+"ms": 503.4756000000016
+},
+"How to use patch.multiple() as a context manager in unittest.mock?": {
+"action": "bm25",
+"reason": "exact function name and context",
+"ms": 351.58360000014
+},
+"How can I make SQLite store and retrieve custom point coordinates as floats?": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 390.4592999997476
+},
+"What is the bytearray.fromhex() method used for?": {
+"action": "bm25",
+"reason": "Exact method name and technical term used in question",
+"ms": 429.15069999980915
+},
+"How do I make a thread run in the background when it's finished with its task?": {
+"action": "bm25",
+"reason": "exact technical term 'background' and 'thread'",
+"ms": 447.9081999998016
+}
+}

@@ -1,0 +1,3242 @@
+{
+"How to deposit a cheque issued to an associate in my business into my business account?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 544.8255999999674
+},
+"Can I send a money order from USPS as a business?": {
+"action": "bm25",
+"reason": "exact names and identifiers in question",
+"ms": 390.4913999999735
+},
+"1 EIN doing business under multiple business names": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 387.03039999973043
+},
+"Applying for and receiving business credit": {
+"action": "bm25",
+"reason": "Exact keywords present in the question",
+"ms": 394.98649999995905
+},
+"401k Transfer After Business Closure": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 413.6684999998579
+},
+"What are the ins/outs of writing equipment purchases off as business expenses in a home based business?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 417.2125000000051
+},
+"Can a entrepreneur hire a self-employed business owner?": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 413.8710000001993
+},
+"Intentions of Deductible Amount for Small Business": {
+"action": "bm25",
+"reason": "Exact phrase matches keywords in document titles and content",
+"ms": 449.61460000013176
+},
+"How can I deposit a check made out to my business into my personal account?": {
+"action": "hybrid",
+"reason": "Mixed question with technical and conceptual terms",
+"ms": 410.57249999994383
+},
+"Filing personal with 1099s versus business s-corp?": {
+"action": "hybrid",
+"reason": "Mixed question with technical and conceptual terms",
+"ms": 412.12240000004385
+},
+"Using credit card points to pay for tax deductible business expenses": {
+"action": "hybrid",
+"reason": "Mixed question with technical and conceptual terms",
+"ms": 419.7940999997627
+},
+"How can I make $250,000.00 from trading/investing/business within 5 years?": {
+"action": "hybrid",
+"reason": "Question contains specific financial goal and timeframe, requires both keyword and semantic search",
+"ms": 553.4425000000738
+},
+"Investing/business with other people's money: How does it work?": {
+"action": "dense",
+"reason": "Conceptual question, wording may differ from documents",
+"ms": 432.61419999998907
+},
+"What approaches are there for pricing a small business?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 410.8750999998847
+},
+"How to account for money earned and spent prior to establishing business bank accounts?": {
+"action": "hybrid",
+"reason": "Mixed question with technical and conceptual terms",
+"ms": 442.2804000000724
+},
+"Do I need a new EIN since I am hiring employees for my LLC?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 417.9775000002337
+},
+"Privacy preferences on creditworthiness data": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding of data types",
+"ms": 447.7383999997073
+},
+"Have plenty of cash flow but bad credit": {
+"action": "dense",
+"reason": "Question contains paraphrased wording, not exact keywords",
+"ms": 436.87499999987267
+},
+"financial institution wants share member break down for single member LLC": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 393.8182000001689
+},
+"Sole proprietorship or LLC?": {
+"action": "bm25",
+"reason": "Exact legal terms required for precise answer",
+"ms": 399.48729999969146
+},
+"What percentage of my company should I have if I only put money?": {
+"action": "bm25",
+"reason": "Exact question wording matches common legal or business terminology",
+"ms": 431.13279999988663
+},
+"Where to request ACH Direct DEBIT of funds from MY OWN personal bank account?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 375.9046000000126
+},
+"Challenged an apparently bogus credit card charge, what happens now?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 402.5919000000613
+},
+"Employer options when setting up 401k for employees": {
+"action": "bm25",
+"reason": "Exact keywords and technical terms present in the question",
+"ms": 429.5514999998886
+},
+"Following an investment guru a good idea?": {
+"action": "dense",
+"reason": "Question is paraphrased and conceptual",
+"ms": 382.669199999782
+},
+"Is there a reason to buy a 0% yield bond?": {
+"action": "bm25",
+"reason": "Exact financial term and specific question context",
+"ms": 400.11630000026344
+},
+"Should a retail trader bother about reading SEC filings": {
+"action": "bm25",
+"reason": "Exact term 'SEC filings' indicates keyword search",
+"ms": 436.14979999983916
+},
+"Will one\u2019s education loan application be rejected if one doesn't have a payslip providing collateral?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question require keyword search",
+"ms": 451.21940000035465
+},
+"Is there a dollar amount that, when adding Massachusetts Sales Tax, precisely equals $200?": {
+"action": "bm25",
+"reason": "Exact dollar amount and tax calculation mentioned",
+"ms": 391.6451000000052
+},
+"Is it wise to have plenty of current accounts in different banks?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.3815999999315
+},
+"Accidentally opened a year term CD account, then realized I need the money sooner. What to do?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 396.19859999993423
+},
+"Buying from an aggressive salesperson": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 399.8653999997259
+},
+"Credit and Debit": {
+"action": "bm25",
+"reason": "Exact names, identifiers, function or file names present in question",
+"ms": 495.2194999996209
+},
+"Beyond RRSP deductions, how does a high income earner save on taxes?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language query",
+"ms": 372.0754000000852
+},
+"Online tool to connect to my bank account and tell me what I spend in different categories?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 407.9289000001154
+},
+"Receive credit card payment sending my customer details to a credit card processing company?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 420.15390000005937
+},
+"How to categorize credit card payments?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 408.0435999999281
+},
+"Prepaid Rent (Accrual Based Accounting)": {
+"action": "bm25",
+"reason": "Exact term in question matches document content",
+"ms": 390.6836999999541
+},
+"What are the ins/outs of writing-off part of one's rent for working at home?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 402.80200000006516
+},
+"what would you do with $100K saving?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 396.8737999998666
+},
+"What are \u201cupstream investments\u201d and \u201cdownstream investments\u201d in this context?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 427.9731999999967
+},
+"What options are available for a home loan with poor credit but a good rental history?": {
+"action": "hybrid",
+"reason": "Mixed question requires both keyword and semantic search",
+"ms": 443.02449999986493
+},
+"Paid part of my state refund back last year; now must declare the initial amount as income?": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 406.2054999999418
+},
+"Taxes due for hobbyist Group Buy": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question suggest keyword search",
+"ms": 429.3935999999121
+},
+"Will the ex-homeowner still owe money after a foreclosure?": {
+"action": "bm25",
+"reason": "Exact question wording matches legal terminology",
+"ms": 376.54879999990953
+},
+"Can saving/investing 15% of your income starting age 25, likely make you a millionaire?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 392.5513000003775
+},
+"Can I open a bank account in the US remotely? Will I pay taxes for the money on it?": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 390.9173000001829
+},
+"Income Tax and Investments": {
+"action": "hybrid",
+"reason": "Mixed question with technical terms and conceptual query",
+"ms": 409.20850000020437
+},
+"Accounting for reimbursements that exceed actual expenses": {
+"action": "bm25",
+"reason": "Exact phrase matches keyword search requirements",
+"ms": 398.4282000001258
+},
+"Dalbar: How can the average investor lose money?": {
+"action": "bm25",
+"reason": "Exact name 'Dalbar' suggests keyword search is best",
+"ms": 485.24529999986044
+},
+"What will my taxes be as self employed?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 392.42300000023533
+},
+"Is it bad practice to invest in stocks that fluctuate by single points throughout the day?": {
+"action": "dense",
+"reason": "Question contains paraphrased concept of stock market volatility",
+"ms": 440.1100000000042
+},
+"Any reason to keep around my account with my old, 'big' bank?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 410.3975999996692
+},
+"Why use accounting software like Quickbooks instead of Excel spreadsheets?": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 461.3449999997101
+},
+"Capital improvement and depreciation in restaurant LLC": {
+"action": "bm25",
+"reason": "Exact names and technical terms in question",
+"ms": 456.2127000003784
+},
+"How long do credit cards keep working after you disappear?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 447.9470000001129
+},
+"California tells me I didn't file documents for an LLC that isn't mine. What do I do?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 438.78689999974085
+},
+"How do I set up Quickbooks for a small property rental company that holds its properties in separate LLC's?": {
+"action": "hybrid",
+"reason": "Mixed question with technical and conceptual terms",
+"ms": 433.2139999996798
+},
+"How can I determine if a FHA loan refinance offer is from a reputable lender": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 410.37710000000516
+},
+"Freelancer: Should I start a second bank account?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 426.6362000003028
+},
+"Is freelance income earned by a U.S. citizen while living abroad subject to state income tax?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question suggest keyword search is best",
+"ms": 508.4848999999849
+},
+"How to correct a tax return filed electronically and already approved?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question suggest keyword search",
+"ms": 467.3187999997026
+},
+"Paid by an American company but working from France: where should I pay taxes?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 441.6372999999112
+},
+"How can I withdraw money from my LLC?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 403.5561000000598
+},
+"Where should I invest my savings?": {
+"action": "dense",
+"reason": "Question is conceptual and requires semantic understanding",
+"ms": 405.7873000001564
+},
+"How common is \u201cpass-through\u201d health insurance?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 429.48969999997644
+},
+"How do disputed debts work on credit reports?": {
+"action": "dense",
+"reason": "Conceptual question with natural language wording may differ from documents",
+"ms": 484.1300999996747
+},
+"Need a formula to determine monthly payments received at time t if I'm reinvesting my returns": {
+"action": "bm25",
+"reason": "exact technical term 'monthly payments' and 'reinvesting returns'",
+"ms": 576.5242000002218
+},
+"How are the best way to make and save money at 22 years old": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 428.6739999997735
+},
+"Personal taxes for Shopify / Paypal shop?": {
+"action": "bm25",
+"reason": "Exact names mentioned, keyword search suitable",
+"ms": 427.29430000008506
+},
+"what is the best way to do a freelancing job over the summer for a student": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 428.4544000001915
+},
+"What are the consequences of IRS \u201creclassification\u201d on both employer and employee?": {
+"action": "hybrid",
+"reason": "Mixed question with technical and conceptual terms",
+"ms": 428.18820000002233
+},
+"How does Walmart account their expired food": {
+"action": "bm25",
+"reason": "Exact term 'Walmart' and specific business process 'account expired food'",
+"ms": 588.3709999998246
+},
+"How FTB and IRS find mistakes in amended tax returns? Are their processes reliable?": {
+"action": "hybrid",
+"reason": "Mixed question with technical and conceptual terms",
+"ms": 432.39859999994223
+},
+"Tax consequences when foreign currency changes in value": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 426.9024000000172
+},
+"Why aren't there solutions for electronic itemized receipt for retail in-store purchases?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 426.33230000001276
+},
+"I made an investment with a company that contacted me, was it safe?": {
+"action": "dense",
+"reason": "Question contains paraphrased and conceptual wording",
+"ms": 424.7115999996822
+},
+"Why does FlagStar Bank harass you about payments within grace period?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question suggest keyword search",
+"ms": 465.3950000001714
+},
+"Is is possible to take a mortgage using Bitcoin as collateral?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 421.10189999993963
+},
+"Are social media accounts (e.g. YouTube, Twitter, Instagram, etc.) considered assets?": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 419.65820000041276
+},
+"Is this follow-up after a car crash a potential scam?": {
+"action": "dense",
+"reason": "Question contains paraphrased concept, not exact keywords",
+"ms": 465.18179999975473
+},
+"How is taxation for youtube/twitch etc monetization handled in the UK?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 425.362700000278
+},
+"Which is better when working as a contractor, 1099 or incorporating?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 425.8263000001534
+},
+"I am not VAT registered. Do I need to buy from my supplier with excl VAT prices or incl VAT?": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 422.6926999999705
+},
+"US resident with Canadian income via T4A-NR": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 403.8716999998542
+},
+"What's the difference between Market Cap and NAV?": {
+"action": "dense",
+"reason": "Conceptual question, requires semantic understanding of financial terms",
+"ms": 466.44000000014785
+},
+"How do you find an ethical, honest independent insurance broker in Canada?": {
+"action": "dense",
+"reason": "Question contains conceptual and paraphrased wording",
+"ms": 425.980299999992
+},
+"Why do some companies report how well their EBITDA performed even if their overall net profit did equally well?": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 430.23040000025503
+},
+"What is the proper way to report additional income for taxes (specifically, Android development)?": {
+"action": "bm25",
+"reason": "exact names, identifiers, function or file names, error codes, numbers or rare technical terms",
+"ms": 651.4385000000402
+},
+"Investing in hemp producers in advance of possible legalization in Canada?": {
+"action": "dense",
+"reason": "Question contains paraphrased concept of potential future legislation impact",
+"ms": 489.58289999973204
+},
+"W2 vs 1099 Employee status": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 403.0382999999347
+},
+"How can people have such high credit card debts?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 420.78780000019833
+},
+"How high should I set my KickStarter funding goal in order to have $35,000 left over?": {
+"action": "bm25",
+"reason": "Exact numbers and specific goal mentioned in question",
+"ms": 445.72569999991174
+},
+"Freelancing Tax implication": {
+"action": "bm25",
+"reason": "Exact keyword search for tax implication in freelancing context",
+"ms": 486.9397999996181
+},
+"splitting a joint mortgage - one owner in home": {
+"action": "hybrid",
+"reason": "mixed question with exact names and conceptual terms",
+"ms": 443.764700000429
+},
+"Rules for SEP contributions in an LLC?": {
+"action": "bm25",
+"reason": "exact names and identifiers in the question",
+"ms": 429.4849999996586
+},
+"Found an old un-cashed paycheck. How long is it good for? What to do if it's expired?": {
+"action": "bm25",
+"reason": "Exact names and identifiers likely in search results",
+"ms": 452.77130000022225
+},
+"Is there a way to open a U.S. bank account for my LLC remotely?": {
+"action": "bm25",
+"reason": "exact names and identifiers in question",
+"ms": 405.216499999824
+},
+"Is the contribution towards Employment Insurance (EI) wasted if I never get fired, or are my premiums refunded?": {
+"action": "bm25",
+"reason": "exact names and identifiers in question",
+"ms": 410.8078999997815
+},
+"Warren Buffett and Charles Munger advice for small investors?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 425.64409999977215
+},
+"Is there any US bank that does not charge for incoming wire transfers?": {
+"action": "bm25",
+"reason": "Exact names and identifiers required for search",
+"ms": 426.5110999999706
+},
+"As a Sole Proprietor, will \u201cemployer\u201d Solo 401k contributions count towards gross income?": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 426.8138000002182
+},
+"Reporting financial gains from my online store": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 424.46289999998044
+},
+"Should I pay a company who failed to collect VAT from me over 6 months ago?": {
+"action": "bm25",
+"reason": "exact names and identifiers in question",
+"ms": 404.4627000002947
+},
+"Clarification on student expenses - To file the tax for the next year": {
+"action": "bm25",
+"reason": "Exact names and identifiers likely in tax filing documents",
+"ms": 465.2878000001692
+},
+"UK sole trader who often buys products/services on behalf of clients \u2013 do I deduct from declared income or claim as allowable expenses?": {
+"action": "hybrid",
+"reason": "Mixed question requires both keyword and semantic search",
+"ms": 445.8486999997149
+},
+"Which colors can one use to fill out a check in the US?": {
+"action": "bm25",
+"reason": "Exact names and identifiers required for precise search",
+"ms": 444.73829999969894
+},
+"Does the IRS reprieve those who have to commute for work?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 423.78169999983584
+},
+"Paypal website donations without being a charity": {
+"action": "bm25",
+"reason": "Exact names and technical terms in question",
+"ms": 425.4033000001982
+},
+"Where to find the 5 or 10 year returns for a mutual fund?": {
+"action": "bm25",
+"reason": "Exact numbers and technical terms in question",
+"ms": 424.8569999999745
+},
+"Advantage of credit union or local community bank over larger nationwide banks such as BOA, Chase, etc.?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 428.06149999978516
+},
+"Are stories of turning a few thousands into millions by trading stocks real?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language query",
+"ms": 408.3200999998553
+},
+"Can vet / veterinary bills be considered deductions (tax-deductible) for Income Tax purposes [Canada]?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 407.5190999997176
+},
+"How would I go about selling the stock of a privately held company?": {
+"action": "bm25",
+"reason": "exact names and identifiers in question",
+"ms": 407.63939999987997
+},
+"Can I pay taxes using bill pay from my on-line checking account?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 407.5394999999844
+},
+"What happened in Argentina in 2001 bank sector? did the banks closed? all or some?": {
+"action": "hybrid",
+"reason": "Question contains specific date and technical term 'bank sector'",
+"ms": 513.8175000001866
+},
+"What tax software automatically determines the best filing status, etc?": {
+"action": "bm25",
+"reason": "Exact names and technical terms expected in the question.",
+"ms": 526.3903999998547
+},
+"What are the risks & rewards of being a self-employed independent contractor / consultant vs. being a permanent employee?": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding of employment types",
+"ms": 448.84700000011435
+},
+"Why are there many small banks and more banks in the U.S.?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language query",
+"ms": 426.8587000001389
+},
+"What's an economic explanation for why greeting cards are so expensive?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 432.4354000000312
+},
+"Personal Tax Return software for Linux?": {
+"action": "bm25",
+"reason": "Exact names and identifiers expected in the question",
+"ms": 453.92630000014833
+},
+"How does a bank make money on an interest free secured loan?": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding of financial concepts",
+"ms": 470.77820000004067
+},
+"To whom should I report fraud on both of my credit cards?": {
+"action": "bm25",
+"reason": "Exact names and identifiers required for search.",
+"ms": 443.7056000001576
+},
+"What exchange rate does El Al use when converting final payment amount to shekels?": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 428.76299999988987
+},
+"F1 student and eBay selling tax": {
+"action": "hybrid",
+"reason": "Mixed question with exact names and conceptual terms",
+"ms": 453.7820999998985
+},
+"How can I determine if a debt consolidation offer is real or a scam?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 439.0064999997776
+},
+"How do you determine \u201cexcess cash\u201d for Enterprise Value calculations from a balance sheet?": {
+"action": "bm25",
+"reason": "Exact term 'excess cash' and specific financial calculation",
+"ms": 520.1375000001462
+},
+"Why can't you just have someone invest for you and split the profits (and losses) with him?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 443.2376999998269
+},
+"Why do gas stations charge different amounts in the same local area?": {
+"action": "dense",
+"reason": "Conceptual question, requires semantic understanding of market dynamics",
+"ms": 475.51100000009683
+},
+"Should I Purchase Health Insurance Through My S-Corp": {
+"action": "bm25",
+"reason": "exact names and identifiers in question",
+"ms": 415.4880000000958
+},
+"Tax: 1099 paper form": {
+"action": "bm25",
+"reason": "Exact form name mentioned in the question",
+"ms": 425.86749999964013
+},
+"As director, can I invoice my self-owned company?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 409.04890000001615
+},
+"Do financial advisors get better deals on mortgages?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 427.6455999997779
+},
+"Freelance site with lowest commission fees?": {
+"action": "bm25",
+"reason": "Exact names and identifiers expected in the question",
+"ms": 449.91209999989223
+},
+"Frustrated Landlord": {
+"action": "bm25",
+"reason": "Exact phrase match in document titles and content",
+"ms": 446.4164000000892
+},
+"Where do web sites get foreign exchange currency rate / quote information?": {
+"action": "bm25",
+"reason": "Exact term 'foreign exchange currency rate' suggests keyword search",
+"ms": 517.0590000002449
+},
+"Will I be paid dividends if I own shares?": {
+"action": "dense",
+"reason": "Question contains general concept, not specific names or terms",
+"ms": 482.8152999998565
+},
+"How long to wait after getting a mortgage to increase my credit limit?": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 439.1473999999107
+},
+"Why should a company go public?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 430.0063999999111
+},
+"At what age should I start or stop saving money?": {
+"action": "dense",
+"reason": "Question is conceptual and requires financial planning expertise",
+"ms": 429.8103999999512
+},
+"What are some way to transfer money from Hong Kong to India on a monthly basis?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 434.46419999963837
+},
+"How do I notify the IRS of a new member to an LLC?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 431.85619999985647
+},
+"What are the consequences of not respecting a notice period when leaving a job?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language query",
+"ms": 416.6486999997687
+},
+"Can capital expenses for volunteer purposes be deducted from income?": {
+"action": "bm25",
+"reason": "Exact names and terms required for precise search",
+"ms": 455.4027999997743
+},
+"How do I deal with a mistaken attempt to collect a debt from me that is owed by someone else?": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding of debt collection",
+"ms": 455.45670000001337
+},
+"Is working on a W2 basis, with benefits paid to me, a good idea?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language query",
+"ms": 410.19260000030044
+},
+"How do I calculate tax liability on the turnover of a small vendor?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 442.34210000013263
+},
+"How does revenue shared with someone else go into my tax return in Canada?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 433.4662000001117
+},
+"Which banks have cash-deposit machines in Germany?": {
+"action": "bm25",
+"reason": "Exact names and locations required for keyword search",
+"ms": 453.9444999995794
+},
+"How to graph the market year over year? for example Dow Jones Index": {
+"action": "bm25",
+"reason": "Exact names and identifiers mentioned",
+"ms": 387.5716000002285
+},
+"How to find cheaper alternatives to a traditional home telephone line?": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding of alternatives",
+"ms": 447.9785999997148
+},
+"How to pay with cash when car shopping?": {
+"action": "bm25",
+"reason": "exact names and function required for keyword search",
+"ms": 455.92249999981505
+},
+"What to do when a job offer is made but with a salary less than what was asked for?": {
+"action": "dense",
+"reason": "salary negotiation requires conceptual understanding",
+"ms": 369.53799999992043
+},
+"Stock market vs. baseball card trading analogy": {
+"action": "hybrid",
+"reason": "Mixed question requires both keyword and semantic search",
+"ms": 447.4715000001197
+},
+"Typically how many digits are in a cheque number?": {
+"action": "bm25",
+"reason": "Exact number and technical term in question",
+"ms": 430.9488999997484
+},
+"How can I detect potential fraud in a company before investing in them?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 439.6067999996376
+},
+"Are non-residents or foreigners permitted to buy or own shares of UK companies?": {
+"action": "bm25",
+"reason": "Exact names and identifiers required for precise answer.",
+"ms": 481.1942999999701
+},
+"Am I \u201ccheating the system\u201d by opening up a tiny account with a credit union and then immediately applying for a huge loan?": {
+"action": "bm25",
+"reason": "Exact question wording matches common financial terminology",
+"ms": 412.81190000017887
+},
+"Is it possible for US retail forex traders to trade exotic currencies?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 421.97710000027655
+},
+"How does unemployment insurance work?": {
+"action": "dense",
+"reason": "Conceptual question, may not contain exact keywords",
+"ms": 446.16980000000694
+},
+"Tax question about selling a car": {
+"action": "bm25",
+"reason": "Exact keywords expected in tax question about selling a car",
+"ms": 491.2210000002233
+},
+"What ways are there for us to earn a little extra side money?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 435.031699999854
+},
+"Buy a parking spot and rent it out, or invest savings in an interest-bearing account?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 432.7640000001338
+},
+"Physical Checks - Mailing": {
+"action": "bm25",
+"reason": "Exact phrase matches keyword search criteria",
+"ms": 449.03629999998884
+},
+"How do you determine the dividend payout date for Mutual Funds?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 415.1624000000993
+},
+"What to do with an old building to get money": {
+"action": "hybrid",
+"reason": "mixed question requires both keyword and semantic search",
+"ms": 455.69490000025326
+},
+"What evidence do I need to declare tutoring income on my income tax?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question suggest keyword search",
+"ms": 434.34419999994134
+},
+"Is it possible to create a self-managed superannuation fund to act as a mortage offset? (Australia)": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 388.50589999992735
+},
+"Should I pay more than 20% down on a home?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 387.0668999998088
+},
+"If I deposit money as cash does it count as direct deposit?": {
+"action": "bm25",
+"reason": "Exact terminology required for precise search results",
+"ms": 385.6329000000187
+},
+"How can I cash out a check internationally?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 385.6405999999879
+},
+"I have around 60K $. Thinking about investing in Oil, how to proceed?": {
+"action": "bm25",
+"reason": "Exact numbers and technical terms like Oil investment",
+"ms": 404.4244000001527
+},
+"Can I transfer my investment property into a SMSF?": {
+"action": "hybrid",
+"reason": "Mixed question with technical and conceptual terms",
+"ms": 415.605400000004
+},
+"Merits of buying apartment houses and renting them": {
+"action": "hybrid",
+"reason": "Mixed question requires both keyword and semantic search",
+"ms": 403.36170000000493
+},
+"May I claim money earned but not received in 2012": {
+"action": "bm25",
+"reason": "Exact dates and financial terms in question",
+"ms": 385.4089000001295
+},
+"Where should a young student put their money?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 385.9909999996489
+},
+"How should I file my taxes as a contractor?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 386.1010000000533
+},
+"Should I give to charity by check or credit card?": {
+"action": "bm25",
+"reason": "Exact wording matches common search query",
+"ms": 401.7686999995931
+},
+"Unmarried Couple Splitting up with Joint Ownership of Home": {
+"action": "hybrid",
+"reason": "mixed question requires both keyword and semantic search",
+"ms": 457.9297999998744
+},
+"Should I prioritize retirement savings inside of my HSA?": {
+"action": "bm25",
+"reason": "exact names and identifiers in question",
+"ms": 381.22530000009647
+},
+"Work on the side for my wife's company": {
+"action": "bm25",
+"reason": "Exact company name likely in database",
+"ms": 370.1931999999033
+},
+"Strategies for putting away money for a child's future (college, etc.)?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.38099999970655
+},
+"What are my chances at getting a mortgage with Terrible credit but High income": {
+"action": "hybrid",
+"reason": "Mixed question with technical and conceptual terms",
+"ms": 390.91370000005554
+},
+"What investments are positively related to the housing market decline?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 392.0525999997153
+},
+"Tax consequences of changing state residency?": {
+"action": "dense",
+"reason": "Paraphrased question requires semantic understanding of tax concepts",
+"ms": 448.948400000063
+},
+"Can increasing my tax withholding from my full-time job cover FICA taxes for my freelance work?": {
+"action": "bm25",
+"reason": "Exact tax withholding and FICA tax terminology used",
+"ms": 429.9122000002171
+},
+"How to calculate my estimated taxes. 1099 MISC + Self Employment": {
+"action": "hybrid",
+"reason": "Mixed question with technical and conceptual terms",
+"ms": 392.4757999998292
+},
+"What items are exempt from the VAT? [U.K.]": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 391.8532999996387
+},
+"Should I make extra payments to my under water mortgage or increase my savings?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.54729999998017
+},
+"How long can I convert 401(k) to Roth 401(k)?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 389.9346000002879
+},
+"Am I considered in debt if I pay a mortgage?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.53829999966183
+},
+"AVS Address Verification System of BOTH Credit and Debit Cards - WHERE, HOW?": {
+"action": "hybrid",
+"reason": "mixed question with exact names and conceptual query",
+"ms": 408.7856000001011
+},
+"How can I live outside of the rat race of American life with 300k?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.38380000010875
+},
+"Claiming mileage allowances, what are the rules/guidelines?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.8994000001039
+},
+"Can a car company refuse to give me a copy of my contract or balance details?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.4094999998051
+},
+"Tips for insurance coverage for one-man-teams": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 389.7737000002053
+},
+"Vanguard ETF vs mutual fund": {
+"action": "bm25",
+"reason": "Exact names mentioned, keyword search suitable",
+"ms": 389.6194000003561
+},
+"Calculation, timing, and taxes related to profit distribution of an S-corp?": {
+"action": "hybrid",
+"reason": "Mixed question with technical terms and concepts",
+"ms": 394.1960000001927
+},
+"United States Treasury Not Endorsing Checks": {
+"action": "bm25",
+"reason": "Exact phrase match in document title or content",
+"ms": 411.47549999959665
+},
+"Diversify my retirement investments with a Roth IRA": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.87749999978405
+},
+"Why do people buy US dollars on the black market?": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 388.7795999999071
+},
+"Pros and Cons of Interest Only Loans": {
+"action": "bm25",
+"reason": "Exact loan type mentioned, keyword search suitable",
+"ms": 408.8919000000715
+},
+"Why big clients want the contractor to be incorporated before giving them work": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 389.20550000011644
+},
+"Why should one only contribute up to the employer's match in a 401(k)?": {
+"action": "bm25",
+"reason": "exact question wording matches common 401(k) contribution advice",
+"ms": 465.07070000006934
+},
+"What is the easiest way to back-test index funds and ETFs?": {
+"action": "bm25",
+"reason": "Exact names and technical terms in the question",
+"ms": 408.82730000021184
+},
+"In US, is it a good idea to hire a tax consultant for doing taxes?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.46709999981977
+},
+"Non Resident aliens - Question of standard vs itemized": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 370.64070000042193
+},
+"What's the difference between Term and Whole Life insurance?": {
+"action": "dense",
+"reason": "Conceptual question with paraphrased wording",
+"ms": 390.3605000000425
+},
+"Should you keep your stocks if you are too late to sell?": {
+"action": "bm25",
+"reason": "Exact question wording matches keyword search criteria",
+"ms": 390.08670000021084
+},
+"How does spot-futures arbitrage work in the gold market?": {
+"action": "dense",
+"reason": "Conceptual question, requires semantic understanding of arbitrage and gold market",
+"ms": 485.2843999997276
+},
+"Why is OkPay not allowed in the United States?": {
+"action": "bm25",
+"reason": "Exact name and identifier in question",
+"ms": 371.0147000001598
+},
+"Tax Witholding for Stock Sale": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 371.63509999982125
+},
+"Why invest in becoming a landlord?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.4373999998825
+},
+"Is there any instance where less leverage will get you a better return on a rental property?": {
+"action": "bm25",
+"reason": "Exact question wording matches keyword search criteria",
+"ms": 390.0635999998485
+},
+"As an employee, when is it inappropriate to request to see your young/startup company's financial statements?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 392.10769999999684
+},
+"In the US, does getting a loan with a cosigner, help your credit rating?": {
+"action": "dense",
+"reason": "Question contains paraphrased concept, not exact keywords",
+"ms": 429.15229999971416
+},
+"How to exclude stock from mutual fund": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 371.8836000002739
+},
+"Why do dishonour fees exist?": {
+"action": "dense",
+"reason": "Conceptual question, not exact wording in documents",
+"ms": 409.78350000023056
+},
+"Where can I buy stocks if I only want to invest a little bit at a time, and not really be involved in trading?": {
+"action": "dense",
+"reason": "Question contains paraphrased concept of low-involvement investment",
+"ms": 468.2241000000431
+},
+"Funds in closed bank account have gone to the government": {
+"action": "bm25",
+"reason": "Exact phrase matches expected in keyword search",
+"ms": 389.81939999985116
+},
+"If I were to get into a life situation where I would not be able to make regular payments, do lenders typically provide options other than default?": {
+"action": "hybrid",
+"reason": "mixed question with technical and conceptual terms",
+"ms": 393.86930000000575
+},
+"How can I buy and sell the same stock on the same day?": {
+"action": "bm25",
+"reason": "Exact technical term 'buy and sell same stock'",
+"ms": 446.14320000027874
+},
+"My previous and current employers both use Fidelity for 401(k). Does it make sense to rollover?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language query",
+"ms": 373.428899999908
+},
+"What should I do with my paper financial documents?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.8759000003338
+},
+"Short selling - lender's motivation": {
+"action": "bm25",
+"reason": "Exact term 'short selling' and specific concept 'lender's motivation'",
+"ms": 541.6252999998505
+},
+"Can I trust the Motley Fool?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language query",
+"ms": 371.22180000005756
+},
+"Has anyone created a documentary about folks who fail to save enough for retirement?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.30570000022635
+},
+"Should you always max out contributions to your 401k?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.20929999969667
+},
+"Shorting Stocks And Margin Account Minimum": {
+"action": "bm25",
+"reason": "Exact names and technical terms in question",
+"ms": 391.9687000002341
+},
+"Simplifying money management": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.90180000039254
+},
+"What should I be doing to protect myself from identity theft?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.22450000018216
+},
+"Best way to buy Japanese yen for travel?": {
+"action": "bm25",
+"reason": "Exact currency name and travel context",
+"ms": 370.078100000228
+},
+"What is the rough estimate of salary value for a taxpayer to pay AMT?": {
+"action": "bm25",
+"reason": "Exact numbers and technical terms required for search.",
+"ms": 429.15750000020125
+},
+"How to work around the Owner Occupancy Affidavit to buy another home in less than a year?": {
+"action": "hybrid",
+"reason": "Question contains specific legal term and requires conceptual understanding",
+"ms": 429.3751999998676
+},
+"\"When people say 'Interest rates are at all time low!\"\" \u2026 Which interest rate are they actually referring to?\"": {
+"action": "dense",
+"reason": "Question contains paraphrased wording and conceptual query",
+"ms": 412.26179999966917
+},
+"Can a bunch of wealthy people force Facebook to go public?": {
+"action": "bm25",
+"reason": "exact names and identifiers in question",
+"ms": 372.0279999997729
+},
+"How to change a large quantity of U.S. dollars into Euros?": {
+"action": "bm25",
+"reason": "Exact currency names and conversion query",
+"ms": 371.7937000001257
+},
+"Are all VISA cards connected with bank accounts?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 370.96759999985807
+},
+"US citizen transferring money to Indian fiance to buy property": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding of financial and legal concepts",
+"ms": 485.5870999999752
+},
+"Opening a Roth IRA account, what is the fee structure for Vanguard, Scottrade and TIAA-CREF": {
+"action": "bm25",
+"reason": "Exact names of financial institutions and account types",
+"ms": 410.8009999999922
+},
+"Buying an investment property in Australia - what are the advantages and disadvantages of building a house vs buying an existing one?": {
+"action": "dense",
+"reason": "Conceptual question with varied wording, requires semantic search",
+"ms": 429.97849999983373
+},
+"Does freedom to provide services allow me contracting in Germany without paying taxes there (but in my home EU country)?": {
+"action": "hybrid",
+"reason": "mixed question with legal and tax implications",
+"ms": 393.3473000001868
+},
+"Why I can't view my debit card pre-authorized amounts?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 389.7234999999455
+},
+"How to rescue my money from negative interest?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.25139999966996
+},
+"How do historically low interest rates affect real estate prices?": {
+"action": "dense",
+"reason": "Conceptual question with varied wording",
+"ms": 352.57259999980306
+},
+"Should market based health insurance premiums be factored into 6 months emergency fund savings?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language terms",
+"ms": 370.8168999996815
+},
+"I have more than $250,000 in a US Bank account\u2026 mistake?": {
+"action": "bm25",
+"reason": "Exact dollar amount and bank name specified",
+"ms": 389.9631999997837
+},
+"What is a reasonable salary for the owner and sole member of a small S-Corp?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question require keyword search",
+"ms": 447.0731999999771
+},
+"How can I deal with a spouse who compulsively spends?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.11870000013005
+},
+"How and Should I Invest (As a college 18 year old with minimal living expenses)?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.0417000001871
+},
+"28 years old and just inherited large amount of money and real estate - unsure what to do with it": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 392.80349999989994
+},
+"How separate individual expenses from family expenses in Gnucash?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 391.45950000011
+},
+"Does doing your \u201cresearch\u201d/\u201chomework\u201d on stocks make any sense?": {
+"action": "dense",
+"reason": "Question contains paraphrased concept of stock research",
+"ms": 410.6308000000354
+},
+"If our economy crashes, and cash is worthless, should i buy gold or silver": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 391.31200000019817
+},
+"What industries soar when oil prices go up?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.93940000020666
+},
+"How can I determine if my rate of return is \u201cgood\u201d for the market I am in?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 392.96939999985625
+},
+"What causes US Treasury I bond fixed interest to increase?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 372.1476000000621
+},
+"As an investor what are side effects of Quantitative Easing in US and in EU?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.2313000000722
+},
+"Would the effects of an anticipated default by a nation be mostly symbolic?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.9420999998474
+},
+"Alternative means of salary for my employees": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.043599999899
+},
+"Relation between inflation rates and interest rates": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding",
+"ms": 350.62870000001567
+},
+"How do I invest in emerging markets": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.5588999998836
+},
+"Why could the serious financial woes of some EU member states lead to the end of the Euro?": {
+"action": "dense",
+"reason": "Conceptual question, requires semantic understanding of economic and political implications.",
+"ms": 485.3069000000687
+},
+"Why is the stock market rising after Trump's attack on the TPP?": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 390.4088000003867
+},
+"How and why does the exchange rate of a currency change almost everyday?": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding",
+"ms": 352.241199999753
+},
+"Are personal finance / money management classes taught in high school, anywhere?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.9837000001062
+},
+"Does it make any sense to directly contribute to reducing the US national debt?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.3834999998944
+},
+"Given advice \u201cbuy term insurance and invest the rest\u201d, how should one \u201cinvest the rest\u201d?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.80150000017966
+},
+"Does the currency exchange rate contain any additional information at all?": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 389.7707999999511
+},
+"How do currency markets work? What factors are behind why currencies go up or down?": {
+"action": "dense",
+"reason": "Conceptual question, requires semantic understanding of currency markets",
+"ms": 428.163499999755
+},
+"Is it true that 90% of investors lose their money?": {
+"action": "bm25",
+"reason": "Exact numbers and financial statistics mentioned in the question",
+"ms": 426.72540000012305
+},
+"What is the US Fair Tax?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.8096000000114
+},
+"What could happen to Detroit Municipal bonds because of Detroit's filing for bankruptcy?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 371.3513000002422
+},
+"Transfer $50k to another person's account (in California, USA)": {
+"action": "bm25",
+"reason": "Exact names, identifiers, and technical terms are used.",
+"ms": 465.6702000002042
+},
+"My friend wants to put my name down for a house he's buying. What risks would I be taking?": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 393.21819999986474
+},
+"How does the importance of a cash emergency fund change when you live in a country with nationalized healthcare?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language terms",
+"ms": 372.78379999997924
+},
+"Do high interest rates lead to higher bond yields or lower?": {
+"action": "bm25",
+"reason": "Exact question wording matches keyword search criteria",
+"ms": 390.51519999975426
+},
+"How much is inflation?": {
+"action": "bm25",
+"reason": "Question contains specific term 'inflation'",
+"ms": 409.21339999977135
+},
+"When should you use an actively managed mutual fund in a 401k?": {
+"action": "hybrid",
+"reason": "Mixed question with technical and conceptual terms",
+"ms": 391.14040000004024
+},
+"Should I always hold short term bonds till maturity?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.9153999998125
+},
+"Are Australian mutual fund fees large compared to US?": {
+"action": "dense",
+"reason": "Comparative question requires semantic understanding",
+"ms": 351.4271999997618
+},
+"How to donate to charity that will make a difference?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.6876000003431
+},
+"Has the likelihood of getting a lower interest rate by calling & asking been reduced by recent credit card regulations?": {
+"action": "hybrid",
+"reason": "mixed question with technical and regulatory terms",
+"ms": 390.68970000016634
+},
+"Is investing exlusively in a small-cap index fund a wise investment?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language query",
+"ms": 372.96690000039234
+},
+"What to ask Warren Buffet at the Berkshire Hathaway shareholder meeting?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.26270000042496
+},
+"what is the best way of investment which gives returns forever?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.4213000000709
+},
+"What intrinsic, non-monetary value does gold have as a commodity?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.303700000004
+},
+"What should I do with my $25k to invest as a 20 years old?": {
+"action": "bm25",
+"reason": "Exact financial question with specific numbers and age",
+"ms": 408.73450000026423
+},
+"How should I save money if the real interest rate (after inflation) is negative?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.0077000000456
+},
+"HSBC Hong Kong's \u201cDeposit Plus\u201d Product: What is it, and what strategies to employ?": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 392.2837999998592
+},
+"Why government bonds fluctuate so much, even though interest rates don't change that often?": {
+"action": "dense",
+"reason": "Conceptual question, requires semantic understanding of financial markets.",
+"ms": 446.42800000019633
+},
+"If the U.S. defaults on its debt, what will happen to my bank money?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 371.98220000027504
+},
+"Are solar cell panels and wind mills worth the money?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language terms",
+"ms": 371.23010000004797
+},
+"What can my relatives do to minimize their out of pocket expenses on their fathers estate": {
+"action": "hybrid",
+"reason": "mixed question requires both keyword and semantic search",
+"ms": 409.93539999999484
+},
+"Where should I park my rainy-day / emergency fund?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.6703999998863
+},
+"Finance, Cash or Lease?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.6983999998156
+},
+"How to fix Finance::Quote to pull quotes in GnuCash": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 390.3157999998257
+},
+"Better to get loan from finance company or bank considering the drop of credit score?": {
+"action": "dense",
+"reason": "Question contains paraphrased concept, not exact names or identifiers",
+"ms": 465.5886000000464
+},
+"Personal finance app where I can mark transactions as \u201creviewed\u201d?": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 390.307600000142
+},
+"What is the formula for the Tesla Finance calculation?": {
+"action": "bm25",
+"reason": "exact formula name mentioned in the question",
+"ms": 389.69829999996364
+},
+"New car: buy with cash or 0% financing": {
+"action": "bm25",
+"reason": "Exact keywords and technical terms present in the question",
+"ms": 428.82060000010824
+},
+"Should I finance a car to build credit for a mortgage next year?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.2976999997918
+},
+"How to finance necessary repairs to our home in order to sell it?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language wording",
+"ms": 370.91529999997874
+},
+"What is the difference between a structured collar and a normal collar in finance?": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding",
+"ms": 352.5116999999227
+},
+"How do financial services aimed at women differ from conventional services?": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding",
+"ms": 352.86740000037753
+},
+"Dealer Financing Fell Through on vehicle purchase: Scam?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.74380000010933
+},
+"Close to retirement & we may move within 7 years. Should we re-finance our mortgage, or not?": {
+"action": "hybrid",
+"reason": "Mixed question with financial and planning implications",
+"ms": 391.23749999998836
+},
+"Are all financial advisors compensated in the same way?": {
+"action": "dense",
+"reason": "Question contains conceptual and paraphrased wording",
+"ms": 390.36940000005416
+},
+"When applying for a mortgage, can it also cover outstanding debts?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.23980000001757
+},
+"How to read bond yield quotes? What do the time, coupon, price, yield, and time mean?": {
+"action": "dense",
+"reason": "paraphrased question with conceptual terms",
+"ms": 392.3338999998123
+},
+"What is the difference between fund and portfolio?": {
+"action": "dense",
+"reason": "Conceptual question with paraphrased wording",
+"ms": 389.4788000002336
+},
+"Is there anything comparable to/resembling CNN's Fear and Greed Index?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.68230000000403
+},
+"How to calculate new price for bond if yield increases": {
+"action": "bm25",
+"reason": "Exact technical term 'yield' and 'bond' in question",
+"ms": 482.9067999999097
+},
+"Why are historical prices of stocks different on different websites? Which one should I believe?": {
+"action": "hybrid",
+"reason": "Question requires both keyword and semantic understanding of stock prices",
+"ms": 446.80369999969116
+},
+"Does financing a portfolio on margin affect the variance of a portfolio?": {
+"action": "dense",
+"reason": "Conceptual question, may not contain exact keywords",
+"ms": 408.8529999999082
+},
+"find stock composition of a publicly traded fund": {
+"action": "bm25",
+"reason": "Exact names and identifiers expected in the question",
+"ms": 407.73269999999684
+},
+"Something looks off about Mitsubishi financial data": {
+"action": "bm25",
+"reason": "Exact company name mentioned, keyword search best fit",
+"ms": 427.5209000002178
+},
+"How to calculate the value of a bond that is priced to yield X%": {
+"action": "bm25",
+"reason": "exact technical term 'yield' and financial concept 'bond'",
+"ms": 484.605399999964
+},
+"Net Cash Flows from Selling the Bond and Investing": {
+"action": "bm25",
+"reason": "Exact financial terms and concepts mentioned",
+"ms": 370.45869999974457
+},
+"Reasons behind a large price movement of a penny stock without any recent news releases?": {
+"action": "dense",
+"reason": "Requires semantic understanding of market dynamics and trends",
+"ms": 390.7269000001179
+},
+"Where can I find open source portfolio management software?": {
+"action": "bm25",
+"reason": "Exact names and identifiers likely in question",
+"ms": 388.7276999998903
+},
+"Looking for a good source for Financial Statements": {
+"action": "bm25",
+"reason": "Exact term 'Financial Statements' is likely in documents",
+"ms": 446.6581000001497
+},
+"Is there a more flexible stock chart service, e.g. permitting choice of colours when comparing multiple stocks?": {
+"action": "dense",
+"reason": "paraphrased question with conceptual query",
+"ms": 392.1559000000343
+},
+"Why pay for end-of-day historical prices?": {
+"action": "bm25",
+"reason": "Exact question wording matches keyword search criteria",
+"ms": 390.5543000000762
+},
+"Why are we taxed on revenue and companies on profit?": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding",
+"ms": 353.05639999978666
+},
+"How to stress test an investment plan?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.73500000020067
+},
+"What fiscal scrutiny can be expected from IRS in early retirement?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.84809999985737
+},
+"How much should a graduate student attempt to save?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.7630999997309
+},
+"LLC: Where should the funds for initial startup costs come from?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question suggest keyword search",
+"ms": 428.48910000020624
+},
+"Is there a standard or best practice way to handle money from an expiring UTMA account?": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 390.6592999996974
+},
+"Co-signer deceased": {
+"action": "bm25",
+"reason": "Exact name and identifier in question",
+"ms": 371.70270000024175
+},
+"What is vested stock and yearly dividends?": {
+"action": "dense",
+"reason": "Conceptual question with varied wording",
+"ms": 352.35740000007354
+},
+"Mortgage loan implications when tearing down existing house and building new one?": {
+"action": "hybrid",
+"reason": "Mixed question with technical and conceptual terms involved",
+"ms": 409.73380000014004
+},
+"Should I take a student loan to pursue my undergraduate studies in France?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.23550000001705
+},
+"Regarding Australian CBS takeover of TEN": {
+"action": "bm25",
+"reason": "Exact names and identifiers required for search",
+"ms": 389.9572000000262
+},
+"Why does Yahoo Finance's data for a Vanguard fund's dividend per share not match the info from Vanguard?": {
+"action": "bm25",
+"reason": "Exact names and identifiers required for precise search",
+"ms": 410.6442000002062
+},
+"What credit card information are offline US merchants allowed to collect for purposes other than the transaction?": {
+"action": "bm25",
+"reason": "Exact names and identifiers required for precise search",
+"ms": 409.47749999986627
+},
+"For insurance, why should you refuse $4,000/year for only 10 years and prefer $500/year indefinitely?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.6541000001198
+},
+"does interest payment on loan stay the same if I pay early": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 390.3009999999085
+},
+"Formula that predicts whether one is better off investing or paying down debt": {
+"action": "bm25",
+"reason": "Exact formula name likely mentioned in financial documents",
+"ms": 409.5965999999862
+},
+"Invest in low cost small cap index funds when saving towards retirement?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 388.8589999996839
+},
+"I might use a credit card convenience check. What should I consider?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 390.118799999982
+},
+"Is it a good idea to get an unsecured loan to pay off a credit card that won't lower a high rate?": {
+"action": "bm25",
+"reason": "Exact question wording matches common financial query",
+"ms": 391.9124999997621
+},
+"How does the bank/IRS know whether a bank transfer over $14k is a gift or loan repayment?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 392.54280000022845
+},
+"Where to find CSV or JSON data for publicly traded companies listed with their IPO date?": {
+"action": "bm25",
+"reason": "Exact names and identifiers required for search",
+"ms": 391.00420000022496
+},
+"Mortgage vs. Cash for U.S. home buy now": {
+"action": "hybrid",
+"reason": "Mixed question with exact names and conceptual comparison",
+"ms": 409.37510000003385
+},
+"How do I calculate the quarterly returns of a stock index?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.63009999997666
+},
+"Thrift Saving Plan (TSP) Share Price Charts": {
+"action": "bm25",
+"reason": "exact names and identifiers in the question",
+"ms": 390.5109000002085
+},
+"Does a company's stock price give any indication to or affect their revenue?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language query",
+"ms": 372.5445000000036
+},
+"Why are auto leases stubbornly strict about visa status and how to work around that?": {
+"action": "dense",
+"reason": "Question contains paraphrased wording and conceptual query",
+"ms": 409.57939999998416
+},
+"Exercises of employee share options": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 389.1457999998238
+},
+"\u201cInternational credit report\u201d for French nationals?": {
+"action": "bm25",
+"reason": "Exact phrase and specific nationality mentioned",
+"ms": 371.1433000003126
+},
+"car loan life insurance": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 389.05579999982365
+},
+"Historical stock prices: Where to find free / low cost data for offline analysis?": {
+"action": "bm25",
+"reason": "Exact names and identifiers likely in question",
+"ms": 391.18050000024596
+},
+"Paying for things on credit and immediately paying them off: any help for credit rating?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.87109999970926
+},
+"What were the main causes of the spike and drop of DRYS's stock price?": {
+"action": "hybrid",
+"reason": "Technical term and specific event mentioned, requires both keyword and semantic search",
+"ms": 503.7640000000465
+},
+"Can somebody explain \u201cleveraged debt investment positions\u201d and \u201cexposures\u201d in this context for me, please?": {
+"action": "dense",
+"reason": "Conceptual question with technical terms requiring semantic understanding",
+"ms": 411.38279999995575
+},
+"Is it impossible to get a home loan with a poor credit history after a divorce?": {
+"action": "dense",
+"reason": "Question contains paraphrased wording and conceptual query",
+"ms": 409.2575999998189
+},
+"Dealership made me the secondary owner to my own car": {
+"action": "bm25",
+"reason": "exact names and identifiers in question",
+"ms": 371.80839999973614
+},
+"What are some good books for learning stocks, bonds, derivatives e.t.c for beginner with a math background?": {
+"action": "dense",
+"reason": "paraphrased question with conceptual terms",
+"ms": 392.42379999996047
+},
+"How do auto-loan payments factor into taxes for cars that are solely used by dependent(s)?": {
+"action": "dense",
+"reason": "Question contains paraphrased concept of tax implications on auto-loan payments",
+"ms": 505.5278000004364
+},
+"Paying off a loan with a loan to get a better interest rate": {
+"action": "hybrid",
+"reason": "Mixed question requires both keyword and semantic search",
+"ms": 409.69959999983985
+},
+"Resources on Buying Rental Properties": {
+"action": "bm25",
+"reason": "Exact keywords present in the question",
+"ms": 371.1343999998462
+},
+"Tax considerations for selling a property below appraised value to family?": {
+"action": "hybrid",
+"reason": "Mixed question with technical and conceptual terms involved",
+"ms": 409.13799999998446
+},
+"Can I deduct interest and fees on a loan for qualified medical expenses?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question suggest keyword search",
+"ms": 428.4072999998898
+},
+"Pay off car loan entirely or leave $1 until the end of the loan period?": {
+"action": "bm25",
+"reason": "Exact financial terms and loan specifics required",
+"ms": 390.6886999998278
+},
+"How does \u201ctaking over payments\u201d work?": {
+"action": "dense",
+"reason": "Conceptual question, may not contain exact keywords",
+"ms": 409.72329999976864
+},
+"Pros / cons of being more involved with IRA investments [duplicate]": {
+"action": "dense",
+"reason": "Conceptual question, not exact keyword search required",
+"ms": 409.75969999999506
+},
+"Is there any site you can find out about the 'bonus features' of credit cards?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 389.7775999998885
+},
+"Are \u201chard money loans\u201d meant only for real estate?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 390.27470000019093
+},
+"How and where do companies publish financial reports?": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding of financial reports",
+"ms": 408.78609999981563
+},
+"What's the fuss about identity theft?": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 390.228599999773
+},
+"Do I need multiple credit monitoring services?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.9751000003562
+},
+"Steps and timing of the SEIS investment (in the UK)": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 391.6274000002886
+},
+"What is the PEG ratio? How is the PEG ratio calculated? How is the PEG ratio useful for stock investing?": {
+"action": "hybrid",
+"reason": "Question contains technical term and requires conceptual understanding",
+"ms": 411.3711999998486
+},
+"Bucketing investments to track individual growths": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding of investment tracking",
+"ms": 409.3984000001001
+},
+"Learning investing and the stock market": {
+"action": "dense",
+"reason": "Conceptual question, not exact keyword search required",
+"ms": 409.6315000001596
+},
+"What is the best way to get a \u201crough\u201d home appraisal prior to starting the refinance process?": {
+"action": "bm25",
+"reason": "Exact phrase in question matches document keywords",
+"ms": 392.47419999992417
+},
+"Pay off credit cards in one lump sum, or spread over a few months?": {
+"action": "dense",
+"reason": "Conceptual question, not exact technical term",
+"ms": 390.5672000000777
+},
+"FX losses on non-UK mortgage for UK property - tax deductable?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question suggest keyword search",
+"ms": 428.24970000037865
+},
+"How do you calculate return on investment for a share of stock?": {
+"action": "dense",
+"reason": "Conceptual question, requires financial calculation understanding",
+"ms": 390.7039000000623
+},
+"Paying Off Principal of Home vs. Investing In Mutual Fund": {
+"action": "hybrid",
+"reason": "mixed question with technical and conceptual terms",
+"ms": 391.6767999999138
+},
+"Can I get a discount on merchandise by paying with cash instead of credit?": {
+"action": "bm25",
+"reason": "Exact wording matches common retail policies",
+"ms": 372.14570000014646
+},
+"Interest charges on balance transfer when purchases are involved": {
+"action": "bm25",
+"reason": "Exact phrase matches technical term 'balance transfer'",
+"ms": 430.28300000014497
+},
+"Fees aside, what factors could account for performance differences between U.S. large-cap index ETFs?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.58110000016677
+},
+"0% APR first 12 months on new credit card. Can I exceed that 30% rule of thumb and not hurt my credit score?": {
+"action": "hybrid",
+"reason": "Mixed question with technical and conceptual terms",
+"ms": 393.21490000020276
+},
+"How does investment into a private company work?": {
+"action": "dense",
+"reason": "Conceptual question, requires semantic understanding of investment process",
+"ms": 428.1746000001476
+},
+"Why can't house prices be out of tune with salaries": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.6081999996568
+},
+"How to calculate ownership for property with a partner": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.9037999999564
+},
+"Is it a good investment for a foreigner to purchase a flat/apartment in China?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.6587999999829
+},
+"Why would anyone want to pay off their debts in a way other than \u201chighest interest\u201d first?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.5679000001546
+},
+"15 year mortgage vs 30 year paid off in 15": {
+"action": "hybrid",
+"reason": "mixed question with exact terms and conceptual comparison",
+"ms": 408.5106999996242
+},
+"Put-Call parity - what is the difference between the two representations?": {
+"action": "dense",
+"reason": "Conceptual question with paraphrased wording",
+"ms": 390.7206000003498
+},
+"Why might it be advisable to keep student debt vs. paying it off quickly?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.6354999997129
+},
+"Why can low volume move a stock price drastically?": {
+"action": "dense",
+"reason": "Conceptual question, not exact keyword match required",
+"ms": 408.61519999998563
+},
+"Most effective Fundamental Analysis indicators for market entry": {
+"action": "hybrid",
+"reason": "Mixed question requires both keyword and semantic search",
+"ms": 408.2744000002094
+},
+"Is ScholarShare a legitimate entity for a 529 plan in California?": {
+"action": "bm25",
+"reason": "Exact name search required for specific entity",
+"ms": 390.7384999997703
+},
+"Why does short selling require borrowing?": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 389.8874000001342
+},
+"What are my best options if I don't have a lot of credit lines for housing loans?": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 390.9542000001238
+},
+"Better to rent condo to daughter or put her on title?": {
+"action": "bm25",
+"reason": "Exact legal terminology suggests keyword search is best",
+"ms": 409.6058999998604
+},
+"Is it ever a good idea to close credit cards?": {
+"action": "bm25",
+"reason": "Exact question wording matches common search query",
+"ms": 389.6712999999181
+},
+"What happens to all of the options when they expire?": {
+"action": "bm25",
+"reason": "Exact term 'expire' suggests keyword search is best",
+"ms": 446.532500000103
+},
+"How does stabilization work during an IPO?": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding of IPO process",
+"ms": 408.644699999968
+},
+"Lost credit card replaced with new card and new numbers. Credit score affected?": {
+"action": "dense",
+"reason": "Question contains paraphrased concept, not exact keywords",
+"ms": 428.4735000001092
+},
+"How can all these countries owe so much money?  Why & where did they borrow it from?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language queries",
+"ms": 373.1818999999632
+},
+"Are there Investable Real Estate Indices which track Geographical Locations?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.3000999998767
+},
+"To pay off a student loan, should I save up a lump sum payoff payment or pay extra each month?": {
+"action": "dense",
+"reason": "Conceptual question, not exact technical term",
+"ms": 391.73970000001646
+},
+"Is this mortgage advice good, or is it hooey?": {
+"action": "dense",
+"reason": "Question contains paraphrased and conceptual wording",
+"ms": 389.74819999975807
+},
+"Help required on estimating SSA benefit amounts": {
+"action": "bm25",
+"reason": "Exact phrase matches SSA benefit amounts in documents",
+"ms": 408.8379999998324
+},
+"What is the best way to help my dad consolidate his credit card debt at a lower rate?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.064699999788
+},
+"Option settlement for calendar spreads": {
+"action": "bm25",
+"reason": "Exact term 'calendar spreads' indicates specific knowledge domain",
+"ms": 446.7620000000352
+},
+"Will an ETF immediately reflect a reconstitution of underlying index": {
+"action": "bm25",
+"reason": "Exact term 'reconstitution' and technical ETF context",
+"ms": 447.14829999975336
+},
+"Does the bid/ask concept exist in dealer markets?": {
+"action": "dense",
+"reason": "Conceptual question with paraphrased wording",
+"ms": 389.6896999999626
+},
+"Trading with Settled / Unsettled Funds (T+3)": {
+"action": "bm25",
+"reason": "Exact term 'T+3' in question matches document terminology",
+"ms": 485.9280000000581
+},
+"Advice on strategy for when to sell": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.09470000019064
+},
+"Why deep in the money options have very low liquidity": {
+"action": "bm25",
+"reason": "Exact term 'in the money' indicates keyword search",
+"ms": 446.57680000000255
+},
+"Trading on exchanges or via brokerage companies?": {
+"action": "bm25",
+"reason": "Exact names and concepts mentioned in the question",
+"ms": 409.61409999999887
+},
+"Does it make sense to trade my GOOGL shares for GOOG and pocket the difference?": {
+"action": "bm25",
+"reason": "Exact stock names and identifiers mentioned in the question",
+"ms": 428.3771999998862
+},
+"Mutual fund value went down, shares went up, no action taken by me": {
+"action": "bm25",
+"reason": "Exact terms used, likely keyword search required",
+"ms": 409.76350000028106
+},
+"Cheapest way to \u201cwire\u201d money in an Australian bank account to a person in England, while I'm in Laos?": {
+"action": "bm25",
+"reason": "Exact names and identifiers required for search.",
+"ms": 410.4744000001119
+},
+"How does Vanguard determine the optimal asset allocation for their Target Retirement Funds?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.87359999984983
+},
+"If I have a lot of debt and the housing market is rising, should I rent and slowly pay off my debt or buy and roll the debt into a mortgage?": {
+"action": "hybrid",
+"reason": "Mixed question requires both keyword and semantic search",
+"ms": 412.89710000000923
+},
+"What does a high theta mean for an option position?": {
+"action": "bm25",
+"reason": "Exact technical term 'theta' in options context",
+"ms": 427.78790000011213
+},
+"Tax treatment of a boxed trade?": {
+"action": "bm25",
+"reason": "Exact term 'boxed trade' likely in documentation or tax codes",
+"ms": 483.5297999998147
+},
+"Why don't share prices of a company rise every other Friday when the company buys shares for its own employees?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 392.49530000006416
+},
+"How to know precisely when a SWIFT is issued by a bank?": {
+"action": "bm25",
+"reason": "Exact name and technical term in question",
+"ms": 390.35999999987325
+},
+"What is meant by \u201cpriced in\u201d?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.0616999999329
+},
+"Approximate IT company valuation (to proximate stock options value)": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding",
+"ms": 352.625199999693
+},
+"Specifically when do options expire?": {
+"action": "bm25",
+"reason": "Exact term 'options expire' suggests keyword search",
+"ms": 426.7283999997744
+},
+"Who are the sellers for the new public stocks?": {
+"action": "bm25",
+"reason": "Exact names and identifiers expected in the question.",
+"ms": 427.45530000001963
+},
+"Will my father still be eligible for SNAP if I claim him as my dependent?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.3858999997283
+},
+"What does it mean if \u201cIPOs - normally are sold with an `underwriting discount` (a built in commission)\u201d": {
+"action": "bm25",
+"reason": "Exact technical term `underwriting discount` mentioned",
+"ms": 429.5345000000452
+},
+"What happens if stock purchased on margin plummets below what I have in the brokerage?": {
+"action": "bm25",
+"reason": "Exact terms and financial concepts used in the question",
+"ms": 427.64660000011645
+},
+"Would it make sense to sell a stock, then repurchase it for tax purposes?": {
+"action": "bm25",
+"reason": "Exact question wording matches technical term 'tax purposes'",
+"ms": 448.2954999998583
+},
+"Where to find the full book of outstanding bids/asks for a stock?": {
+"action": "bm25",
+"reason": "Exact names and identifiers required for search.",
+"ms": 409.9652999998398
+},
+"I don't live in America. How can I buy IPO stock of newly listed companies in the United States?": {
+"action": "bm25",
+"reason": "exact names, identifiers, function or file names required",
+"ms": 449.03859999976703
+},
+"What are the common moving averages used in a \u201cGolden Cross\u201d stock evaluation?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.23879999993005
+},
+"How to incorporate dividends while calculating annual return of a Stock": {
+"action": "bm25",
+"reason": "Exact technical term 'annual return' and 'dividends' specified",
+"ms": 503.3283000002484
+},
+"Selling Stock - All or Nothing?": {
+"action": "bm25",
+"reason": "Exact phrase matches technical term 'All or Nothing'",
+"ms": 446.80250000010346
+},
+"incorrect printed information on check stock": {
+"action": "bm25",
+"reason": "exact technical term 'check stock' and specific error",
+"ms": 445.8027000000584
+},
+"Are bond ETF capital gains taxed similar to stock or stock funds if held for more than 1 year?": {
+"action": "bm25",
+"reason": "Exact names and technical terms in question",
+"ms": 391.941300000326
+},
+"What do the points in a stock market index epresent?": {
+"action": "dense",
+"reason": "Conceptual question, may not contain exact technical terms",
+"ms": 427.9527000003327
+},
+"Canada discount stock brokers: Interactive Brokers vs. Questrade?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 371.71649999982037
+},
+"Will there always be somebody selling/buying in every stock?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.2251000004071
+},
+"Where to find free Thailand stock recommendations and research?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 390.84879999973055
+},
+"Where does the money go when I buy stocks?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language query",
+"ms": 370.70379999977376
+},
+"What is the theory behind Rick Van Ness's risk calculation in the video about diversification?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.37299999993047
+},
+"Selling high, pay capital gains, re-purchase later": {
+"action": "bm25",
+"reason": "Exact terms used in financial planning and tax optimization",
+"ms": 427.4869000000763
+},
+"Rules for Broker Behavior with Covered Calls": {
+"action": "bm25",
+"reason": "Exact term 'Covered Calls' in question",
+"ms": 427.2708000003149
+},
+"Nominal value of shares": {
+"action": "bm25",
+"reason": "Exact phrase matches technical term 'nominal value'",
+"ms": 445.9711999998035
+},
+"Why do stocks priced above $2.00 on the ASX sometimes move in $0.005 increments?": {
+"action": "bm25",
+"reason": "exact numbers and technical terms in question",
+"ms": 391.0286000000269
+},
+"What is the term for the quantity (high price minus low price) for a stock?": {
+"action": "bm25",
+"reason": "exact term required for technical question",
+"ms": 371.46660000007614
+},
+"Bed and Breakfast, Same Day Capital Gains UK": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 370.6971000001431
+},
+"Basic Algorithmic Trading Strategy": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.7154999999657
+},
+"Making money through CFD": {
+"action": "bm25",
+"reason": "Exact term 'CFD' indicates keyword search suitability",
+"ms": 445.9922999999435
+},
+"ESPP strategy - Sell right away or hold?": {
+"action": "bm25",
+"reason": "Exact strategy name and question type indicates keyword search",
+"ms": 427.00950000016746
+},
+"Wash sale rule with dividend reinvestment": {
+"action": "bm25",
+"reason": "Exact names and technical terms in question",
+"ms": 389.5698999999695
+},
+"What's the formula for profits and losses when I delta hedge?": {
+"action": "dense",
+"reason": "Conceptual question, requires semantic understanding of delta hedging",
+"ms": 446.7783000000054
+},
+"Can another tax loss be used to offset capital gains taxes? How does it work?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language query",
+"ms": 372.20410000008997
+},
+"What is the difference between fixed-income duration and equity duration?": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding",
+"ms": 351.9183000003068
+},
+"How do I analyse moving averages?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 388.6296000000584
+},
+"How come we can find stocks with a Price-to-Book ratio less than 1?": {
+"action": "bm25",
+"reason": "Exact technical term 'Price-to-Book ratio' specified",
+"ms": 466.81800000033036
+},
+"Do investors go long option contracts when they cannot cover the exercise of the options?": {
+"action": "bm25",
+"reason": "Exact technical term 'go long option contracts' used in question",
+"ms": 485.79719999997906
+},
+"Are there \u201cbuy and hold\u201d passively managed funds?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 390.0026999999682
+},
+"Should an ADR that is being delisted be sold off?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.5015000000276
+},
+"What explains the enormous increase in gold price in the early 21st century?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.5446999997366
+},
+"Is it possible to see option prices from the past?": {
+"action": "bm25",
+"reason": "exact names, identifiers, function or file names, error codes, numbers or rare technical terms",
+"ms": 599.7045999997681
+},
+"Who Bought A Large Number Of Shares?": {
+"action": "bm25",
+"reason": "Exact names and numbers are mentioned in the question.",
+"ms": 446.44609999977547
+},
+"What margin is required to initiate and maintain a short sale": {
+"action": "bm25",
+"reason": "exact term 'short sale' requires keyword search",
+"ms": 427.94739999999365
+},
+"How Technical Analysts react to non-market hours effects": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.25309999963065
+},
+"How do I track investment performance in Quicken across rollovers?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 390.2272999998786
+},
+"If I invest in securities denominated in a foreign currency, should I hedge my currency risk?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.2967999999637
+},
+"Selling non-dividend for dividend stocks": {
+"action": "bm25",
+"reason": "Exact phrase match in question",
+"ms": 351.039000000128
+},
+"Finance, Social Capital IPOA.U": {
+"action": "bm25",
+"reason": "Exact identifier in question",
+"ms": 333.2094000002144
+},
+"Do brokers execute every trade on the exchange?": {
+"action": "bm25",
+"reason": "Exact question wording matches technical term 'brokers'",
+"ms": 447.6998999998614
+},
+"Does Implied Volatilty factor in all known future events?": {
+"action": "dense",
+"reason": "Question contains conceptual and paraphrased wording",
+"ms": 391.69760000004317
+},
+"How is the Dow divisor calculated?": {
+"action": "bm25",
+"reason": "Exact technical term 'Dow divisor' requires keyword search",
+"ms": 466.56190000021525
+},
+"What do these numbers mean? (futures)": {
+"action": "bm25",
+"reason": "Exact numbers and technical term 'futures' suggest keyword search",
+"ms": 484.9468000002162
+},
+"What type of returns Vanguard is quoting?": {
+"action": "bm25",
+"reason": "exact names and identifiers in the question",
+"ms": 391.18340000004537
+},
+"Pay off mortgage or invest in high value saving account": {
+"action": "hybrid",
+"reason": "Mixed question requires both keyword and semantic search",
+"ms": 409.9083999999493
+},
+"Since many brokers disallow investors from shorting sub-$5 stocks, why don't all companies split their stock until it is sub-$5": {
+"action": "hybrid",
+"reason": "mixed question requires both keyword and semantic search",
+"ms": 411.38390000014624
+},
+"IS it the wrong time to get into the equity market immediately after large gains?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language query",
+"ms": 371.88530000003084
+},
+"If an index goes up because an underlying company issues more shares, what happens to the ETF": {
+"action": "bm25",
+"reason": "exact term 'ETF' and 'shares' in question",
+"ms": 466.64370000007693
+},
+"What is market order's relation to bid ask spread?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.99209999994855
+},
+"Pros/cons of borrowing money using a mortgage loan and investing it in a low-fee index fund?": {
+"action": "dense",
+"reason": "Conceptual question with paraphrased wording",
+"ms": 391.49349999979677
+},
+"Stocks are traded on secondary markets?": {
+"action": "bm25",
+"reason": "Exact term 'secondary markets' is used in the question.",
+"ms": 484.9973999998838
+},
+"Why sometimes payable date is BEFORE the ex-dividend date?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.53359999979875
+},
+"Investment Portfolio Setup for beginner": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.26260000016555
+},
+"understanding the process/payment of short sale dividends": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 390.08849999981976
+},
+"Where are Bogleheadian World ETFs or Index funds?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 390.27759999999034
+},
+"Does the expense ratio of a fund-of-funds include the expense ratios of its holdings?": {
+"action": "bm25",
+"reason": "Exact question wording matches keyword search criteria",
+"ms": 390.6992000001992
+},
+"Investing tax (savings)": {
+"action": "bm25",
+"reason": "Exact term 'investing tax' matches document keywords",
+"ms": 446.29540000005363
+},
+"Can you explain why it's better to invest now rather than waiting for the market to dip?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.5967000000601
+},
+"Why are US target retirement funds weighted so heavily towards US stocks?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language query",
+"ms": 373.34210000017265
+},
+"few question about debit credit and liabilities": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.55969999981244
+},
+"Converting annual interbank rates into monthly rates": {
+"action": "bm25",
+"reason": "Exact technical term 'interbank rates' specified",
+"ms": 427.4524000002202
+},
+"Best way to pay off debt?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 388.804600000185
+},
+"Can a trade happen \u201cin between\u201d the bid and ask price?": {
+"action": "bm25",
+"reason": "exact technical term 'bid' and 'ask' price",
+"ms": 466.80259999993723
+},
+"Choosing the limit when making a limit order?": {
+"action": "bm25",
+"reason": "Exact technical term 'limit order' in question",
+"ms": 428.24019999989105
+},
+"Should I re-allocate my portfolio now or let it balance out over time?": {
+"action": "dense",
+"reason": "Question is conceptual and requires semantic understanding",
+"ms": 372.20899999965695
+},
+"Bond ETFs vs actual bonds": {
+"action": "hybrid",
+"reason": "mixed question requires both keyword and semantic search",
+"ms": 409.857699999975
+},
+"Why would I pick a specific ETF over an equivalent Mutual Fund?": {
+"action": "hybrid",
+"reason": "ETF vs Mutual Fund comparison requires both keyword and semantic analysis",
+"ms": 466.5893999999753
+},
+"Can PE ratio of stocks be compared to other investments?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.97199999994336
+},
+"What happens to bonds values when interest rates rise? [duplicate]": {
+"action": "dense",
+"reason": "Conceptual question, wording may differ from documents",
+"ms": 410.5789999998706
+},
+"Inverse Relationship between Volatility and Beta": {
+"action": "bm25",
+"reason": "exact technical term and formula name mentioned",
+"ms": 389.7086000001764
+},
+"Bid/ask spreads for index funds": {
+"action": "bm25",
+"reason": "Exact term 'Bid/ask spreads' in question",
+"ms": 448.40849999991406
+},
+"What are some well known or well regarded arguments against investing?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.6678000003012
+},
+"Can the Delta be used to calculate the option premium given a certain target?": {
+"action": "bm25",
+"reason": "Exact term 'Delta' and 'option premium' specified",
+"ms": 467.229800000041
+},
+"Retirement Funds: Betterment vs Vanguard Life strategy vs Target Retirement": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 391.86709999967206
+},
+"Why do stocks split?": {
+"action": "dense",
+"reason": "Conceptual question, not exact keyword search",
+"ms": 391.0353999999643
+},
+"Any Tips on How to Get the Highest Returns Within 4 Months by Investing in Stocks?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language query",
+"ms": 370.7188000003043
+},
+"Are there index tracking funds that avoid the \u201cbuy high - sell low\u201d problem?": {
+"action": "bm25",
+"reason": "Exact names and technical terms in the question",
+"ms": 409.3713000002026
+},
+"What is the difference between a 'trader' and a 'stockbroker'?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.6962000000931
+},
+"Can I sell a stock immediately?": {
+"action": "bm25",
+"reason": "Exact question wording matches common search terms",
+"ms": 390.61320000018895
+},
+"If I believe a stock is going to fall, what options do I have to invest on this?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language query",
+"ms": 372.03309999995327
+},
+"Why naked call writing is risky compare to Covered call?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.47770000024684
+},
+"What type of pension should I get?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.8932000001878
+},
+"What is the tax treatment of scrip dividends in the UK?": {
+"action": "bm25",
+"reason": "Exact names and technical terms required for precise search.",
+"ms": 448.0122999998457
+},
+"Difference between Vanguard sp500 UCITS and Vanguard sp500": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 391.1585999999261
+},
+"Frequency of investments to maximise returns (and minimise fees)": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding of investment strategies",
+"ms": 409.2992000000777
+},
+"Purchasing ETFs when (pretty much) everything else is maxed out": {
+"action": "bm25",
+"reason": "Exact phrase and technical term 'ETFs' and 'maxed out'",
+"ms": 541.9433000001845
+},
+"What is the average cost of a portfolio on a trading site?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.7991999999467
+},
+"Best way to make most of savings with ISA and Offset mortgage": {
+"action": "bm25",
+"reason": "Exact terms ISA and Offset mortgage require keyword search",
+"ms": 429.42030000040177
+},
+"What does it mean \u201csell on ask\u201d , \u201csell on bid\u201d in stocks?": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 389.81220000005123
+},
+"Growth rate plus dividend yieid total?": {
+"action": "bm25",
+"reason": "Exact phrase matches expected in keyword search",
+"ms": 389.7588999998334
+},
+"When do I sell a stock that I hold as a long-term position?": {
+"action": "dense",
+"reason": "Question is conceptual and requires semantic understanding",
+"ms": 372.1339000003354
+},
+"A-B-C Class Shares: What's the difference?": {
+"action": "dense",
+"reason": "Question contains conceptual and paraphrased wording",
+"ms": 391.37239999990925
+},
+"Can I calculate stock value with Williams%R if I know the last set?": {
+"action": "bm25",
+"reason": "exact technical term Williams%R mentioned",
+"ms": 390.94599999998536
+},
+"What accounted for DXJR's huge drop in stock price?": {
+"action": "bm25",
+"reason": "Exact company name and stock price drop query",
+"ms": 409.1056000002027
+},
+"Why would this kind of penny stock increase so much in value?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.2681000001612
+},
+"Tax on Stocks or ETF's": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 371.251100000336
+},
+"Income in zero-interest environment": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.3373999998839
+},
+"Buy/Selling prices at the stock exchange represent someone Selling/Buying at that price?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 372.2469999997884
+},
+"Can the beta of a stock be used as a lagging indicator for the stock w.r.t the market": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 392.6639999999679
+},
+"Why do put option prices go higher when the underlying stock tanks (drops)?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.1123999999072
+},
+"What happens when a calendar spread is assigned in a non-margin account?": {
+"action": "bm25",
+"reason": "Exact names and technical terms in question",
+"ms": 390.9780000003593
+},
+"Should I wait a few days to sell ESPP Stock?": {
+"action": "bm25",
+"reason": "exact question wording matches document content",
+"ms": 372.16010000020106
+},
+"What typically happens to unvested stock during an acquisition?": {
+"action": "bm25",
+"reason": "Exact term 'unvested stock' indicates keyword search is best",
+"ms": 504.84999999980573
+},
+"Why I cannot find a \u201cPure Cash\u201d option in 401k investments?": {
+"action": "bm25",
+"reason": "Exact name search required for specific investment options",
+"ms": 409.61849999985134
+},
+"When to sell a stock?": {
+"action": "dense",
+"reason": "Question is conceptual and requires semantic understanding",
+"ms": 371.44709999984116
+},
+"Is it possible to transfer stock I already own into my Roth IRA without having to sell the stock?": {
+"action": "bm25",
+"reason": "exact names and identifiers in question",
+"ms": 373.48949999977776
+},
+"Buy on dip when earnings fail?": {
+"action": "bm25",
+"reason": "Exact phrase and technical term 'earnings fail'",
+"ms": 447.14699999985896
+},
+"What do these options trading terms mean?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.8118999997896
+},
+"What is an \u201cOptions Account\u201d?": {
+"action": "bm25",
+"reason": "Exact name search, likely a financial or technical term",
+"ms": 447.590400000081
+},
+"Can the risk of investing in an asset be different for different investors?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.2225999997645
+},
+"Strategies to recover from a bad short-term call options purchase where the underlying dropped instead?": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 390.75759999968795
+},
+"Tax implications of exercising ISOs and using proceeds to exercise more ISOs": {
+"action": "hybrid",
+"reason": "Mixed technical and financial concepts require robust search",
+"ms": 410.382899999604
+},
+"Is it best to exercise options shares when they vest, or wait": {
+"action": "hybrid",
+"reason": "mixed question with technical and conceptual terms",
+"ms": 389.98659999970187
+},
+"Is there any flaw in this investment scheme?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language query",
+"ms": 371.67500000032305
+},
+"Why is early exercise generally not recommended for an in-the-money option?": {
+"action": "bm25",
+"reason": "Exact question matches technical term 'in-the-money option'",
+"ms": 466.1544000000504
+},
+"How does a defined contribution plan work": {
+"action": "dense",
+"reason": "Conceptual question, requires semantic understanding of plan types",
+"ms": 428.46259999987524
+},
+"What does \u201cprofits to the shareholders jumped to 15 cents a share\u201d mean?": {
+"action": "dense",
+"reason": "paraphrased question with conceptual meaning",
+"ms": 391.19080000000395
+},
+"Stock exchanges using open outcry": {
+"action": "bm25",
+"reason": "Exact technical term 'open outcry' in question",
+"ms": 427.97509999991235
+},
+"Is it possible to buy commodity ETFs (e.g. silver) through Questrade?": {
+"action": "bm25",
+"reason": "exact names and identifiers mentioned",
+"ms": 353.8895000001503
+},
+"Pros/Cons of Buying Discounted Company Stock": {
+"action": "hybrid",
+"reason": "Mixed question requires both keyword and semantic search",
+"ms": 409.5483000000968
+},
+"How do i get into investing stocks [duplicate]": {
+"action": "bm25",
+"reason": "Exact question wording matches common search query",
+"ms": 391.1693000000014
+},
+"When can you adjust for (and re-allow) a disallowed year-end (December) wash-sale loss?": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 392.23169999968377
+},
+"Dividend yield for multiple years?": {
+"action": "bm25",
+"reason": "Exact financial term and specific data request",
+"ms": 391.01080000000366
+},
+"\u201cIn-the-Money\u201d vs \u201cOut-of-the-Money\u201d Call Options": {
+"action": "bm25",
+"reason": "Exact names and technical terms in question",
+"ms": 390.9345000001849
+},
+"Can a Roth IRA be used as a savings account?": {
+"action": "bm25",
+"reason": "Exact names and technical terms in question",
+"ms": 390.43370000035793
+},
+"How is the opening-day price of a stock decided?": {
+"action": "dense",
+"reason": "Conceptual question, may not contain exact keywords",
+"ms": 409.7572999999102
+},
+"What's the difference, if any, between stock appreciation and compound interest?": {
+"action": "dense",
+"reason": "Conceptual question, requires semantic understanding of financial terms",
+"ms": 429.8445999997966
+},
+"As a 22-year-old, how risky should I be with my 401(k) investments?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language query",
+"ms": 373.5657999995965
+},
+"Are Exchange-Traded Funds (ETFs) less safe than regular mutual funds?": {
+"action": "dense",
+"reason": "ETFs vs mutual funds safety comparison requires semantic understanding",
+"ms": 428.1892999997581
+},
+"Buying puts without owning underlying": {
+"action": "hybrid",
+"reason": "Technical term requires both keyword and semantic search",
+"ms": 408.19500000043263
+},
+"Brokerage account for charity": {
+"action": "bm25",
+"reason": "Exact name of financial product mentioned",
+"ms": 370.6981000000269
+},
+"Starting an investment portfolio with Rs 5,000/-": {
+"action": "bm25",
+"reason": "Exact financial term and amount mentioned",
+"ms": 370.6501000001481
+},
+"Why does the calculation for percentage profit vary based on whether a position is short vs. long?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.2666999999601
+},
+"Short an option - random assignment?": {
+"action": "bm25",
+"reason": "Exact term 'random assignment' in question",
+"ms": 408.9183999999477
+},
+"Bonds vs equities: crash theory": {
+"action": "hybrid",
+"reason": "Mixed question requires both keyword and semantic search",
+"ms": 410.09870000016235
+},
+"Which U.S. online discount broker is the best value for money?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.2135000003
+},
+"Selling mutual fund and buying equivalent ETF: Can I 1031 exchange?": {
+"action": "hybrid",
+"reason": "Question contains technical terms and requires semantic understanding",
+"ms": 410.31569999995554
+},
+"Stock Options for a company bought out in cash and stock": {
+"action": "hybrid",
+"reason": "Mixed question with technical and conceptual terms",
+"ms": 390.45000000032815
+},
+"Do I have to pay a capital gains tax if I rebuy the same stock within 30 days?": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 391.4362999998957
+},
+"Are there any consequences for investing in Vanguard's Admiral Shares funds instead of ETF's in a Roth IRA?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in question",
+"ms": 372.4922000001243
+},
+"Why would Two ETFs tracking Identical Indexes Produce different Returns?": {
+"action": "dense",
+"reason": "Conceptual question, requires semantic understanding of ETFs and indexing",
+"ms": 465.8899000000929
+},
+"Interactive Brokers: IOPTS and list of structured products": {
+"action": "bm25",
+"reason": "Exact product names and identifiers mentioned in the question",
+"ms": 427.657900000213
+},
+"What can I do with a physical stock certificate for a now-mutual company?": {
+"action": "bm25",
+"reason": "Exact names and identifiers required for search.",
+"ms": 409.2295999998896
+},
+"Trade? Buy and hold? Or both?": {
+"action": "hybrid",
+"reason": "Mixed question with technical and conceptual terms",
+"ms": 390.2760999999373
+},
+"Meaning of reinvestment": {
+"action": "dense",
+"reason": "Conceptual question, not exact keyword search",
+"ms": 389.78820000011183
+},
+"Should I replace bonds in a passive investment strategy": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.20909999999276
+},
+"Abundance of Cash - What should I do?": {
+"action": "bm25",
+"reason": "Exact phrase in question matches keyword search criteria",
+"ms": 409.2666999999892
+},
+"What are reasonable administrative fees for an IRA?": {
+"action": "bm25",
+"reason": "Exact names and technical terms required for precise search",
+"ms": 427.9919999999038
+},
+"Is a public company allowed to issue new shares below market price without consulting shareholders?": {
+"action": "bm25",
+"reason": "Exact legal terminology and market price reference",
+"ms": 390.38829999981317
+},
+"How do I research, analyze, and choose the right mutual fund for a roth ira?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.6196000000127
+},
+"How does pre-market trading work?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.29430000007414
+},
+"What are the tax benefits of dividends vs selling stock": {
+"action": "hybrid",
+"reason": "Mixed question requires both keyword and semantic search",
+"ms": 409.9022000000332
+},
+"How do index funds actually work?": {
+"action": "dense",
+"reason": "Conceptual question, requires semantic understanding of index funds",
+"ms": 428.4222999999656
+},
+"What differentiates index funds and ETFs?": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding",
+"ms": 352.67260000000533
+},
+"Video recommendation for stock market education": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.78950000020996
+},
+"Is there any public data available to determine an ETF's holdings?": {
+"action": "bm25",
+"reason": "exact names, identifiers, function or file names, error codes, numbers or rare technical terms",
+"ms": 599.1773999999168
+},
+"If early exercise is a bad idea, why American option is more expensive than European [duplicate]": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.2147000003424
+},
+"Do common stocks and preferred stocks have any differences in terms of percentage of the company per unit they represent?": {
+"action": "dense",
+"reason": "paraphrased question with conceptual wording",
+"ms": 391.68229999995674
+},
+"Do stock option prices predicate the underlying stock's movement?": {
+"action": "dense",
+"reason": "Conceptual question with paraphrased wording",
+"ms": 391.03149999982634
+},
+"How to bet against the London housing market?": {
+"action": "bm25",
+"reason": "Exact names and identifiers required for technical search",
+"ms": 408.63679999984015
+},
+"Due Diligence - Dilution?": {
+"action": "bm25",
+"reason": "Exact term 'Dilution' in question matches document keywords",
+"ms": 485.3094999998575
+},
+"What are \u201cequity assets\u201d?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.3130999997302
+},
+"Long(100%)-Short(-100%) investment explanation": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding",
+"ms": 352.14219999988927
+},
+"Is there any emprical research done on 'adding to a loser'": {
+"action": "bm25",
+"reason": "Exact phrase match in question",
+"ms": 355.79130000041914
+},
+"Selling To Close": {
+"action": "bm25",
+"reason": "Exact phrase match in sales and business context",
+"ms": 410.2093999999852
+},
+"Where can end-of-day data be downloaded for corporate bonds?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 389.87810000026
+},
+"What should I do with the 50k I have sitting in a European bank?": {
+"action": "bm25",
+"reason": "Exact numbers and specific context indicate keyword search is best",
+"ms": 448.265800000172
+},
+"Money-market or cash-type ETFs for foreigners with U.S brokerage account": {
+"action": "bm25",
+"reason": "Exact names and identifiers required for search.",
+"ms": 409.60949999998775
+},
+"What does Chapter 11 Bankruptcy mean to an investor holding shares of a Chapter 11 Company?": {
+"action": "hybrid",
+"reason": "Mixed question with technical and conceptual terms",
+"ms": 391.7815999998311
+},
+"Investing in commodities, pros and cons?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.5434999998979
+},
+"Employer rollover from 403b to 401k?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 390.25260000016715
+},
+"What is the best way to invest in gold as a hedge against inflation without having to hold physical gold?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 392.39279999992505
+},
+"Tax implications of holding EWU (or other such UK ETFs) as a US citizen?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.8522999998022
+},
+"Do individual investors use Google to obtain stock quotes?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 391.2390000000414
+},
+"Why does Charles Schwab have a Mandatory Settlement Period after selling stocks?": {
+"action": "bm25",
+"reason": "exact names and technical terms in question",
+"ms": 391.67260000022
+},
+"Why diversify stocks/investments?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.961900000093
+},
+"How to minimise the risk of a reduction in purchase power in case of Brexit for money held in a bank account?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 393.29859999998007
+},
+"F-1 student investing in foreign markets": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.6864000000496
+},
+"What does a high operating margin but a small but positive ROE imply about a company?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.586599999755
+},
+"How are various types of income taxed differently in the USA?": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding of tax laws",
+"ms": 408.885299999838
+},
+"Looking for good investment vehicle for seasonal work and savings": {
+"action": "dense",
+"reason": "Question contains paraphrased concept of financial planning",
+"ms": 408.29089999988355
+},
+"Understanding the T + 3 settlement days rule": {
+"action": "bm25",
+"reason": "Exact term 'T + 3 settlement days rule' suggests keyword search",
+"ms": 520.8238000000165
+},
+"How should I prepare for the next financial crisis?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.63379999995595
+},
+"What is considered high or low when talking about volume?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 389.9265000000014
+},
+"Is there an advantage to a traditional but non-deductable IRA over a taxable account? [duplicate]": {
+"action": "hybrid",
+"reason": "Mixed question with technical and conceptual terms",
+"ms": 392.47919999979786
+},
+"Is it okay to be married, 30 years old and have no retirement?": {
+"action": "dense",
+"reason": "Question contains conceptual and natural-language elements",
+"ms": 371.06390000008105
+},
+"Rollover into bond fund to do dollar cost averaging [duplicate]": {
+"action": "hybrid",
+"reason": "Mixed question with technical and conceptual terms",
+"ms": 390.18910000004325
+},
+"Why would you elect to apply a refund to next year's tax bill?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question suggest keyword search",
+"ms": 446.7357999997148
+},
+"What extra information might be obtained from the next highest bids in an order book?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 392.4504999999954
+},
+"How much do brokerages pay exchanges per trade?": {
+"action": "bm25",
+"reason": "Exact term 'brokerages' and 'per trade' indicates keyword search",
+"ms": 523.9610000003267
+},
+"Investment strategy for 401k when rolling over soon": {
+"action": "hybrid",
+"reason": "Mixed question with technical and conceptual terms",
+"ms": 391.2726000003204
+},
+"Does a market maker sell (buy) at a bid or ask price?": {
+"action": "bm25",
+"reason": "Exact technical term 'market maker' and specific question about buying/selling",
+"ms": 523.971199999778
+},
+"Bitcoin Cost Basis Purchases": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 390.9939999998642
+},
+"What happens with the \u201clong\u201d buyer of a stock when somebody else's short fails (that is, unlimited loss bankrupts short seller)": {
+"action": "hybrid",
+"reason": "mixed technical and conceptual question requires robust approach",
+"ms": 412.73510000019087
+},
+"Short term parking of a large inheritance?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 390.0097000000642
+},
+"Explain the details and benefits of rebalancing a retirement portfolio?": {
+"action": "dense",
+"reason": "Conceptual question requires semantic understanding",
+"ms": 352.75229999979274
+},
+"How to sell a stock in a crashing market?": {
+"action": "hybrid",
+"reason": "Market conditions and stock selling strategies require nuanced understanding",
+"ms": 427.96670000007
+},
+"Probablity of touching In the money vs expiring in the money for an american option": {
+"action": "hybrid",
+"reason": "Technical term and specific financial concept involved",
+"ms": 390.78810000000885
+},
+"How do you translate a per year salary into a part-time per hour job?": {
+"action": "dense",
+"reason": "paraphrased question requires semantic understanding",
+"ms": 391.81550000012066
+},
+"How can I calculate a \u201crunning\u201d return using XIRR in a spreadsheet?": {
+"action": "bm25",
+"reason": "exact function name and technical term mentioned",
+"ms": 390.8038999998098
+},
+"What are a few sites that make it easy to invest in high interest rate mutual funds?": {
+"action": "bm25",
+"reason": "exact names of sites and funds required",
+"ms": 390.5316000000312
+},
+"Definitions of leverage and of leverage factor": {
+"action": "bm25",
+"reason": "Exact names and technical terms in question",
+"ms": 390.49409999961426
+},
+"Is is possible to dispute IRS underpayment penalties?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 389.7455999999693
+},
+"How much should I be contributing to my 401k given my employer's contribution?": {
+"action": "bm25",
+"reason": "Exact question matches keyword search criteria",
+"ms": 372.3867000003338
+},
+"Rationale behind using 12, 26 and 9 to calculate MACD": {
+"action": "bm25",
+"reason": "Exact numbers mentioned in the question",
+"ms": 371.20260000028793
+},
+"Forex independent investments": {
+"action": "hybrid",
+"reason": "Mixed question with technical and conceptual terms",
+"ms": 390.31770000019606
+},
+"Transferring money from 403B to 401K?": {
+"action": "bm25",
+"reason": "Exact names and identifiers in the question",
+"ms": 390.06200000039826
+},
+"How to contribute to Roth IRA when income is at the maximum limit & you have employer-sponsored 401k plans?": {
+"action": "hybrid",
+"reason": "mixed question with technical and conceptual terms",
+"ms": 392.0882000002166
+},
+"Closing a futures position": {
+"action": "bm25",
+"reason": "Exact technical term in question",
+"ms": 351.3869000003069
+},
+"Net loss not distributed by mutual funds to their shareholders?": {
+"action": "bm25",
+"reason": "Exact term 'Net loss' and specific context of mutual funds",
+"ms": 484.49740000023667
+},
+"Pay off credit card debt or earn employer 401(k) match?": {
+"action": "dense",
+"reason": "Conceptual question, not exact wording in documents",
+"ms": 410.634299999856
+},
+"Short Term Capital Gains tax vs. IRA Withdrawal Tax w/o Quarterly Est. Taxes": {
+"action": "hybrid",
+"reason": "mixed question with technical and conceptual terms",
+"ms": 389.48089999985314
+},
+"Am I required to have a lawyer create / oversee creation of my will?": {
+"action": "bm25",
+"reason": "Exact legal terminology and specific requirements mentioned",
+"ms": 390.545000000202
+}
+}

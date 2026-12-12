@@ -1,0 +1,301 @@
+qid,qtype,question,gold,gold_title,ok
+pd041,conceptual,How do I ensure that a database connection is closed properly when I'm done with it?,sqlite3#17,sqlite3 | Connection objects,1
+pd196,identifier,What is the curve_name parameter in the SSLContext class?,ssl#55,ssl | SSL contexts,1
+pd108,identifier,How to use str.translate() with a mapping or sequence?,stdtypes#90,stdtypes | String Methods,1
+pd118,identifier,"What is the return type of yeardatescalendar(year, width=3)?",calendar#3,"calendar | calendar"" --- General calendar-related functions",1
+pd033,conceptual,How can I check if the Python interpreter I'm using was built with threading support?,sys#1,"sys | sys"" --- System-specific parameters and functions",1
+pd251,conceptual,How can I prevent typos in my unit test assertions from causing errors?,unittest.mock#82,unittest.mock | Autospeccing,1
+pd040,identifier,What happens if name is a relative module name but package is a false value in importlib.util.find_spec()?,importlib#34,"importlib | importlib.util"" -- Utility code for importers",1
+pd006,identifier,What is the effect of passing 0 to the time.sleep function on Windows?,time#12,time | Functions,1
+pd109,conceptual,What happens when a program tries to access a variable that doesn't exist?,exceptions#11,exceptions | Concrete exceptions,1
+pd256,identifier,What is the purpose of the `is_safe` parameter in the `uuid.UUID` class?,uuid#1,"uuid | uuid"" --- UUID objects according to **RFC 9562**",1
+pd190,identifier,How to raise an auditing event with sys.unraisablehook?,sys#70,"sys | sys"" --- System-specific parameters and functions",1
+pd261,conceptual,How do I check if a string ends with one or more specific words or phrases?,stdtypes#69,stdtypes | String Methods,1
+pd088,identifier,What is the effect of maxsplit=0 in str.split()?,stdtypes#86,stdtypes | String Methods,1
+pd203,conceptual,How do I ensure that my time zone implementation always returns the same offset for a given date and time?,datetime#60,"datetime | tzinfo"" objects",1
+pd026,identifier,How to replace mktemp() usage with NamedTemporaryFile() in Python?,tempfile#18,tempfile | Deprecated functions and variables,1
+pd285,conceptual,How can I get the total amount of memory being used by a memory view?,stdtypes#152,stdtypes | Memory Views,1
+pd225,conceptual,What is the highest version of the Decimal Arithmetic Specification that this library supports?,decimal#42,decimal | Constants,1
+pd104,identifier,How to use symlinks with EnvBuilder,venv#22,"venv | An example of extending ""EnvBuilder",1
+pd074,identifier,how to use testfile() function in doctest,doctest#4,doctest | Simple Usage: Checking Examples in a Text File,1
+pd027,conceptual,"How do I get the string representation of a logging level, like 'INFO' or 'DEBUG', from its numeric value?",logging#45,logging | Module-Level Functions,1
+pd291,conceptual,How can I work with file paths in my Python code without actually accessing the operating system?,pathlib#1,"pathlib | pathlib"" --- Object-oriented filesystem paths",1
+pd102,identifier,What is the purpose of the Purpose.SERVER_AUTH option in ssl.create_default_context()?,ssl#27,ssl | Constants,1
+pd235,conceptual,How do I wait for a specific child process to terminate?,os#158,os | Process Management,1
+pd282,identifier,What is the purpose of the `TextWrapper.break_long_words` attribute?,textwrap#3,"textwrap | textwrap"" --- Text wrapping and filling",1
+pd221,conceptual,How can I safely compare two secret strings without an attacker being able to figure out their length or type?,hmac#3,"hmac | hmac"" --- Keyed-Hashing for Message Authentication",1
+pd146,identifier,How to use os.readinto() with a file descriptor?,os#41,os | File Descriptor Operations,1
+pd016,identifier,How to use getLogRecordFactory() in Python?,logging#34,logging | LogRecord Objects,1
+pd046,identifier,What is the meaning of Request.unverifiable?,urllib.request#19,urllib.request | Request Objects,1
+pd238,identifier,What is the effect of os.AT_STATX_SYNC_AS_STAT on the kernel?,os#99,os | Files and Directories,1
+pd100,identifier,What is the purpose of the `return_annotation` parameter in the `Signature` class?,inspect#18,inspect | Introspecting callables with the Signature object,1
+pd244,identifier,What is the difference in the semantics of the default locals namespace in filter() and locals() in Python 3.13?,functions#25,functions | Built-in functions,1
+pd170,identifier,What is the purpose of urllib.request.HTTPPasswordMgrWithDefaultRealm?,urllib.request#14,"urllib.request | urllib.request"" --- Extensible library for opening URLs",1
+pd049,conceptual,What happens if I try to use the same context manager instance multiple times in a program?,contextlib#32,contextlib | Reusable context managers,1
+pd069,conceptual,How can I temporarily change the values of a dictionary or object that's being used elsewhere in my code?,unittest.mock#49,unittest.mock | patch.dict,1
+pd179,conceptual,What does it mean when a code object is marked as optimized?,inspect#45,inspect | Code Objects Bit Flags,1
+pd158,identifier,What is the purpose of the digest() method in hashlib?,hashlib#8,hashlib | Hash Objects,1
+pd107,conceptual,How do I make sure a virtual environment has access to the system Python packages?,venv#10,venv | How venvs work,1
+pd231,conceptual,How do I specify the mode for reading and writing a gzip file?,gzip#1,"gzip | gzip"" --- Support for **gzip** files",1
+pd281,conceptual,"How do I make sure a mock object behaves exactly like a real object, with the same attributes and method signatures?",unittest.mock#73,unittest.mock | create_autospec,1
+pd183,conceptual,How can I create a new path that is a child of an existing path?,pathlib#7,pathlib | Operators,1
+pd009,conceptual,"What happens when a context manager is exited multiple times, such as when using a nested stack of context managers?",contextlib#34,contextlib | Reusable context managers,1
+pd173,conceptual,How do I get the numerical value of a character?,functions#54,functions | Built-in functions,1
+pd182,identifier,What is the purpose of the `_reconstruct` class method in the `ZeroCopyByteArray` class?,pickle#39,pickle | Example,1
+pd258,identifier,How to use the set() constructor in Python?,stdtypes#156,"stdtypes | Set Types --- ""set"", ""frozenset",1
+pd243,conceptual,How do I get the name of a timezone that is not UTC?,datetime#75,"datetime | timezone"" objects",1
+pd270,identifier,What is the effect of passing a list containing a zero value to the harmonic_mean function?,statistics#8,statistics | Function details,1
+pd215,conceptual,How does creating a symbolic link on Windows behave differently from other platforms?,pathlib#42,pathlib | Creating files and directories,1
+pd155,conceptual,What types of hash algorithms are available in this module?,hashlib#0,"hashlib | hashlib"" --- Secure hashes and message digests",1
+pd083,conceptual,"How can I use the shell to execute a command from Python, and what are the potential risks of doing so?",subprocess#12,subprocess | Frequently Used Arguments,1
+pd103,conceptual,What is the purpose of using a decorator to indicate that a class method or property is abstract?,abc#6,"abc | abc"" --- Abstract Base Classes",1
+pd255,conceptual,How do I control who owns the files when extracting a tar archive?,tarfile#15,tarfile | TarFile Objects,1
+pd169,conceptual,How can I add custom type conversion methods to a config parser?,configparser#22,configparser | Customizing Parser Behaviour,1
+pd226,identifier,How to use inspect.signature() function?,inspect#16,inspect | Introspecting callables with the Signature object,1
+pd290,identifier,How to use importlib.util.find_spec() to check if a module can be imported?,importlib#39,importlib | Checking if a module can be imported,1
+pd252,identifier,What is the meaning of tm_isdst in mktime()?,time#20,time | Functions,1
+pd128,identifier,How to use as_completed() with create_task() and open_connection(),asyncio-task#28,asyncio task | Waiting primitives,1
+pd167,conceptual,How do I find out which line of code caused an error?,exceptions#18,exceptions | Concrete exceptions,1
+pd174,identifier,How to register a new type or callable with the manager class using BaseManager.register(),multiprocessing#71,multiprocessing | Customized managers,1
+pd044,identifier,How to create a new module based on spec using spec.loader.create_module?,importlib#35,"importlib | importlib.util"" -- Utility code for importers",1
+pd219,conceptual,"How do I customize where warnings are written to, and what options do I have for customizing the warning message?",warnings#22,warnings | Available Functions,1
+pd057,conceptual,How do I set the precision for decimal calculations so I don't get too many decimal places?,decimal#4,decimal | Quick-start tutorial,1
+pd249,conceptual,How can I wait for a thread to finish running without blocking indefinitely?,threading#19,threading | Thread objects,1
+pd014,identifier,What does SSLSocket.getpeercert(binary_form=False) return if the SSL handshake hasn't been done yet?,ssl#32,ssl | SSL sockets,1
+pd005,conceptual,How can I make a mock return different values depending on the input it receives?,unittest.mock#31,unittest.mock | Calling,1
+pd098,identifier,What happens if dirs_exist_ok is False and dst already exists when using shutil.copytree?,shutil#10,shutil | Directory and files operations,1
+pd042,identifier,How to use Path.walk() with follow_symlinks set to true?,pathlib#38,pathlib | Reading directories,1
+pd199,conceptual,How do I know what type of event a Kevent object is tracking?,select#19,select | Kevent objects,1
+pd063,conceptual,How can I avoid repeating setup code for multiple tests?,unittest#13,unittest | Organizing test code,1
+pd093,conceptual,What are the sources of information about the security and usage of cryptographic hash functions?,hashlib#30,hashlib | Credits,1
+pd021,conceptual,How do I set up and clean up resources needed for a group of tests?,unittest#0,"unittest | unittest"" --- Unit testing framework",1
+pd112,identifier,What is the return value of anext(async_iterator) if the iterator is exhausted?,functions#2,functions | Built-in functions,1
+pd007,conceptual,How can I convert a number to a complex number in Python?,stdtypes#20,stdtypes | Additional Methods on Complex,1
+pd060,identifier,socket.if_nametoindex(),socket#38,socket | Other functions,1
+pd114,identifier,What is the behavior of Path.rename() when target exists on Windows?,pathlib#44,"pathlib | Copying, moving and deleting",1
+pd207,conceptual,What happens when I try to represent a negative time period as a string?,datetime#11,"datetime | timedelta"" objects",1
+pd210,identifier,What is the effect of re.X in Python regular expressions?,re#48,re | Flags,1
+pd124,identifier,What is the effect of ssl.VerifyFlags.ACCEPT_UNAUTHORIZED_ROOTS?,ssl#19,ssl | Constants,1
+pd272,identifier,How to print chained exceptions with TracebackException?,traceback#21,"traceback | Examples of Using ""TracebackException",1
+pd230,identifier,What is the difference between select.select() and wait() in multiprocessing?,multiprocessing#92,multiprocessing | Listeners and Clients,1
+pd087,conceptual,"What happens when an interval timer expires, and how can I handle it?",signal#7,signal | Module contents,1
+pd133,conceptual,What's the best data structure to use when I need to add or remove elements from both ends of a collection efficiently?,collections#16,"collections | deque"" objects",1
+pd292,identifier,What is the difference between OrderedDict and dict in Python?,collections#36,"collections | OrderedDict"" objects",1
+pd277,conceptual,How do I get the command line arguments passed to my script?,argparse#57,argparse | The parse_args() method,1
+pd271,conceptual,What happens if I pass a non-integer value to the exit function?,sys#18,"sys | sys"" --- System-specific parameters and functions",1
+pd162,identifier,"What is the return value of bytes.translate(table, /, delete=b'') if the delete argument is not provided?",stdtypes#121,stdtypes | Bytes and Bytearray Operations,1
+pd051,conceptual,How does Python determine the directories it searches for modules when I run a script from the command line?,sys#45,"sys | sys"" --- System-specific parameters and functions",1
+pd160,identifier,What is the signal sent by signal.ITIMER_PROF?,signal#12,signal | Module contents,1
+pd227,conceptual,How can I manually set the outcome of a task that's been running in parallel?,concurrent.futures#23,concurrent.futures | Future Objects,1
+pd286,identifier,What is ssl.HAS_TLSv1_1?,ssl#25,ssl | Constants,1
+pd250,identifier,What is the effect of setting chunksize to a positive integer in ProcessPoolExecutor?,concurrent.futures#2,concurrent.futures | Executor Objects,1
+pd045,conceptual,How can I create a class that can work with different types of data?,typing#17,typing | User-defined generic types,1
+pd032,identifier,"What is the return type of time.clock_gettime(clk_id, /)?",time#5,time | Functions,1
+pd161,conceptual,How can I check if a queue has any items in it without blocking?,queue#3,queue | Queue Objects,1
+pd126,identifier,What is the effect of calling task_done() on the count of unfinished tasks in a queue?,queue#6,queue | Queue Objects,1
+pd273,conceptual,How can I use the debugger to step through a Python script that's been generated from a docstring?,doctest#62,doctest | Debugging,1
+pd208,identifier,What is the purpose of the @unittest.skip decorator in Python?,unittest#17,unittest | Skipping tests and expected failures,1
+pd157,conceptual,"How can I estimate the probability of a certain event happening in a large number of trials, where the probability of the event happening in each trial is not the same?",random#20,random | Examples,1
+pd110,identifier,What is the effect of setting 'uid' to 'None' in TarInfo?,tarfile#31,tarfile | Default named filters,1
+pd147,conceptual,How can I save the data from an in-memory SQLite database to a file?,sqlite3#27,sqlite3 | Connection objects,1
+pd233,conceptual,How can I temporarily change the behavior of warnings in my Python code without affecting the rest of the program?,warnings#26,warnings | Available Context Managers,1
+pd298,identifier,How to use suppress with FileNotFoundError?,contextlib#8,contextlib | Utilities,1
+pd186,identifier,How to use ignore_patterns() helper with copytree() function?,shutil#22,shutil | copytree example,1
+pd156,identifier,What is the default value of the depth parameter in sys._getframemodulename()?,sys#30,"sys | sys"" --- System-specific parameters and functions",1
+pd294,identifier,What is the current standard for Uniform Resource Identifiers (URI) that urllib.parse module conforms to?,urllib.parse#27,urllib.parse | URL Quoting,1
+pd064,identifier,What is the effect of subprocess.CREATE_NO_WINDOW on subprocess creation?,subprocess#39,subprocess | Windows Constants,1
+pd293,conceptual,How does the csv module determine the type of values in a CSV file?,csv#11,csv | Module contents,1
+pd036,identifier,What is the purpose of the group() method in the match object?,re#76,re | Checking for a pair,1
+pd241,conceptual,How can I check if my code is using outdated features from libraries I'm using?,warnings#18,warnings | Updating Code For New Versions of Dependencies,1
+pd264,identifier,What is the purpose of doModuleCleanups() in unittest?,unittest#77,unittest | setUpModule and tearDownModule,1
+pd187,conceptual,How can I get the value of a specific extra piece of information stored on a file in Linux?,os#124,os | Linux extended attributes,1
+pd067,conceptual,How do I delete a directory and all its contents without stopping if some files can't be removed?,shutil#11,shutil | Directory and files operations,1
+pd152,identifier,How to use ProxyBasicAuthHandler with urllib.request?,urllib.request#47,urllib.request | Examples,1
+pd175,conceptual,What happens if an exception is raised in the method that sets up the test environment?,unittest#23,unittest | Test cases,1
+pd201,conceptual,How can I configure a mock object with specific return values and side effects when patching a module or class?,unittest.mock#44,unittest.mock | patch,1
+pd070,identifier,What is the effect of changing Context.prec before threads are started?,decimal#32,decimal | Context objects,1
+pd232,identifier,What is the potential danger of using os.getpid() in a file-like object?,multiprocessing#106,multiprocessing | All start methods,1
+pd000,identifier,What does the readline() function do in Python?,io#13,io | I/O base classes,1
+pd132,identifier,What is the purpose of con.execute() in the sqlite3 module?,sqlite3#60,sqlite3 | How to use connection shortcut methods,1
+pd159,conceptual,"How do I define a function that can work with different types of data, like strings and numbers?",typing#53,typing | Building generic types and type aliases,1
+pd269,conceptual,What are the different types of high-resolution timers available in Python?,time#27,time | Clock ID Constants,1
+pd198,identifier,What is the default action when the dictionary passed to writerow() method contains a key not found in fieldnames?,csv#8,csv | Module contents,1
+pd130,identifier,What is the difference between bytes.replace and bytearray.replace methods?,stdtypes#119,stdtypes | Bytes and Bytearray Operations,1
+pd267,conceptual,How does the order of the output combinations relate to the order of the input elements?,itertools#7,itertools | Itertool Functions,1
+pd184,identifier,How to get the name of the subparser invoked using add_subparsers()?,argparse#71,argparse | Subcommands,1
+pd214,identifier,How to set the precision of the Decimal context using the getcontext().prec attribute?,decimal#5,decimal | Quick-start tutorial,1
+pd181,conceptual,What happens if a data URL is missing padding in its base64 encoding?,urllib.request#40,urllib.request | DataHandler Objects,1
+pd079,conceptual,Why do I see warnings when I compile my Python code but not when I run it?,exceptions#28,exceptions | Warnings,1
+pd275,conceptual,How can I check if a string contains only numeric characters that can be used to form numbers in base 10?,stdtypes#75,stdtypes | String Methods,1
+pd095,conceptual,"How do I make a path relative to another path, even if they're not in the same directory?",pathlib#15,pathlib | Methods and properties,1
+pd116,identifier,What is the purpose of the acquire() method in multiprocessing.Lock?,multiprocessing#48,multiprocessing | Synchronization primitives,1
+pd129,conceptual,"How do I make a path look like it was entered directly, without any symbolic links or complicated directory names?",os.path#14,"os.path | os.path"" --- Common pathname manipulations",1
+pd217,conceptual,Can I mix bytes and bytearray objects in operations without getting errors?,stdtypes#114,stdtypes | Bytes and Bytearray Operations,1
+pd002,identifier,urllib.Request auditing event arguments,urllib.request#3,"urllib.request | urllib.request"" --- Extensible library for opening URLs",1
+pd038,identifier,What is the purpose of the `addTest` method in `unittest.TestSuite`?,unittest#52,unittest | Grouping tests,1
+pd017,conceptual,How do I list the files in a directory if I have a file descriptor for it instead of the directory path?,os#62,os | Files and Directories,1
+pd059,conceptual,"How do I create an enum class namespace in Python, and what are the implications of using it?",enum#21,enum | Data types,1
+pd168,identifier,"format(Fraction(1, 7), '.^+10')",fractions#5,"fractions | fractions"" --- Rational numbers",1
+pd177,conceptual,What happens to a thread's resources when the program shuts down?,threading#15,threading | Thread objects,1
+pd001,conceptual,"How can I run a Python script with additional options, like debugging or optimization?",sys#20,"sys | sys"" --- System-specific parameters and functions",1
+pd012,identifier,How to use pickle.dump() function in Python?,pickle#44,pickle | Examples,1
+pd019,conceptual,How do I set the process group ID of a specific process on a Unix system?,os#17,os | Process Parameters,1
+pd008,identifier,How to use threading.serialize_iterator(),threading#50,threading | Iterator synchronization,1
+pd134,identifier,What is the purpose of the check_unused_args function in string formatting?,string#4,string | Custom string formatting,1
+pd015,conceptual,"How do I create a new object that is a copy of an existing object, but with some fields changed?",dataclasses#16,dataclasses | Module contents,1
+pd138,identifier,What is the effect of reading multiple configurations into a single ConfigParser?,configparser#2,configparser | Quick Start,1
+pd047,conceptual,What happens when I compare two NaN values in a Python program?,decimal#51,decimal | Special values,1
+pd259,conceptual,How do I capture both the standard output and error of a command when using this function?,subprocess#44,subprocess | Older high-level API,1
+pd139,conceptual,How do I make sure my CSV file is formatted in a way that's compatible with other applications?,csv#9,csv | Module contents,1
+pd035,conceptual,How do I get the largest number that is smaller than a given number?,decimal#38,decimal | Context objects,1
+pd151,conceptual,How do I get a list of all the attributes that a dataclass has?,dataclasses#13,dataclasses | Module contents,1
+pd090,identifier,What is the return value of asyncio.Task.cancelled()?,asyncio-task#36,asyncio task | Task object,1
+pd043,conceptual,How do I automatically create both a positive and a negative option for a boolean flag?,argparse#55,argparse | Action classes,1
+pd117,conceptual,How do I make sure my SSL connection is properly set up before reading or writing data?,ssl#31,ssl | SSL sockets,1
+pd202,identifier,bytes.title(),stdtypes#134,stdtypes | Bytes and Bytearray Operations,1
+pd299,conceptual,How can I safely pass arguments to a batch file on Windows without it being interpreted by the system shell?,subprocess#29,subprocess | Security Considerations,1
+pd254,identifier,What is the formula for the Standard Score using the NormalDist object?,statistics#31,"statistics | NormalDist"" objects",1
+pd086,identifier,"create_decimal_from_float(f, /) function behavior",decimal#35,decimal | Context objects,1
+pd278,identifier,What is the default stream used by unittest.TextTestRunner?,unittest#67,unittest | Loading and running tests,1
+pd220,identifier,What is the difference between os.rename() and os.replace()?,os#75,os | Files and Directories,1
+pd204,identifier,What is the meaning of os.TFD_NONBLOCK?,os#122,os | Timer File Descriptors,1
+pd145,conceptual,"How do I set a timer to fire at a specific time in the future, rather than after a certain number of seconds?",os#120,os | Timer File Descriptors,1
+pd222,identifier,What is the return value of SSLSocket.shared_ciphers()?,ssl#35,ssl | SSL sockets,1
+pd058,identifier,What is the purpose of the encoding parameter in subprocess.getoutput()?,subprocess#52,subprocess | Legacy Shell Invocation Functions,1
+pd245,conceptual,How do I calculate the product of all numbers in a list?,math#16,math | Summation and product functions,1
+pd050,identifier,What is the purpose of io.text_encoding() when encoding is None?,io#7,io | High-level module interface,1
+pd039,conceptual,What happens to archives created with older versions of the tarfile module when I try to extract them with the default settings in a newer version?,tarfile#1,"tarfile | tarfile"" --- Read and write tar archive files",1
+pd075,conceptual,How do I categorize groups of characters in a string to prepare it for a compiler or interpreter?,re#87,re | Writing a tokenizer,1
+pd274,identifier,How to implement __setstate__ in a TextReader class?,pickle#33,pickle | Handling Stateful Objects,1
+pd289,conceptual,How can I temporarily replace a module or class with a mock object in my tests?,unittest.mock#53,unittest.mock | patch methods: start and stop,1
+pd149,conceptual,What happens when a socket operation takes too long and I've set a timeout?,socket#12,socket | Exceptions,1
+pd197,conceptual,What happens to the type information of a generic class when it's used in a way that's different from how it was defined?,typing#21,typing | User-defined generic types,1
+pd188,identifier,What is the effect of exist_ok=True in Path.touch()?,pathlib#40,pathlib | Creating files and directories,1
+pd004,identifier,How to use catch_warnings context manager with async functions?,warnings#16,warnings | Testing Warnings,1
+pd037,conceptual,How can I prevent my Python script from abbreviating long option names when parsing arguments?,argparse#62,argparse | Argument abbreviations (prefix matching),1
+pd056,identifier,What is the effect of passing eager_start=None to asyncio.create_task()?,asyncio-task#5,asyncio task | Creating tasks,1
+pd144,identifier,What is the difference between prefixmatch() and match() in Python's re module?,re#65,re | Regular expression objects,1
+pd011,conceptual,How do I create a method that behaves like a normal function when used as a method?,functools#13,"functools | functools"" --- Higher-order functions and operations on callable objects",1
+pd105,conceptual,How can I customize the way JSON numbers are decoded?,json#9,json | Basic Usage,1
+pd080,identifier,What is the meaning of the SIMPLE flag in inspect.BufferFlags?,inspect#47,inspect | Buffer flags,1
+pd239,conceptual,How do I create a new ZIP archive from files on my computer?,zipfile#28,zipfile | Command-line interface,1
+pd200,identifier,os.path.samefile() function implementation on Windows,os.path#15,"os.path | os.path"" --- Common pathname manipulations",1
+pd081,conceptual,What happens after all tests in a class have finished running?,unittest#24,unittest | Test cases,1
+pd120,identifier,What is the purpose of asyncio.TaskGroup.cancel()?,asyncio-task#8,asyncio task | Task groups,1
+pd025,conceptual,"How can I call a special method that belongs to a class, but can also be called on an instance of that class?",functions#8,functions | Built-in functions,1
+pd206,identifier,What is the purpose of the `elements()` method in a Counter object?,collections#10,"collections | Counter"" objects",1
+pd127,conceptual,What happens to a path's meaning when I remove the trailing separator?,pathlib#53,"pathlib | Comparison to the ""os"" and ""os.path"" modules",1
+pd131,conceptual,"How can I measure the time it takes for a specific piece of code to run, while also setting up some variables that are used in that code?",timeit#10,timeit | Examples,1
+pd092,identifier,What is the type of the 'arguments' attribute in BoundArguments in Python 3.9?,inspect#25,inspect | Introspecting callables with the Signature object,1
+pd066,identifier,How to customize Unpickler.find_class()?,pickle#41,pickle | Restricting Globals,1
+pd078,identifier,What is the purpose of os.environb in Python?,os#7,os | Process Parameters,1
+pd091,conceptual,How can I modify the contents of a BytesIO object without having to copy the data?,io#25,io | Buffered streams,1
+pd166,identifier,How to use discover in unittest with a package name like 'myproject.subpackage.test'?,unittest#10,unittest | Test Discovery,1
+pd136,identifier,"What is the purpose of sys.remote_exec(pid, script)?",sys#62,"sys | sys"" --- System-specific parameters and functions",1
+pd288,identifier,How to use unittest.FunctionTestCase to wrap an existing test function?,unittest#16,unittest | Re-using old test code,1
+pd097,conceptual,How do I rotate the digits of a number to the left or right by a certain number of places?,decimal#24,decimal | Decimal objects,1
+pd072,identifier,assertRaisesRegex() usage,unittest#32,unittest | Test cases,1
+pd082,identifier,What is the meaning of st_file_attributes on Windows systems?,os#91,os | Files and Directories,1
+pd141,conceptual,How do I add extra information to a type annotation without disabling type checking?,typing#41,typing | Special forms,1
+pd061,conceptual,"Can I share data between different threads in a program, or will each thread have its own separate data?",concurrent.futures#11,concurrent.futures | InterpreterPoolExecutor,1
+pd101,conceptual,How do I left-justify a numeric value when formatting a string?,stdtypes#101,"stdtypes | printf""-style String Formatting",1
+pd246,identifier,How to set a custom LogRecord factory in Python?,logging#50,logging | Module-Level Functions,1
+pd180,identifier,How to use the warn() function in Python?,warnings#0,"warnings | warnings"" --- Warning control",1
+pd228,identifier,How to use the fallback argument with config.get() method in configparser?,configparser#5,configparser | Fallback Values,1
+pd178,identifier,How to cancel an asyncio task using asyncio.run_coroutine_threadsafe()?,asyncio-task#33,asyncio task | Scheduling from other threads,1
+pd248,identifier,What is the meaning of sys.argv[0] in a Python script?,sys#4,"sys | sys"" --- System-specific parameters and functions",1
+pd240,identifier,What is the format of the ciphersuites argument in SSLContext.set_ciphersuites()?,ssl#49,ssl | SSL contexts,1
+pd193,conceptual,How can I make a thread wait for a specific condition to be met?,threading#42,threading | Event objects,1
+pd191,conceptual,How can I temporarily stop seeing warnings when I know they're safe to ignore?,warnings#14,warnings | Temporarily Suppressing Warnings,1
+pd030,identifier,What is the effect of calling getresponse() if an exception was raised?,http.client#9,http.client | HTTPConnection Objects,1
+pd189,conceptual,How can I check if a certain word is followed by another word in a string?,re#29,re | (?<=...),1
+pd296,identifier,What is the default value of the fallback parameter in shutil.get_terminal_size()?,shutil#33,shutil | Querying the size of the output terminal,1
+pd054,identifier,What is the format of the stat information returned by os.stat(path)?,os#0,"os | os"" --- Miscellaneous operating system interfaces",1
+pd003,conceptual,How do I get the day of the week from a date in Python?,time#19,time | Functions,1
+pd077,conceptual,How do I write the column headers to the CSV file?,csv#19,csv | Writer objects,1
+pd085,conceptual,What should I do if a URL doesn't match any specific handler?,urllib.request#27,urllib.request | BaseHandler Objects,1
+pd053,conceptual,How do I extract all files from a zip archive to a specific directory?,zipfile#12,zipfile | ZipFile objects,1
+pd122,identifier,How to customize pickling of a class using `pickle.Pickler`?,pickle#31,pickle | Dispatch Tables,1
+pd055,conceptual,"How do I calculate the median age in a grouped age distribution, where people are assumed to be evenly distributed within each age group?",statistics#14,statistics | Function details,1
+pd143,conceptual,How can I create a custom list-like class in Python that can inherit from an existing class and add new behaviors to lists?,collections#42,"collections | UserList"" objects",1
+pd171,conceptual,What happens if I try to parse a date string with a day that doesn't exist for a given month?,datetime#82,datetime | Technical detail,1
+pd262,identifier,What is the difference between server_name_callback and sni_callback in SSL contexts?,ssl#54,ssl | SSL contexts,1
+pd150,identifier,"issubclass(obj, typing.Union[int, str])",stdtypes#186,stdtypes | Union Type,1
+pd194,identifier,How to use sqlite3.connect() to create a database connection?,sqlite3#2,sqlite3 | Tutorial,1
+pd297,conceptual,"What are the different ways to start a new process in Python, and how do they affect the resources inherited by the child process?",multiprocessing#4,multiprocessing | Contexts and start methods,1
+pd234,identifier,How to redirect sys.stderr output to a file?,contextlib#9,contextlib | Utilities,1
+pd018,identifier,What is the return value of barrier.wait()?,threading#47,threading | Barrier objects,1
+pd223,conceptual,How can I customize the way JSON data is encoded and decoded in Python?,json#2,"json | json"" --- JSON encoder and decoder",1
+pd010,identifier,What is the meaning of the flags argument in os.preadv()?,os#36,os | File Descriptor Operations,1
+pd229,conceptual,What does the return code mean when I run a command with the shell enabled?,subprocess#35,subprocess | Popen Objects,1
+pd284,identifier,What is the difference between random.randrange and random.randint in Python?,random#6,random | Functions for integers,1
+pd172,identifier,What is the effect of removing a file from the directory after creating the iterator for Path.iterdir()?,pathlib#33,pathlib | Reading directories,1
+pd096,identifier,What does WIFSTOPPED() return if the waitpid() call was done using WUNTRACED option?,os#161,os | Process Management,1
+pd068,identifier,What is the default value of the skipkeys parameter in json.dump()?,json#4,json | Basic Usage,1
+pd013,conceptual,How can I efficiently add an item to a heap and then immediately remove the smallest item?,heapq#2,"heapq | heapq"" --- Heap queue algorithm",1
+pd048,identifier,What is the effect of setting block to False in multiprocessing.Lock.acquire()?,multiprocessing#49,multiprocessing | Synchronization primitives,1
+pd212,identifier,What is the difference between using typing.Dict and dict in Python annotations?,typing#105,typing | Aliases to built-in types,1
+pd185,conceptual,What happens if I try to access a key that doesn't exist in a custom dictionary class?,stdtypes#165,"stdtypes | Mapping types --- ""dict"", ""frozendict",1
+pd137,conceptual,What's the problem with using a self-signed certificate to secure a server?,ssl#74,ssl | Self-signed certificates,1
+pd023,conceptual,"How do I tell a queue that a task is finished, so that other processes can know it's done and continue running?",multiprocessing#37,multiprocessing | Pipes and Queues,1
+pd263,conceptual,What happens when I press Ctrl+C during a test run?,unittest#78,unittest | Signal Handling,1
+pd216,identifier,What is the purpose of the breakpoint() function?,functions#4,functions | Built-in functions,1
+pd260,identifier,What does the ZipInfo.date_time tuple contain?,zipfile#26,zipfile | ZipInfo objects,1
+pd236,identifier,"What is the purpose of the comb(n, k) function in the math module?",math#21,math | Number-theoretic functions,1
+pd020,identifier,urlsplit missing_as_none=True,urllib.parse#3,urllib.parse | URL Parsing,1
+pd165,conceptual,"When I create a type variable with certain constraints, when are these constraints actually checked?",typing#56,typing | Building generic types and type aliases,1
+pd084,identifier,What is the effect of the follow_symlinks argument on os.chown()?,os#58,os | Files and Directories,1
+pd052,identifier,What is the default optimization level of the compiler when using compile() function?,functions#11,functions | Built-in functions,1
+pd065,conceptual,How do I make sure that log messages from multiple processes don't get mixed up?,multiprocessing#98,multiprocessing | Logging,1
+pd062,identifier,What is the effect of the recursive parameter in glob.glob()?,glob#2,"glob | glob"" --- Unix style pathname pattern expansion",1
+pd099,conceptual,What happens when a user enters an invalid argument choice?,argparse#23,argparse | suggest_on_error,1
+pd034,identifier,What is the effect of doctest.IGNORE_EXCEPTION_DETAIL when expecting exceptions?,doctest#20,doctest | Option Flags,1
+pd135,conceptual,What information about the system's floating-point numbers is available?,sys#21,"sys | sys"" --- System-specific parameters and functions",1
+pd142,identifier,What is the difference between Path.stat() and Path.lstat()?,pathlib#25,pathlib | Querying file type and status,1
+pd106,identifier,What is the difference between re.prefixmatch() and re.search()?,re#78,re | search() vs. prefixmatch(),1
+pd247,conceptual,How do I convert a date string in a specific format to a datetime object in Python?,datetime#77,"datetime | strftime()"" and ""strptime()"" format codes",1
+pd280,identifier,What is the effect of view.ndim == 0 on len(view) in Python 3.12?,stdtypes#142,stdtypes | Memory Views,1
+pd029,conceptual,How can I avoid using a flag variable to determine whether cleanup code should run?,contextlib#24,"contextlib | Replacing any use of ""try-finally"" and flag variables",1
+pd237,conceptual,What happens if I use this function with a coroutine or generator that doesn't support introspection?,inspect#44,"inspect | Current State of Generators, Coroutines, and Asynchronous Generators",1
+pd283,conceptual,What happens when I try to use an object in a way that doesn't match its type?,exceptions#21,exceptions | Concrete exceptions,1
+pd265,conceptual,How do I escape special characters in a string so it can be used as a pattern in a regular expression?,re#60,re | Functions,1
+pd115,conceptual,What happens when I try to acquire a lock that's already owned by another process or thread?,multiprocessing#52,multiprocessing | Synchronization primitives,1
+pd123,conceptual,What happens when a certain condition is encountered during a computation?,decimal#44,decimal | Signals,1
+pd242,identifier,What is the return type of tzinfo.dst(dt) in Python?,datetime#59,"datetime | tzinfo"" objects",1
+pd094,identifier,How to close a sqlite3.Blob object?,sqlite3#43,sqlite3 | Blob objects,1
+pd192,identifier,What is the default behavior of str.split() when sep is not specified?,stdtypes#84,stdtypes | String Methods,1
+pd279,conceptual,How do I get the total CPU time used by my current thread?,time#22,time | Functions,1
+pd076,identifier,What is the precision of the time() function?,time#2,"time | time"" --- Time access and conversions",1
+pd209,conceptual,How can I use the Python debugger to step through a doctest example?,doctest#59,doctest | Debugging,1
+pd213,conceptual,How can I specify the number of times each element appears in the sample?,random#10,random | Functions for sequences,1
+pd287,conceptual,How can I get the arguments passed to a mock object when it was called?,unittest.mock#17,unittest.mock | The Mock Class,1
+pd268,identifier,How to include exception notes in TracebackException output?,traceback#12,"traceback | TracebackException"" Objects",1
+pd195,conceptual,How do I get the path where Python's site-specific files are installed?,sys#16,"sys | sys"" --- System-specific parameters and functions",1
+pd176,identifier,What is the effect of setting module_relative to False in the function?,doctest#36,doctest | Unittest API,1
+pd024,identifier,What is the default value of SSLContext.hostname_checks_common_name?,ssl#62,ssl | SSL contexts,1
+pd253,conceptual,What are the main categories of exceptions in Python and how are they related to each other?,exceptions#35,exceptions | Exception hierarchy,1
+pd218,identifier,What are the available flags for the os.unshare function?,os#21,os | Process Parameters,1
+pd089,conceptual,How do I make sure that my patching affects all parts of the code that use the object I'm trying to mock?,unittest.mock#58,unittest.mock | Where to patch,1
+pd031,conceptual,How do I insert a new element into a sorted list while maintaining its sorted order?,bisect#3,"bisect | bisect"" --- Array bisection algorithm",1
+pd140,identifier,json.dumps(),json#1,"json | json"" --- JSON encoder and decoder",1
+pd153,conceptual,How does Python decide which implementation of a function to use when it's called with different types of arguments?,functools#18,"functools | functools"" --- Higher-order functions and operations on callable objects",1
+pd211,conceptual,What happens to the callbacks I register with a context manager when the 'with' statement is exited?,contextlib#15,contextlib | Utilities,1
+pd113,conceptual,"How do I open a tar file for reading, so that it automatically handles any compression that might be used?",tarfile#2,"tarfile | tarfile"" --- Read and write tar archive files",1
+pd266,identifier,What is the difference between os.getenv() and os.getenvb()?,os#9,os | Process Parameters,1
+pd073,conceptual,How do I create a custom aggregate function in SQLite that can handle multiple arguments?,sqlite3#20,sqlite3 | Connection objects,1
+pd154,identifier,What is the effect of isolation_level on executescript() method in sqlite3?,sqlite3#71,"sqlite3 | Transaction control via the ""isolation_level"" attribute",1
+pd121,conceptual,What operating systems support the additional socket constants added in Python 3.3 and later versions?,socket#15,socket | Constants,1
+pd164,identifier,How to use EnvBuilder.create() method to create a virtualized Python environment?,venv#12,venv | How venvs work,1
+pd163,conceptual,How can I use a deque to keep track of a limited number of recent items?,collections#22,"collections | deque"" Recipes",1
+pd295,conceptual,What happens if I try to release a lock that is already unlocked?,threading#23,threading | Lock objects,1
+pd148,identifier,How to implement a custom persistent_load() method for unpickling external objects?,pickle#28,pickle | Persistence of External Objects,1
+pd257,conceptual,How can I limit the time a long-running asynchronous task takes to complete?,asyncio-task#22,asyncio task | Timeouts,1
+pd071,conceptual,How do I specify a directory containing CA certificates when creating an SSL context?,ssl#46,ssl | SSL contexts,1
+pd028,identifier,What is the meaning of Path.suffixes in Python?,zipfile#20,zipfile | Path objects,1
+pd111,conceptual,How does the stack summary handle repeated frames in the call stack?,traceback#14,"traceback | StackSummary"" Objects",1
+pd276,identifier,What does int(x) return if x defines __int__()?,functions#34,functions | Built-in functions,1
+pd119,conceptual,How can I create an iterator that repeats a single value indefinitely?,itertools#17,itertools | Itertool Functions,1
+pd224,identifier,How to use patch.multiple() as a context manager in unittest.mock?,unittest.mock#52,unittest.mock | patch.multiple,1
+pd205,conceptual,How can I make SQLite store and retrieve custom point coordinates as floats?,sqlite3#58,sqlite3 | How to convert SQLite values to custom Python types,1
+pd022,identifier,What is the bytearray.fromhex() method used for?,stdtypes#110,stdtypes | Bytearray Objects,1
+pd125,conceptual,How do I make a thread run in the background when it's finished with its task?,threading#17,threading | Thread objects,1

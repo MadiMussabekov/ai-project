@@ -2,11 +2,12 @@
 
 Owner: Madi Mussabekov.
 
-Four groups (used in the feature ablation):
+Feature groups (used in the feature ablation):
   surface  - length, identifiers, numbers, quotes, question mark
   qtype    - question word one-hot (what / how / why / wh-other / yes-no / statement)
   idf      - pre-retrieval statistics from the BM25 index (mean/max IDF, OOV share)
   embed    - first PCA components of the query embedding
+  bm25conf - post-retrieval: confidence of the BM25 result list (BM25-first routers)
 """
 from __future__ import annotations
 
@@ -34,7 +35,10 @@ GROUPS = {
                 "has_quote", "is_question"],
     "qtype": ["q_what", "q_how", "q_why", "q_wh_other", "q_yesno", "q_statement"],
     "idf": ["mean_idf", "max_idf", "min_idf", "oov_share", "log_terms"],
+    # post-retrieval: how confident BM25 looks after it has run (needs one BM25 call)
+    "bm25conf": ["bm25_log_top1", "bm25_top1_per_term", "bm25_margin", "bm25_peak"],
 }
+SCALAR_GROUPS = ("surface", "qtype", "idf", "bm25conf")
 N_EMBED = 8
 
 
@@ -89,6 +93,24 @@ def idf_features(text: str, bm25: BM25Index) -> dict[str, float]:
     }
 
 
+def bm25_confidence(text: str, bm25: BM25Index) -> dict[str, float]:
+    """Query-performance signals read off the BM25 result list itself.
+
+    A clear winner (high top-1, large gap to the next document) suggests the
+    keyword match is reliable and dense/hybrid may be unnecessary.
+    """
+    s = bm25.scores(text)
+    top = np.sort(s)[-10:][::-1] if len(s) >= 10 else np.sort(s)[::-1]
+    n_terms = max(1, len(bm25.term_ids(text)))
+    t1 = float(top[0]) if len(top) else 0.0
+    return {
+        "bm25_log_top1": np.log1p(t1),
+        "bm25_top1_per_term": t1 / n_terms,
+        "bm25_margin": (t1 - float(top[1])) / (t1 + 1e-9) if len(top) > 1 else 0.0,
+        "bm25_peak": (t1 - float(top.mean())) / (t1 + 1e-9) if len(top) else 0.0,
+    }
+
+
 class FeatureExtractor:
     """Builds the standardised feature vector x(q).
 
@@ -107,15 +129,21 @@ class FeatureExtractor:
         return "embed" in self.groups
 
     @property
+    def uses_bm25_first(self) -> bool:
+        return "bm25conf" in self.groups
+
+    @property
     def names(self) -> list[str]:
-        n = [c for g in ("surface", "qtype", "idf") if g in self.groups for c in GROUPS[g]]
+        n = [c for g in SCALAR_GROUPS if g in self.groups for c in GROUPS[g]]
         if self.uses_embedding:
             n += [f"emb_pc{i}" for i in range(N_EMBED)]
         return n + ["bias"]
 
     def raw(self, text: str, qvec: np.ndarray | None) -> np.ndarray:
         f = {**surface_features(text), **idf_features(text, self.bm25)}
-        vals = [f[c] for g in ("surface", "qtype", "idf") if g in self.groups for c in GROUPS[g]]
+        if self.uses_bm25_first:
+            f.update(bm25_confidence(text, self.bm25))
+        vals = [f[c] for g in SCALAR_GROUPS if g in self.groups for c in GROUPS[g]]
         if self.uses_embedding:
             vals += list(self.pca.transform(qvec[None, :])[0])
         return np.asarray(vals, dtype=np.float64)

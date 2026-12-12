@@ -29,7 +29,6 @@ pd016	logging#34	1
 pd046	urllib.request#19	1
 pd238	os#99	1
 pd100	inspect#18	1
-pd244	functions#25	1
 pd170	urllib.request#14	1
 pd049	contextlib#32	1
 pd069	unittest.mock#49	1
@@ -46,7 +45,6 @@ pd258	stdtypes#156	1
 pd243	datetime#75	1
 pd270	statistics#8	1
 pd215	pathlib#42	1
-pd155	hashlib#0	1
 pd083	subprocess#12	1
 pd103	abc#6	1
 pd255	tarfile#15	1
@@ -55,7 +53,6 @@ pd226	inspect#16	1
 pd290	importlib#39	1
 pd252	time#20	1
 pd128	asyncio-task#28	1
-pd167	exceptions#18	1
 pd174	multiprocessing#71	1
 pd044	importlib#35	1
 pd219	warnings#22	1
@@ -70,7 +67,6 @@ pd063	unittest#13	1
 pd093	hashlib#30	1
 pd021	unittest#0	1
 pd112	functions#2	1
-pd007	stdtypes#20	1
 pd060	socket#38	1
 pd114	pathlib#44	1
 pd207	datetime#11	1
@@ -105,7 +101,6 @@ pd156	sys#30	1
 pd294	urllib.parse#27	1
 pd064	subprocess#39	1
 pd293	csv#11	1
-pd036	re#76	1
 pd241	warnings#18	1
 pd264	unittest#77	1
 pd187	os#124	1
@@ -117,7 +112,6 @@ pd070	decimal#32	1
 pd232	multiprocessing#106	1
 pd000	io#13	1
 pd132	sqlite3#60	1
-pd159	typing#53	1
 pd269	time#27	1
 pd198	csv#8	1
 pd130	stdtypes#119	1
@@ -125,7 +119,6 @@ pd267	itertools#7	1
 pd184	argparse#71	1
 pd214	decimal#5	1
 pd181	urllib.request#40	1
-pd079	exceptions#28	1
 pd275	stdtypes#75	1
 pd095	pathlib#15	1
 pd116	multiprocessing#48	1
@@ -145,7 +138,5 @@ pd134	string#4	1
 pd015	dataclasses#16	1
 pd138	configparser#2	1
 pd047	decimal#51	1
-pd259	subprocess#44	1
 pd139	csv#9	1
-pd035	decimal#38	1
 pd151	dataclasses#13	1

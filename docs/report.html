@@ -73,9 +73,9 @@ escalate), which makes it a small MDP solved with tabular Q-learning.</p>
 (RQ2) Which kind of agent (reflex, supervised, LLM, bandit, Q-learning) does best? (RQ3) Does a policy learned on one
 corpus transfer to another?</p>
 <p><b>Claims, as tested.</b> C1: the per-question oracle leaves large headroom over any fixed retriever (confirmed).
-C2: a learned router captures a significant part of it (<b>not confirmed</b>: no CI excludes zero). C3: routing can
+C2: a learned router captures a significant part of it (<b>not confirmed</b>: against the best fixed retriever only one CI excludes zero, and only just; see 6.2). C3: routing can
 save latency at equal quality (confirmed for rules on the domain corpus: &minus;5.9&nbsp;ms per question, CI
-[&minus;6.7, &minus;5.0]). C4: hard oracle labels are a poor training signal for routing (confirmed: 36&ndash;58% ties).</p>
+[&minus;6.9, &minus;5.1]). C4: hard oracle labels are a poor training signal for routing (confirmed: 36&ndash;58% ties).</p>
 
 <h2>3. Comparative literature review</h2>
 <table>
@@ -105,7 +105,9 @@ more than dense.</p>
 <p><i>x(q)</i> has 27 dimensions in four groups: <b>surface</b> (log length, identifier and file-name regex, numbers,
 quotes, question mark), <b>question type</b> (what/how/why/wh-other/yes-no/statement), <b>pre-retrieval IDF</b>
 (mean, max and min normalised IDF of query terms, OOV share) [11], and <b>embedding</b> (8 PCA components of the
-query vector, fitted on train). The scaler and PCA are fitted on the train split only.</p>
+query vector, fitted on train). The scaler and PCA are fitted on the train split only. BM25-first routers add a fifth group,
+<b>BM25 confidence</b>: four statistics of the BM25 score list (log top-1 score, top-1 per query term, top-1/top-2 margin,
+and how far top-1 stands above the top-10 mean), a post-retrieval quality signal.</p>
 <h3>4.3 Routers</h3>
 <ul>
 <li><b>Rules</b>, a simple reflex agent (Aslanbek). R1: identifier or code &rarr; BM25. R2: short query with a rare
@@ -115,6 +117,9 @@ term &rarr; BM25. R3: long how/why/what question &rarr; dense. R4: otherwise hyb
 <li><b>Reward regression</b> (Aslanbek). One ridge model per action predicts <i>r(q,a)</i> from full information.
 This is the best a linear policy on our features can do offline, and it separates "the bandit learns badly" from
 "the features cannot predict the winner".</li>
+<li><b>BM25-first routers</b> (Madi). BM25 costs under 1&nbsp;ms, so the agent can run it first, read how confident its
+result list looks, and only then choose. Reward regression and LinUCB are trained on the features plus the BM25-confidence
+group. This tests directly whether a post-retrieval signal makes routing learnable.</li>
 <li><b>Bandits</b> (Madi). Context-free &epsilon;-greedy; linear &epsilon;-greedy; and LinUCB [10]:
 <i>a<sub>t</sub> = argmax<sub>a</sub> &theta;<sub>a</sub><sup>T</sup>x + &alpha;&radic;(x<sup>T</sup>A<sub>a</sub><sup>-1</sup>x)</i>,
 with Sherman&ndash;Morrison updates of <i>A<sub>a</sub><sup>-1</sup></i>. Each learns online by replaying the train
@@ -128,7 +133,8 @@ the state adds a confidence bin (top-1/top-2 score margin, tertiles on train), a
 &alpha;&nbsp;=&nbsp;0.1, &epsilon;&nbsp;=&nbsp;0.2, 30 epochs.</li>
 </ul>
 <p>Fairness rule: a router that reads the query embedding pays for the embedding call when it then picks BM25. The
-vector is reused when it picks dense or hybrid.</p>
+vector is reused when it picks dense or hybrid. A BM25-first router pays for its BM25 run when it then picks dense;
+hybrid reuses it.</p>
 <h3>4.4 The oracle table (Azat Abutalifov)</h3>
 <p>Every question of every split is run through every action once, which gives nDCG@10, Recall@5, MRR@10, stage
 timings, confidence margins and the PRF variants. Bandits and Q-learning replay this table, so all agents face
@@ -139,13 +145,16 @@ exactly the same environment and runs are cheap and repeatable. The table also g
 <tr><th class="l">Dataset</th><th>Docs</th><th>Train q</th><th>Test q</th><th class="l">Labels</th></tr>
 <tr><td>SciFact (BEIR)</td><td>5,183</td><td>809</td><td>300</td><td class="l">public qrels</td></tr>
 <tr><td>FiQA-2018 (BEIR)</td><td>57,638</td><td>1,000 (sampled of 5,500)</td><td>648</td><td class="l">public qrels</td></tr>
-<tr><td>Python docs (domain)</td><td>3,150</td><td>150</td><td>150</td><td class="l">LLM-generated from a gold passage (Azat Amen)</td></tr>
+<tr><td>Python docs (domain)</td><td>3,150</td><td>141</td><td>141</td><td class="l">LLM-generated from a gold passage, reviewed (Azat Amen)</td></tr>
 </table>
 <p><b>Domain corpus.</b> 71 Python 3.15 standard-library pages, chunked by section into passages of about 180 words.
 llama3.1 wrote one question per sampled passage. Half the questions must contain an exact identifier and half must not
 name any API, and questions that break their type are filtered out. This replaces the ~150 hand-labelled questions in the
-proposal: generation is reproducible and twice as large. A review sheet (<code>spot_check.csv</code>) lets the
-team drop bad questions.</p>
+proposal: generation is reproducible and twice as large. <b>Review.</b> An LLM check ("does the gold passage answer
+this question?") flagged only 1 of 300, so it is too lenient to rely on. We then read all 300 questions and removed 18:
+vague questions, questions that say "this function" or "this module", and questions whose gold passage is not the
+obvious answer (for example, the day of the week is in <code>datetime</code>, not <code>time</code>). 282 questions remain
+(141 train, 141 test). Each removal and its reason is in <code>spot_check.csv</code>.</p>
 <p><b>Protocol.</b> Routers learn on train and are scored on test. Metrics: nDCG@10 (primary), Recall@5, MRR@10,
 mean and p95 latency including routing cost, reward, and agreement with the oracle action. &lambda; is swept over
 {0, 0.01, 0.02, 0.05, 0.1, 0.2, 0.5}, and tables use &lambda;&nbsp;=&nbsp;0.05. Significance: paired bootstrap 95% CI
@@ -161,25 +170,26 @@ The pattern is the same: BM25 is competitive on SciFact and far behind on FiQA.<
 <h3>6.1 Main table (test splits, &lambda; = 0.05)</h3>
 <table>
 <tr><th class="l">Router</th><th>SciFact nDCG</th><th>ms</th><th>reward</th><th>FiQA nDCG</th><th>ms</th><th>reward</th><th>PyDocs nDCG</th><th>ms</th><th>reward</th></tr>
-<tr class="fix"><td>always-BM25</td><td>0.684</td><td>0.6</td><td>0.684</td><td>0.244</td><td>0.7</td><td>0.244</td><td>0.709</td><td>0.4</td><td>0.709</td></tr>
-<tr class="fix"><td>always-dense</td><td>0.701</td><td>14.6</td><td>0.693</td><td><b>0.375</b></td><td>22.4</td><td><b>0.363</b></td><td>0.703</td><td>11.2</td><td>0.698</td></tr>
-<tr class="fix"><td>always-hybrid</td><td><b>0.738</b></td><td>15.3</td><td><b>0.730</b></td><td>0.353</td><td>23.3</td><td>0.341</td><td>0.732</td><td>11.6</td><td>0.727</td></tr>
-<tr><td>rules</td><td>0.723</td><td>11.7</td><td>0.717</td><td>0.349</td><td>22.2</td><td>0.338</td><td><b>0.762</b></td><td>5.8</td><td><b>0.759</b></td></tr>
-<tr><td>classifier (Adaptive-RAG style)</td><td>0.687</td><td>14.4</td><td>0.680</td><td>0.278</td><td>19.0</td><td>0.269</td><td>0.738</td><td>11.1</td><td>0.733</td></tr>
-<tr><td>reward regression</td><td>0.730</td><td>14.9</td><td>0.723</td><td>0.367</td><td>22.5</td><td>0.355</td><td>0.747</td><td>11.5</td><td>0.741</td></tr>
-<tr><td>LinUCB (mean of 10 seeds)</td><td>0.713</td><td>14.8</td><td>0.705</td><td>0.351</td><td>22.3</td><td>0.340</td><td>0.724</td><td>11.3</td><td>0.718</td></tr>
-<tr><td>lin. &epsilon;-greedy (10 seeds)</td><td>0.715</td><td>14.8</td><td>0.708</td><td>0.358</td><td>22.4</td><td>0.347</td><td>0.725</td><td>11.3</td><td>0.719</td></tr>
-<tr><td>LLM zero-shot</td><td>0.710</td><td>477</td><td>0.472</td><td>0.317</td><td>424</td><td>0.105</td><td>0.712</td><td>413</td><td>0.505</td></tr>
-<tr><td>Q-learning cascade</td><td>0.716</td><td>9.0</td><td>0.711</td><td>0.364</td><td>20.5</td><td>0.354</td><td>0.751</td><td>11.5</td><td>0.746</td></tr>
-<tr class="fix"><td><i>oracle (upper bound)</i></td><td>0.799</td><td>5.0</td><td>0.797</td><td>0.444</td><td>12.8</td><td>0.437</td><td>0.851</td><td>4.0</td><td>0.849</td></tr>
+<tr class="fix"><td>always-BM25</td><td>0.684</td><td>0.6</td><td>0.684</td><td>0.244</td><td>0.7</td><td>0.244</td><td>0.718</td><td>0.4</td><td>0.718</td></tr>
+<tr class="fix"><td>always-dense</td><td>0.701</td><td>14.6</td><td>0.693</td><td><b>0.375</b></td><td>22.4</td><td><b>0.363</b></td><td>0.721</td><td>11.2</td><td>0.716</td></tr>
+<tr class="fix"><td>always-hybrid</td><td><b>0.738</b></td><td>15.3</td><td><b>0.730</b></td><td>0.353</td><td>23.3</td><td>0.341</td><td>0.743</td><td>11.6</td><td>0.737</td></tr>
+<tr><td>rules</td><td>0.723</td><td>11.7</td><td>0.717</td><td>0.349</td><td>22.2</td><td>0.338</td><td><b>0.778</b></td><td>5.7</td><td><b>0.775</b></td></tr>
+<tr><td>classifier (Adaptive-RAG style)</td><td>0.687</td><td>14.4</td><td>0.680</td><td>0.278</td><td>19.0</td><td>0.269</td><td>0.755</td><td>11.1</td><td>0.749</td></tr>
+<tr><td>reward regression</td><td>0.730</td><td>14.9</td><td>0.723</td><td>0.367</td><td>22.5</td><td>0.355</td><td>0.760</td><td>11.5</td><td>0.755</td></tr>
+<tr><td>BM25-first regression</td><td>0.734</td><td>15.0</td><td>0.726</td><td>0.368</td><td>23.1</td><td>0.356</td><td>0.758</td><td>11.5</td><td>0.752</td></tr>
+<tr><td>LinUCB (mean of 10 seeds)</td><td>0.713</td><td>14.8</td><td>0.705</td><td>0.351</td><td>22.3</td><td>0.340</td><td>0.732</td><td>11.3</td><td>0.726</td></tr>
+<tr><td>lin. &epsilon;-greedy (10 seeds)</td><td>0.715</td><td>14.8</td><td>0.708</td><td>0.358</td><td>22.4</td><td>0.347</td><td>0.736</td><td>11.3</td><td>0.731</td></tr>
+<tr><td>LLM zero-shot</td><td>0.710</td><td>477</td><td>0.472</td><td>0.317</td><td>424</td><td>0.105</td><td>0.724</td><td>413</td><td>0.518</td></tr>
+<tr><td>Q-learning cascade</td><td>0.716</td><td>9.0</td><td>0.711</td><td>0.364</td><td>20.5</td><td>0.354</td><td>0.761</td><td>11.5</td><td>0.755</td></tr>
+<tr class="fix"><td><i>oracle (upper bound)</i></td><td>0.799</td><td>5.0</td><td>0.797</td><td>0.444</td><td>12.8</td><td>0.437</td><td>0.863</td><td>4.1</td><td>0.860</td></tr>
 </table>
 <figure><img src="../results/figures/oracle_gap.png" style="width:72%">
 <figcaption>Figure 1. The headroom is large (orange vs grey), but the best router closes little of it: none on SciFact
-and FiQA, and about a quarter on the domain corpus.</figcaption></figure>
+and FiQA, and about 30% on the domain corpus.</figcaption></figure>
 
 <figure><img src="../results/figures/delta_vs_hybrid.png">
 <figcaption>Figure 2. Reward difference to always-hybrid with 95% paired-bootstrap CI. On the domain corpus, rules
-(+0.033), Q-learning (+0.019) and reward regression (+0.015) are ahead, but every CI touches zero. On SciFact every router is
+(+0.038), Q-learning (+0.018) and reward regression (+0.018) are ahead; only reward regression's CI clears zero, and only just. On SciFact every router is
 behind hybrid. The context-free &epsilon;-greedy on FiQA simply converges to always-dense.</figcaption></figure>
 
 <figure><img src="../results/figures/tradeoff_summary.png">
@@ -188,22 +198,27 @@ to the right of everything else.</figcaption></figure>
 
 <h3>6.2 Answers to the research questions</h3>
 <p><b>RQ1: mostly no.</b> On SciFact, hybrid is best and no router reaches it. On FiQA, dense is best, and reward
-regression (&minus;0.008 nDCG) and Q-learning (&minus;0.011) come close but do not pass it. Only on the domain corpus do routers beat
-every fixed retriever: rules gain +0.030 nDCG@10 over hybrid (CI [&minus;0.012, +0.072]) and save 5.9&nbsp;ms per
-question (CI [&minus;6.7, &minus;5.0]). The latency saving is significant. The quality gain is not.</p>
-<p><b>RQ2.</b> Ranked by reward and averaged over the three datasets: rules &asymp; Q-learning &asymp; reward regression
-&gt; bandits &gt; classifier &gt;&gt; LLM. The <b>reflex agent wins where a strong, known signal exists</b>
-(identifiers in the domain corpus: BM25 gets 0.873 nDCG on identifier questions and dense gets 0.762, while on
-paraphrased questions dense gets 0.641 and BM25 gets 0.537). The <b>Q-learning cascade</b> is the best learned agent. It uses a
-<i>post</i>-retrieval signal (how confident the first retriever looks), which the one-shot bandits do not have.</p>
-<p><b>RQ3: transfer is mixed.</b> LinUCB trained on FiQA and tested on the domain corpus scores 0.760 nDCG (above
-hybrid's 0.732), because it learned "BM25 when an identifier is present". Trained on the domain corpus and applied to SciFact,
-it falls back to hybrid for 99% of questions. The classifier's bias toward BM25 transfers to every target (72&ndash;100% BM25), which
+regression (&minus;0.008 nDCG), BM25-first regression (&minus;0.007) and Q-learning (&minus;0.011) come close but do not pass it.
+Only on the domain corpus do routers beat every fixed retriever: rules gain +0.035 nDCG@10 over hybrid (CI [&minus;0.008, +0.079])
+and save 6.0&nbsp;ms per question (CI [&minus;6.9, &minus;5.1]). The latency saving is significant. The quality gain is not.
+Reward regression is the one router whose reward CI against hybrid excludes zero (+0.018, CI [+0.000, +0.037]), but
+the Wilcoxon test disagrees (p&nbsp;=&nbsp;0.39), and with about ten routers compared it would not survive a
+multiple-comparison correction. We do not count it as a win.</p>
+<p><b>RQ2.</b> Ranked by reward and averaged over the three datasets: BM25-first regression &asymp; reward regression &asymp;
+rules &asymp; Q-learning (all four within 0.005) &gt; bandits &gt; classifier &gt;&gt; LLM. The <b>reflex agent wins where a strong, known signal exists</b>
+(identifiers in the domain corpus: BM25 gets 0.874 nDCG on identifier questions and dense gets 0.767, while on
+paraphrased questions dense gets 0.670 and BM25 gets 0.546). <b>Does a post-retrieval signal help?</b> We expected so,
+because the Q-learning cascade, which looks at the first result list, did well in earlier runs. The BM25-first router tests
+it directly: adding the four BM25-confidence features to the same reward regression changes reward by +0.004 (SciFact),
++0.001 (FiQA) and &minus;0.003 (domain). So BM25's own confidence does not reveal which retriever will win either.</p>
+<p><b>RQ3: transfer is mixed.</b> LinUCB trained on FiQA and tested on the domain corpus scores 0.772 nDCG (above
+hybrid's 0.743), because it learned "BM25 when an identifier is present". Trained on the domain corpus and applied to SciFact,
+it never picks hybrid and scores 0.698, 0.04 below always-hybrid. The classifier's bias toward BM25 transfers to every target (73&ndash;100% BM25), which
 is a domain-bias failure in NIST terms.</p>
 
 <h3>6.3 Why learning does not help more: our critique</h3>
 <div class="box"><b>1. Ties poison hard labels.</b> All three actions get the same nDCG@10 on 58% (SciFact), 40% (FiQA) and
-44% (domain) of training questions. On SciFact and the domain corpus most ties are "all three put the gold document at rank 1" (48% and 35% of all
+43% (domain) of training questions. On SciFact and the domain corpus most ties are "all three put the gold document at rank 1" (48% and 35% of all
 questions); on FiQA most are "none found anything in the top 10" (30%). With a latency cost, every tie becomes the label BM25, so the Adaptive-RAG-style classifier
 learns "almost always BM25" (96% on SciFact) and loses 0.05&ndash;0.07 reward to hybrid on SciFact and FiQA. Regressing the reward itself avoids this
 (+0.04 on SciFact, +0.09 on FiQA over the classifier).</div>
@@ -211,10 +226,10 @@ learns "almost always BM25" (96% on SciFact) and loses 0.05&ndash;0.07 reward to
 regression, the ceiling for a linear policy on our features, recovers almost none of the 0.06&ndash;0.12 oracle gap on the
 BEIR sets. Which retriever happens to rank the one gold abstract first depends on the documents, not on the question
 text. Pre-retrieval features are known to be weak predictors [11]. Our ablation agrees: dropping a feature group changes
-LinUCB by at most &plusmn;0.03 and sometimes helps.</div>
+LinUCB by at most &plusmn;0.04 and sometimes helps. Adding BM25-confidence features (the BM25-first router) does not help either.</div>
 <div class="box"><b>3. Bandits are sample-hungry and the arms are close.</b> The arm gaps are a few hundredths of
-nDCG, while, when the arms disagree, a single question's nDCG@10 differs by 0.36&ndash;0.46 between the best and worst arm. With 150&ndash;1,000 training questions, LinUCB's estimates stay noisy:
-the seed standard deviation is 0.007&ndash;0.022 reward, as large as the gaps themselves. The cumulative reward stays below
+nDCG, while, when the arms disagree, a single question's nDCG@10 differs by 0.36&ndash;0.46 between the best and worst arm. With 141&ndash;1,000 training questions, the bandits' estimates stay noisy:
+the seed standard deviation is 0.006&ndash;0.023 reward, as large as the gaps themselves. The cumulative reward stays below
 the best fixed arm (Figure 4).</div>
 <div class="box"><b>4. The LLM router fails the cost test, not the quality test.</b> Its picks are reasonable: oracle
 agreement of 41&ndash;61%, and nDCG close to the fixed retrievers. But one llama3.1 call takes 410&ndash;480&nbsp;ms against
@@ -233,15 +248,16 @@ domain questions without an identifier (0.16), where BM25 and dense disagree mos
 degrade to a single action.</li>
 <li><b>Latency tail.</b> p95 is 12&ndash;28&nbsp;ms for every retrieval router and about 500&nbsp;ms for the LLM router. The tail
 comes from the embedding call, not the search.</li>
-<li><b>Faithfulness</b> (20 answers per dataset, llama3.1 as judge). 80% of answers are faithful on the domain corpus,
+<li><b>Faithfulness</b> (20 answers per dataset, llama3.1 as judge). 90% of answers are faithful on the domain corpus,
 60% on FiQA and 25% on SciFact. SciFact "questions" are claims, so the generator often declines or overreaches. The judge
 belongs to the same model family as the generator, so these numbers are optimistic.</li>
 </ul>
 
 <h2>7. Limitations</h2>
 <ul>
-<li>Domain questions are LLM-generated from a single gold passage. Other passages may also answer them (false
-negatives), and generated questions echo the passage wording, which favours BM25.</li>
+<li>Domain questions are LLM-generated from a single gold passage. We removed 18 bad ones by hand, but other
+passages may still answer some of them (false negatives), and generated questions echo the passage wording, which favours BM25.
+The domain test set is small (141 questions), so its CIs are wide.</li>
 <li>Latency is measured on one machine with the embedder on the GPU. With a CPU embedder the price of dense search,
 and the value of routing, would be much higher.</li>
 <li>Results use one value of &lambda; for the tables. The sweep is in <code>results/main_results.csv</code>.
@@ -252,23 +268,25 @@ Q-learning is reported for a single seed.</li>
 <h2>8. Conclusion</h2>
 <p>Per-question retrieval routing has a large theoretical upside (+0.06 to +0.12 nDCG@10), but question-level features
 reveal little of it. A simple reflex rule ("identifier &rarr; BM25") is the most useful router we found, and it should be
-the baseline any learned router must beat. Learning works best when the agent may look at the first retrieval
-before deciding (the Q-learning cascade), which points to post-retrieval confidence as the right state for future work.
+the baseline any learned router must beat. We also tested the natural fix, letting the agent look at the BM25 result list before
+deciding, and it did not help: the signal that separates the retrievers is in the documents, not in the question or in BM25's
+scores. Future work should give the router a stronger relevance signal, for example a small cross-encoder score on the top
+results, and charge it for that cost.
 The industry habit of "always hybrid" is hard to beat, but on BEIR it is not always right (dense wins on FiQA), and on the
 domain corpus routing gives equal or better quality at half the latency.</p>
 
 <h2>9. Team contributions</h2>
 <table>
 <tr><th class="l">Member</th><th class="l">Contribution (code in <code>src/arr/</code>)</th></tr>
-<tr><td>Madi Mussabekov</td><td class="l">Team lead and integration; state features; &epsilon;-greedy, linear &epsilon;-greedy, LinUCB; Q-learning MDP; experiment runner and CLI (<code>features.py, bandits.py, qlearning.py, experiments.py, cli.py</code>)</td></tr>
-<tr><td>Azat Amen</td><td class="l">BEIR loaders, domain corpus chunking, question generation and review sheet (<code>data.py</code>)</td></tr>
+<tr><td>Madi Mussabekov</td><td class="l">Team lead and integration; state features; &epsilon;-greedy, linear &epsilon;-greedy, LinUCB; BM25-first routers; Q-learning MDP; experiment runner and CLI (<code>features.py, bandits.py, qlearning.py, experiments.py, cli.py</code>)</td></tr>
+<tr><td>Azat Amen</td><td class="l">BEIR loaders, domain corpus chunking, question generation, LLM check and review of the questions (<code>data.py</code>)</td></tr>
 <tr><td>Altair Kabdrakhmanov</td><td class="l">BM25, dense, hybrid RRF, PRF reformulation, answer generation, Ollama client (<code>retrieval.py, llm.py</code>)</td></tr>
 <tr><td>Azat Abutalifov</td><td class="l">Metrics, oracle table, reward, bootstrap and Wilcoxon tests, summary figures (<code>evaluation.py, report_figures.py</code>)</td></tr>
 <tr><td>Aslanbek Assylbekov</td><td class="l">Rule-based reflex router, Adaptive-RAG-style classifier, reward-regression router (<code>routers/rules.py, routers/classifier.py</code>)</td></tr>
 <tr><td>Shyngys Utzhanov</td><td class="l">LLM zero-shot router, Streamlit demo, NIST AI RMF reliability check (<code>routers/llm_router.py, reliability.py, app/</code>)</td></tr>
 </table>
-<p><b>Reproducibility.</b> <code>run.bat setup</code>, <code>run.bat prepare --questions 300</code>,
-<code>run.bat experiment</code>, <code>run.bat reliability</code>. The test cases are in <code>tests/</code> (23 unit tests)
+<p><b>Reproducibility.</b> <code>run.bat setup</code>, <code>run.bat prepare --questions 300</code>, review <code>spot_check.csv</code>,
+<code>run.bat experiment</code>, <code>run.bat reliability</code>. The test cases are in <code>tests/</code> (24 unit tests)
 and all result tables are in <code>results/</code>. Any router can be re-run with new parameters, for example
 <code>run.bat run -d fiqa -r linucb --lam 0.1 --alpha 1.0</code>.</p>
 

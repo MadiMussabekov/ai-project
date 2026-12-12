@@ -44,6 +44,10 @@ class Env:
         self.fx = FeatureExtractor(self.retriever.bm25, groups).fit(list(self.train["query"]), self.Vtr)
         self.Xtr = self.fx.transform(list(self.train["query"]), self.Vtr)
         self.Xte = self.fx.transform(list(self.test["query"]), self.Vte)
+        # BM25-first variant: same features plus the confidence of the BM25 list.
+        self.fx_pr = FeatureExtractor(self.retriever.bm25, (*groups, "bm25conf")).fit(list(self.train["query"]), self.Vtr)
+        self.Xtr_pr = self.fx_pr.transform(list(self.train["query"]), self.Vtr)
+        self.Xte_pr = self.fx_pr.transform(list(self.test["query"]), self.Vte)
 
 
 def decision_overhead(router, choices: np.ndarray, table: pd.DataFrame) -> np.ndarray:
@@ -58,7 +62,40 @@ def decision_overhead(router, choices: np.ndarray, table: pd.DataFrame) -> np.nd
         over = router.per_query_overhead()
     if getattr(router, "uses_embedding", False):
         over = over + np.where(choices == ACTIONS.index("bm25"), table["t_embed"].to_numpy(), 0.0)
+    if getattr(router, "bm25_first", False):
+        # BM25 already ran to compute its confidence: free if the router keeps BM25
+        # or picks hybrid (which reuses it), wasted if it switches to dense.
+        over = over + np.where(choices == ACTIONS.index("dense"), table["t_bm25"].to_numpy(), 0.0)
     return over
+
+
+class _PostRetrieval:
+    """Wrap a router so it reads the BM25-first feature matrix (Xtr_pr / Xte_pr)."""
+
+    bm25_first = True
+
+    def __init__(self, inner, name):
+        self.inner, self.name = inner, name
+        self.uses_embedding = inner.uses_embedding
+
+    def fit(self, X, table, lam):
+        self.inner.fit(X, table, lam)
+        return self
+
+    def choose(self, X, texts):
+        return self.inner.choose(X, texts)
+
+    def overhead_ms(self):
+        return self.inner.overhead_ms()
+
+    def explain(self, x, text):
+        return self.inner.explain(x, text)
+
+
+def post_retrieval_routers(env: Env, lam: float, seed: int = SEED):
+    """BM25-first routers: they run BM25 (about 0.5 ms), read its confidence, then decide."""
+    return [_PostRetrieval(RewardRegressionRouter(), "bm25-first regression").fit(env.Xtr_pr, env.train, lam),
+            _PostRetrieval(BanditRouter("linucb", alpha=0.5, seed=seed), "bm25-first linucb").fit(env.Xtr_pr, env.train, lam)]
 
 
 def make_routers(env: Env, lam: float, seed: int = SEED, with_llm: bool = True):
@@ -69,6 +106,7 @@ def make_routers(env: Env, lam: float, seed: int = SEED, with_llm: bool = True):
           BanditRouter("eps-greedy", eps=0.1, seed=seed).fit(env.Xtr, env.train, lam),
           BanditRouter("lin-eps-greedy", eps=0.1, seed=seed).fit(env.Xtr, env.train, lam),
           BanditRouter("linucb", alpha=0.5, seed=seed).fit(env.Xtr, env.train, lam)]
+    r += post_retrieval_routers(env, lam, seed)
     if with_llm:
         r.append(LLMRouter(cache_name=env.name))
     r.append(OracleRouter(env.test, lam))
@@ -80,7 +118,7 @@ def run_routers(env: Env, lam: float, seed: int = SEED, with_llm: bool = True):
     rows, perq = [], {}
     texts = list(env.test["query"])
     for router in make_routers(env, lam, seed, with_llm):
-        ch = router.choose(env.Xte, texts)
+        ch = router.choose(env.Xte_pr if getattr(router, "bm25_first", False) else env.Xte, texts)
         over = decision_overhead(router, ch, env.test)
         m = evaluate_choices(env.test, ch, lam, over)
         rows.append({"dataset": env.name, "lambda": lam, "router": router.name, **m,
@@ -93,7 +131,7 @@ def run_routers(env: Env, lam: float, seed: int = SEED, with_llm: bool = True):
     return rows, perq
 
 
-LEARNED = ["rules", "classifier", "reward-regression", "eps-greedy", "lin-eps-greedy", "linucb", "llm-zero-shot", "q-learning (MDP)"]
+LEARNED = ["rules", "classifier", "reward-regression", "bm25-first regression", "bm25-first linucb", "eps-greedy", "lin-eps-greedy", "linucb", "llm-zero-shot", "q-learning (MDP)"]
 FIXED = ["always-bm25", "always-dense", "always-hybrid"]
 
 

@@ -947,153 +947,144 @@ qid,query,chosen,oracle,ndcg_loss,qtype,ident,dataset
 11039,Pay off credit card debt or earn employer 401(k) match?,bm25,dense,0.24390331138078206,statement,False,fiqa
 11054,Short Term Capital Gains tax vs. IRA Withdrawal Tax w/o Quarterly Est. Taxes,bm25,bm25,0.0,statement,False,fiqa
 11088,Am I required to have a lawyer create / oversee creation of my will?,hybrid,dense,0.36907024642854247,statement,False,fiqa
-pd090,What is the return value of asyncio.Task.cancelled()?,dense,dense,0.0,what,True,pydocs
-pd043,How do I automatically create both a positive and a negative option for a boolean flag?,bm25,bm25,0.0,how,False,pydocs
+pd090,What is the return value of asyncio.Task.cancelled()?,hybrid,dense,0.022873853774688868,what,True,pydocs
+pd043,How do I automatically create both a positive and a negative option for a boolean flag?,hybrid,bm25,0.5693234419266069,how,False,pydocs
 pd117,How do I make sure my SSL connection is properly set up before reading or writing data?,hybrid,dense,0.36907024642854247,how,False,pydocs
-pd202,bytes.title(),dense,dense,0.0,statement,True,pydocs
+pd202,bytes.title(),hybrid,dense,0.0,statement,True,pydocs
 pd299,How can I safely pass arguments to a batch file on Windows without it being interpreted by the system shell?,hybrid,bm25,0.0,how,False,pydocs
-pd254,What is the formula for the Standard Score using the NormalDist object?,bm25,bm25,0.0,what,True,pydocs
-pd086,"create_decimal_from_float(f, /) function behavior",dense,bm25,0.5693234419266069,statement,True,pydocs
+pd254,What is the formula for the Standard Score using the NormalDist object?,hybrid,bm25,0.0,what,True,pydocs
+pd086,"create_decimal_from_float(f, /) function behavior",hybrid,bm25,0.36907024642854247,statement,True,pydocs
 pd278,What is the default stream used by unittest.TextTestRunner?,hybrid,bm25,0.0,what,True,pydocs
-pd220,What is the difference between os.rename() and os.replace()?,dense,bm25,0.0,what,True,pydocs
-pd204,What is the meaning of os.TFD_NONBLOCK?,dense,bm25,0.36907024642854247,what,True,pydocs
-pd145,"How do I set a timer to fire at a specific time in the future, rather than after a certain number of seconds?",bm25,bm25,0.0,how,False,pydocs
-pd222,What is the return value of SSLSocket.shared_ciphers()?,bm25,bm25,0.0,what,True,pydocs
-pd058,What is the purpose of the encoding parameter in subprocess.getoutput()?,bm25,bm25,0.0,what,True,pydocs
-pd245,How do I calculate the product of all numbers in a list?,bm25,dense,0.36907024642854247,how,False,pydocs
-pd050,What is the purpose of io.text_encoding() when encoding is None?,dense,bm25,0.36907024642854247,what,True,pydocs
-pd039,What happens to archives created with older versions of the tarfile module when I try to extract them with the default settings in a newer version?,hybrid,dense,0.0,what,False,pydocs
-pd075,How do I categorize groups of characters in a string to prepare it for a compiler or interpreter?,bm25,bm25,0.0,how,False,pydocs
-pd274,How to implement __setstate__ in a TextReader class?,bm25,dense,0.36907024642854247,how,True,pydocs
+pd220,What is the difference between os.rename() and os.replace()?,hybrid,bm25,0.0,what,True,pydocs
+pd204,What is the meaning of os.TFD_NONBLOCK?,hybrid,bm25,0.0,what,True,pydocs
+pd145,"How do I set a timer to fire at a specific time in the future, rather than after a certain number of seconds?",dense,bm25,0.0,how,False,pydocs
+pd222,What is the return value of SSLSocket.shared_ciphers()?,hybrid,bm25,0.0,what,True,pydocs
+pd058,What is the purpose of the encoding parameter in subprocess.getoutput()?,hybrid,bm25,0.0,what,True,pydocs
+pd245,How do I calculate the product of all numbers in a list?,hybrid,dense,0.36907024642854247,how,False,pydocs
+pd050,What is the purpose of io.text_encoding() when encoding is None?,hybrid,bm25,0.0,what,True,pydocs
+pd039,What happens to archives created with older versions of the tarfile module when I try to extract them with the default settings in a newer version?,dense,dense,0.0,what,False,pydocs
+pd075,How do I categorize groups of characters in a string to prepare it for a compiler or interpreter?,dense,bm25,0.0,how,False,pydocs
+pd274,How to implement __setstate__ in a TextReader class?,hybrid,dense,0.36907024642854247,how,True,pydocs
 pd289,How can I temporarily replace a module or class with a mock object in my tests?,hybrid,dense,0.31546487678572877,how,False,pydocs
 pd149,What happens when a socket operation takes too long and I've set a timeout?,dense,dense,0.0,what,False,pydocs
-pd197,What happens to the type information of a generic class when it's used in a way that's different from how it was defined?,dense,dense,0.0,what,False,pydocs
 pd188,What is the effect of exist_ok=True in Path.touch()?,hybrid,bm25,0.0,what,True,pydocs
-pd004,How to use catch_warnings context manager with async functions?,dense,bm25,0.06932344192660694,how,True,pydocs
 pd037,How can I prevent my Python script from abbreviating long option names when parsing arguments?,bm25,bm25,0.0,how,False,pydocs
-pd056,What is the effect of passing eager_start=None to asyncio.create_task()?,bm25,bm25,0.0,what,True,pydocs
+pd056,What is the effect of passing eager_start=None to asyncio.create_task()?,hybrid,bm25,0.0,what,True,pydocs
 pd144,What is the difference between prefixmatch() and match() in Python's re module?,dense,bm25,0.04382375083885143,what,True,pydocs
-pd011,How do I create a method that behaves like a normal function when used as a method?,bm25,bm25,0.0,how,False,pydocs
-pd105,How can I customize the way JSON numbers are decoded?,bm25,bm25,0.0,how,False,pydocs
+pd011,How do I create a method that behaves like a normal function when used as a method?,hybrid,bm25,0.0,how,False,pydocs
+pd105,How can I customize the way JSON numbers are decoded?,hybrid,bm25,0.18453512321427123,how,False,pydocs
 pd080,What is the meaning of the SIMPLE flag in inspect.BufferFlags?,dense,bm25,0.0,what,True,pydocs
-pd239,How do I create a new ZIP archive from files on my computer?,dense,dense,0.0,how,False,pydocs
-pd200,os.path.samefile() function implementation on Windows,dense,bm25,0.0,statement,True,pydocs
-pd081,What happens after all tests in a class have finished running?,bm25,dense,0.6309297535714575,what,False,pydocs
-pd120,What is the purpose of asyncio.TaskGroup.cancel()?,bm25,hybrid,0.11314719276545837,what,True,pydocs
-pd025,"How can I call a special method that belongs to a class, but can also be called on an instance of that class?",bm25,dense,0.6309297535714575,how,False,pydocs
+pd239,How do I create a new ZIP archive from files on my computer?,hybrid,dense,0.36907024642854247,how,False,pydocs
+pd200,os.path.samefile() function implementation on Windows,hybrid,bm25,0.0,statement,True,pydocs
+pd081,What happens after all tests in a class have finished running?,hybrid,dense,0.13092975357145753,what,False,pydocs
+pd120,What is the purpose of asyncio.TaskGroup.cancel()?,hybrid,hybrid,0.0,what,True,pydocs
+pd025,"How can I call a special method that belongs to a class, but can also be called on an instance of that class?",hybrid,dense,0.13092975357145753,how,False,pydocs
 pd206,What is the purpose of the `elements()` method in a Counter object?,dense,dense,0.0,what,True,pydocs
-pd127,What happens to a path's meaning when I remove the trailing separator?,dense,bm25,1.0,what,False,pydocs
-pd131,"How can I measure the time it takes for a specific piece of code to run, while also setting up some variables that are used in that code?",bm25,dense,0.6309297535714575,how,False,pydocs
-pd092,What is the type of the 'arguments' attribute in BoundArguments in Python 3.9?,dense,bm25,0.0,what,True,pydocs
-pd066,How to customize Unpickler.find_class()?,bm25,bm25,0.0,how,True,pydocs
+pd127,What happens to a path's meaning when I remove the trailing separator?,bm25,bm25,0.0,what,False,pydocs
+pd131,"How can I measure the time it takes for a specific piece of code to run, while also setting up some variables that are used in that code?",dense,dense,0.0,how,False,pydocs
+pd092,What is the type of the 'arguments' attribute in BoundArguments in Python 3.9?,bm25,bm25,0.0,what,True,pydocs
+pd066,How to customize Unpickler.find_class()?,hybrid,bm25,0.0,how,True,pydocs
 pd078,What is the purpose of os.environb in Python?,hybrid,bm25,0.0,what,True,pydocs
 pd091,How can I modify the contents of a BytesIO object without having to copy the data?,hybrid,bm25,0.0,how,True,pydocs
-pd166,How to use discover in unittest with a package name like 'myproject.subpackage.test'?,hybrid,bm25,0.0,how,True,pydocs
-pd136,"What is the purpose of sys.remote_exec(pid, script)?",dense,dense,0.0,what,True,pydocs
+pd166,How to use discover in unittest with a package name like 'myproject.subpackage.test'?,bm25,bm25,0.0,how,True,pydocs
+pd136,"What is the purpose of sys.remote_exec(pid, script)?",hybrid,dense,0.36907024642854247,what,True,pydocs
 pd288,How to use unittest.FunctionTestCase to wrap an existing test function?,hybrid,bm25,0.0,how,True,pydocs
-pd097,How do I rotate the digits of a number to the left or right by a certain number of places?,bm25,bm25,0.0,how,False,pydocs
-pd072,assertRaisesRegex() usage,dense,bm25,0.0,statement,True,pydocs
-pd082,What is the meaning of st_file_attributes on Windows systems?,dense,bm25,0.0,what,True,pydocs
+pd097,How do I rotate the digits of a number to the left or right by a certain number of places?,dense,bm25,0.0,how,False,pydocs
+pd072,assertRaisesRegex() usage,hybrid,bm25,0.0,statement,True,pydocs
+pd082,What is the meaning of st_file_attributes on Windows systems?,hybrid,bm25,0.0,what,True,pydocs
 pd141,How do I add extra information to a type annotation without disabling type checking?,hybrid,dense,0.0,how,False,pydocs
-pd061,"Can I share data between different threads in a program, or will each thread have its own separate data?",dense,bm25,0.6309297535714575,yesno,False,pydocs
-pd101,How do I left-justify a numeric value when formatting a string?,bm25,bm25,0.0,how,False,pydocs
-pd246,How to set a custom LogRecord factory in Python?,dense,bm25,0.13092975357145753,how,True,pydocs
-pd180,How to use the warn() function in Python?,dense,hybrid,0.13092975357145753,how,True,pydocs
-pd228,How to use the fallback argument with config.get() method in configparser?,dense,dense,0.0,how,True,pydocs
-pd178,How to cancel an asyncio task using asyncio.run_coroutine_threadsafe()?,dense,bm25,0.0,how,True,pydocs
-pd248,What is the meaning of sys.argv[0] in a Python script?,hybrid,bm25,0.36907024642854247,what,True,pydocs
+pd101,How do I left-justify a numeric value when formatting a string?,hybrid,bm25,0.0,how,False,pydocs
+pd246,How to set a custom LogRecord factory in Python?,hybrid,bm25,0.0,how,True,pydocs
+pd180,How to use the warn() function in Python?,hybrid,hybrid,0.0,how,True,pydocs
+pd228,How to use the fallback argument with config.get() method in configparser?,hybrid,dense,0.0,how,True,pydocs
+pd178,How to cancel an asyncio task using asyncio.run_coroutine_threadsafe()?,hybrid,bm25,0.0,how,True,pydocs
+pd248,What is the meaning of sys.argv[0] in a Python script?,bm25,bm25,0.0,what,True,pydocs
 pd240,What is the format of the ciphersuites argument in SSLContext.set_ciphersuites()?,hybrid,bm25,0.0,what,True,pydocs
-pd193,How can I make a thread wait for a specific condition to be met?,bm25,dense,0.2890648263178879,how,False,pydocs
+pd193,How can I make a thread wait for a specific condition to be met?,dense,dense,0.0,how,False,pydocs
 pd191,How can I temporarily stop seeing warnings when I know they're safe to ignore?,dense,bm25,0.0,how,False,pydocs
-pd030,What is the effect of calling getresponse() if an exception was raised?,bm25,bm25,0.0,what,True,pydocs
-pd189,How can I check if a certain word is followed by another word in a string?,dense,hybrid,0.20025319549806447,how,False,pydocs
-pd296,What is the default value of the fallback parameter in shutil.get_terminal_size()?,dense,bm25,0.0,what,True,pydocs
+pd030,What is the effect of calling getresponse() if an exception was raised?,hybrid,bm25,1.0,what,True,pydocs
+pd189,How can I check if a certain word is followed by another word in a string?,hybrid,hybrid,0.0,how,False,pydocs
+pd296,What is the default value of the fallback parameter in shutil.get_terminal_size()?,hybrid,bm25,0.0,what,True,pydocs
 pd054,What is the format of the stat information returned by os.stat(path)?,hybrid,bm25,0.43067655807339306,what,True,pydocs
-pd003,How do I get the day of the week from a date in Python?,dense,bm25,0.0,how,False,pydocs
 pd077,How do I write the column headers to the CSV file?,hybrid,dense,0.2975964202381242,how,False,pydocs
 pd085,What should I do if a URL doesn't match any specific handler?,dense,hybrid,0.0671423607901343,what,False,pydocs
 pd053,How do I extract all files from a zip archive to a specific directory?,dense,dense,0.0,how,False,pydocs
-pd122,How to customize pickling of a class using `pickle.Pickler`?,hybrid,bm25,0.6437928128919779,how,True,pydocs
+pd122,How to customize pickling of a class using `pickle.Pickler`?,bm25,bm25,0.0,how,True,pydocs
 pd055,"How do I calculate the median age in a grouped age distribution, where people are assumed to be evenly distributed within each age group?",bm25,bm25,0.0,how,False,pydocs
-pd143,How can I create a custom list-like class in Python that can inherit from an existing class and add new behaviors to lists?,hybrid,bm25,0.0,how,False,pydocs
+pd143,How can I create a custom list-like class in Python that can inherit from an existing class and add new behaviors to lists?,bm25,bm25,0.0,how,False,pydocs
 pd171,What happens if I try to parse a date string with a day that doesn't exist for a given month?,dense,hybrid,0.055177191444040985,what,False,pydocs
-pd262,What is the difference between server_name_callback and sni_callback in SSL contexts?,bm25,bm25,0.0,what,True,pydocs
-pd150,"issubclass(obj, typing.Union[int, str])",dense,bm25,0.0,statement,True,pydocs
+pd262,What is the difference between server_name_callback and sni_callback in SSL contexts?,hybrid,bm25,0.0,what,True,pydocs
+pd150,"issubclass(obj, typing.Union[int, str])",hybrid,bm25,0.0,statement,True,pydocs
 pd194,How to use sqlite3.connect() to create a database connection?,hybrid,bm25,0.5,how,True,pydocs
 pd297,"What are the different ways to start a new process in Python, and how do they affect the resources inherited by the child process?",hybrid,bm25,0.0,what,False,pydocs
-pd234,How to redirect sys.stderr output to a file?,dense,bm25,0.0,how,True,pydocs
-pd018,What is the return value of barrier.wait()?,dense,bm25,0.0,what,True,pydocs
-pd223,How can I customize the way JSON data is encoded and decoded in Python?,bm25,dense,0.3333333333333333,how,False,pydocs
-pd010,What is the meaning of the flags argument in os.preadv()?,dense,bm25,0.36907024642854247,what,True,pydocs
-pd229,What does the return code mean when I run a command with the shell enabled?,dense,dense,0.0,what,False,pydocs
-pd284,What is the difference between random.randrange and random.randint in Python?,bm25,bm25,0.0,what,True,pydocs
-pd172,What is the effect of removing a file from the directory after creating the iterator for Path.iterdir()?,hybrid,bm25,0.0,what,True,pydocs
-pd096,What does WIFSTOPPED() return if the waitpid() call was done using WUNTRACED option?,bm25,bm25,0.0,what,True,pydocs
-pd068,What is the default value of the skipkeys parameter in json.dump()?,dense,bm25,0.36907024642854247,what,True,pydocs
+pd234,How to redirect sys.stderr output to a file?,hybrid,bm25,0.0,how,True,pydocs
+pd018,What is the return value of barrier.wait()?,hybrid,bm25,0.0,what,True,pydocs
+pd223,How can I customize the way JSON data is encoded and decoded in Python?,hybrid,dense,0.0,how,False,pydocs
+pd010,What is the meaning of the flags argument in os.preadv()?,hybrid,bm25,0.0,what,True,pydocs
+pd229,What does the return code mean when I run a command with the shell enabled?,hybrid,dense,0.31546487678572877,what,False,pydocs
+pd284,What is the difference between random.randrange and random.randint in Python?,hybrid,bm25,0.0,what,True,pydocs
+pd172,What is the effect of removing a file from the directory after creating the iterator for Path.iterdir()?,dense,bm25,0.6437928128919779,what,True,pydocs
+pd096,What does WIFSTOPPED() return if the waitpid() call was done using WUNTRACED option?,dense,bm25,0.0,what,True,pydocs
+pd068,What is the default value of the skipkeys parameter in json.dump()?,hybrid,bm25,0.0,what,True,pydocs
 pd013,How can I efficiently add an item to a heap and then immediately remove the smallest item?,hybrid,bm25,0.0,how,False,pydocs
-pd048,What is the effect of setting block to False in multiprocessing.Lock.acquire()?,dense,dense,0.0,what,True,pydocs
-pd212,What is the difference between using typing.Dict and dict in Python annotations?,bm25,bm25,0.0,what,True,pydocs
-pd185,What happens if I try to access a key that doesn't exist in a custom dictionary class?,dense,dense,0.0,what,False,pydocs
-pd137,What's the problem with using a self-signed certificate to secure a server?,dense,dense,0.0,what,False,pydocs
+pd048,What is the effect of setting block to False in multiprocessing.Lock.acquire()?,hybrid,dense,0.36907024642854247,what,True,pydocs
+pd212,What is the difference between using typing.Dict and dict in Python annotations?,hybrid,bm25,0.0,what,True,pydocs
+pd185,What happens if I try to access a key that doesn't exist in a custom dictionary class?,bm25,dense,1.0,what,False,pydocs
+pd137,What's the problem with using a self-signed certificate to secure a server?,bm25,dense,0.34186492725356965,what,False,pydocs
 pd023,"How do I tell a queue that a task is finished, so that other processes can know it's done and continue running?",dense,dense,0.0,how,False,pydocs
-pd263,What happens when I press Ctrl+C during a test run?,bm25,dense,0.06932344192660694,what,False,pydocs
-pd216,What is the purpose of the breakpoint() function?,bm25,bm25,0.0,what,True,pydocs
-pd260,What does the ZipInfo.date_time tuple contain?,dense,bm25,0.36907024642854247,what,True,pydocs
-pd236,"What is the purpose of the comb(n, k) function in the math module?",bm25,bm25,0.0,what,False,pydocs
-pd020,urlsplit missing_as_none=True,dense,bm25,0.43067655807339306,statement,True,pydocs
-pd165,"When I create a type variable with certain constraints, when are these constraints actually checked?",bm25,bm25,0.0,wh_other,False,pydocs
-pd084,What is the effect of the follow_symlinks argument on os.chown()?,bm25,bm25,0.0,what,True,pydocs
-pd052,What is the default optimization level of the compiler when using compile() function?,dense,bm25,0.0,what,True,pydocs
+pd263,What happens when I press Ctrl+C during a test run?,hybrid,dense,0.0,what,False,pydocs
+pd216,What is the purpose of the breakpoint() function?,hybrid,bm25,0.0,what,True,pydocs
+pd260,What does the ZipInfo.date_time tuple contain?,hybrid,bm25,0.0,what,True,pydocs
+pd236,"What is the purpose of the comb(n, k) function in the math module?",hybrid,bm25,0.0,what,False,pydocs
+pd020,urlsplit missing_as_none=True,hybrid,bm25,0.43067655807339306,statement,True,pydocs
+pd165,"When I create a type variable with certain constraints, when are these constraints actually checked?",hybrid,bm25,0.0,wh_other,False,pydocs
+pd084,What is the effect of the follow_symlinks argument on os.chown()?,hybrid,bm25,0.0,what,True,pydocs
+pd052,What is the default optimization level of the compiler when using compile() function?,hybrid,bm25,0.0,what,True,pydocs
 pd065,How do I make sure that log messages from multiple processes don't get mixed up?,dense,bm25,0.0,how,False,pydocs
-pd062,What is the effect of the recursive parameter in glob.glob()?,bm25,dense,0.5,what,True,pydocs
-pd099,What happens when a user enters an invalid argument choice?,bm25,bm25,0.0,what,False,pydocs
-pd034,What is the effect of doctest.IGNORE_EXCEPTION_DETAIL when expecting exceptions?,bm25,bm25,0.0,what,True,pydocs
-pd135,What information about the system's floating-point numbers is available?,dense,bm25,0.0,what,False,pydocs
-pd142,What is the difference between Path.stat() and Path.lstat()?,bm25,bm25,0.0,what,True,pydocs
-pd106,What is the difference between re.prefixmatch() and re.search()?,bm25,bm25,0.0,what,True,pydocs
-pd247,How do I convert a date string in a specific format to a datetime object in Python?,dense,bm25,0.0,how,False,pydocs
-pd280,What is the effect of view.ndim == 0 on len(view) in Python 3.12?,hybrid,bm25,0.0,what,True,pydocs
-pd029,How can I avoid using a flag variable to determine whether cleanup code should run?,bm25,bm25,0.0,how,False,pydocs
-pd237,What happens if I use this function with a coroutine or generator that doesn't support introspection?,dense,bm25,0.36907024642854247,what,False,pydocs
-pd283,What happens when I try to use an object in a way that doesn't match its type?,dense,dense,0.0,what,False,pydocs
+pd062,What is the effect of the recursive parameter in glob.glob()?,hybrid,dense,0.0,what,True,pydocs
+pd099,What happens when a user enters an invalid argument choice?,hybrid,bm25,0.0,what,False,pydocs
+pd034,What is the effect of doctest.IGNORE_EXCEPTION_DETAIL when expecting exceptions?,hybrid,bm25,0.0,what,True,pydocs
+pd135,What information about the system's floating-point numbers is available?,bm25,bm25,0.0,what,False,pydocs
+pd142,What is the difference between Path.stat() and Path.lstat()?,hybrid,bm25,0.36907024642854247,what,True,pydocs
+pd106,What is the difference between re.prefixmatch() and re.search()?,hybrid,bm25,0.0,what,True,pydocs
+pd247,How do I convert a date string in a specific format to a datetime object in Python?,hybrid,bm25,0.0,how,False,pydocs
+pd280,What is the effect of view.ndim == 0 on len(view) in Python 3.12?,bm25,bm25,0.0,what,True,pydocs
+pd029,How can I avoid using a flag variable to determine whether cleanup code should run?,hybrid,bm25,0.0,how,False,pydocs
+pd283,What happens when I try to use an object in a way that doesn't match its type?,bm25,dense,0.6309297535714575,what,False,pydocs
 pd265,How do I escape special characters in a string so it can be used as a pattern in a regular expression?,hybrid,bm25,0.27472256646343535,how,False,pydocs
 pd115,What happens when I try to acquire a lock that's already owned by another process or thread?,dense,bm25,0.6131471927654584,what,False,pydocs
-pd123,What happens when a certain condition is encountered during a computation?,bm25,bm25,0.0,what,False,pydocs
-pd242,What is the return type of tzinfo.dst(dt) in Python?,dense,bm25,0.6437928128919779,what,True,pydocs
+pd242,What is the return type of tzinfo.dst(dt) in Python?,hybrid,bm25,0.0,what,True,pydocs
 pd094,How to close a sqlite3.Blob object?,hybrid,bm25,0.0,how,True,pydocs
-pd192,What is the default behavior of str.split() when sep is not specified?,bm25,bm25,0.0,what,True,pydocs
-pd279,How do I get the total CPU time used by my current thread?,dense,dense,0.0,how,False,pydocs
-pd076,What is the precision of the time() function?,bm25,hybrid,0.13092975357145753,what,True,pydocs
+pd192,What is the default behavior of str.split() when sep is not specified?,hybrid,bm25,0.5,what,True,pydocs
+pd279,How do I get the total CPU time used by my current thread?,hybrid,dense,0.36907024642854247,how,False,pydocs
+pd076,What is the precision of the time() function?,hybrid,hybrid,0.0,what,True,pydocs
 pd209,How can I use the Python debugger to step through a doctest example?,hybrid,dense,0.36907024642854247,how,False,pydocs
-pd213,How can I specify the number of times each element appears in the sample?,bm25,dense,0.5,how,False,pydocs
-pd287,How can I get the arguments passed to a mock object when it was called?,bm25,dense,0.21093517368211212,how,False,pydocs
-pd268,How to include exception notes in TracebackException output?,bm25,bm25,0.0,how,True,pydocs
-pd195,How do I get the path where Python's site-specific files are installed?,dense,hybrid,0.5,how,False,pydocs
-pd176,What is the effect of setting module_relative to False in the function?,bm25,bm25,0.0,what,True,pydocs
-pd024,What is the default value of SSLContext.hostname_checks_common_name?,bm25,bm25,0.0,what,True,pydocs
-pd253,What are the main categories of exceptions in Python and how are they related to each other?,bm25,dense,0.3010299956639812,what,False,pydocs
-pd218,What are the available flags for the os.unshare function?,dense,dense,0.0,what,True,pydocs
-pd089,How do I make sure that my patching affects all parts of the code that use the object I'm trying to mock?,hybrid,dense,0.6437928128919779,how,False,pydocs
+pd213,How can I specify the number of times each element appears in the sample?,hybrid,dense,0.0,how,False,pydocs
+pd287,How can I get the arguments passed to a mock object when it was called?,hybrid,dense,0.06932344192660694,how,False,pydocs
+pd268,How to include exception notes in TracebackException output?,hybrid,bm25,0.0,how,True,pydocs
+pd195,How do I get the path where Python's site-specific files are installed?,bm25,hybrid,0.06932344192660694,how,False,pydocs
+pd024,What is the default value of SSLContext.hostname_checks_common_name?,hybrid,bm25,0.0,what,True,pydocs
+pd253,What are the main categories of exceptions in Python and how are they related to each other?,hybrid,dense,0.3010299956639812,what,False,pydocs
+pd218,What are the available flags for the os.unshare function?,hybrid,dense,0.36907024642854247,what,True,pydocs
+pd089,How do I make sure that my patching affects all parts of the code that use the object I'm trying to mock?,bm25,dense,1.0,how,False,pydocs
 pd031,How do I insert a new element into a sorted list while maintaining its sorted order?,hybrid,bm25,0.0,how,False,pydocs
-pd140,json.dumps(),dense,bm25,0.5,statement,True,pydocs
-pd153,How does Python decide which implementation of a function to use when it's called with different types of arguments?,dense,bm25,0.0,how,False,pydocs
+pd140,json.dumps(),hybrid,bm25,0.0,statement,True,pydocs
+pd153,How does Python decide which implementation of a function to use when it's called with different types of arguments?,bm25,bm25,0.0,how,False,pydocs
 pd211,What happens to the callbacks I register with a context manager when the 'with' statement is exited?,dense,bm25,0.0,what,False,pydocs
 pd113,"How do I open a tar file for reading, so that it automatically handles any compression that might be used?",hybrid,bm25,0.07446937096537087,how,False,pydocs
 pd266,What is the difference between os.getenv() and os.getenvb()?,dense,bm25,0.0,what,True,pydocs
-pd073,How do I create a custom aggregate function in SQLite that can handle multiple arguments?,bm25,dense,0.36907024642854247,how,False,pydocs
-pd154,What is the effect of isolation_level on executescript() method in sqlite3?,bm25,bm25,0.0,what,True,pydocs
-pd121,What operating systems support the additional socket constants added in Python 3.3 and later versions?,hybrid,dense,0.0,what,False,pydocs
+pd073,How do I create a custom aggregate function in SQLite that can handle multiple arguments?,hybrid,dense,0.0,how,False,pydocs
+pd154,What is the effect of isolation_level on executescript() method in sqlite3?,dense,bm25,0.0,what,True,pydocs
+pd121,What operating systems support the additional socket constants added in Python 3.3 and later versions?,bm25,dense,0.5,what,False,pydocs
 pd164,How to use EnvBuilder.create() method to create a virtualized Python environment?,hybrid,bm25,0.0,how,True,pydocs
 pd163,How can I use a deque to keep track of a limited number of recent items?,hybrid,dense,0.06932344192660694,how,False,pydocs
 pd295,What happens if I try to release a lock that is already unlocked?,dense,bm25,0.7109351736821121,what,False,pydocs
 pd148,How to implement a custom persistent_load() method for unpickling external objects?,hybrid,dense,0.0,how,True,pydocs
-pd257,How can I limit the time a long-running asynchronous task takes to complete?,dense,bm25,0.0,how,False,pydocs
+pd257,How can I limit the time a long-running asynchronous task takes to complete?,hybrid,bm25,0.0,how,False,pydocs
 pd071,How do I specify a directory containing CA certificates when creating an SSL context?,hybrid,bm25,0.36907024642854247,how,False,pydocs
-pd028,What is the meaning of Path.suffixes in Python?,hybrid,bm25,0.0,what,True,pydocs
-pd111,How does the stack summary handle repeated frames in the call stack?,bm25,bm25,0.0,how,False,pydocs
-pd276,What does int(x) return if x defines __int__()?,dense,dense,0.0,what,True,pydocs
-pd119,How can I create an iterator that repeats a single value indefinitely?,bm25,bm25,0.0,how,False,pydocs
-pd224,How to use patch.multiple() as a context manager in unittest.mock?,bm25,bm25,0.0,how,True,pydocs
-pd205,How can I make SQLite store and retrieve custom point coordinates as floats?,bm25,dense,0.6845351232142712,how,False,pydocs
-pd022,What is the bytearray.fromhex() method used for?,dense,bm25,0.36907024642854247,what,True,pydocs
-pd125,How do I make a thread run in the background when it's finished with its task?,dense,dense,0.0,how,False,pydocs
+pd111,How does the stack summary handle repeated frames in the call stack?,hybrid,bm25,0.0,how,False,pydocs
+pd276,What does int(x) return if x defines __int__()?,hybrid,dense,0.0,what,True,pydocs
+pd119,How can I create an iterator that repeats a single value indefinitely?,hybrid,bm25,0.0,how,False,pydocs
+pd224,How to use patch.multiple() as a context manager in unittest.mock?,hybrid,bm25,0.0,how,True,pydocs
+pd205,How can I make SQLite store and retrieve custom point coordinates as floats?,hybrid,dense,0.5693234419266069,how,False,pydocs
+pd022,What is the bytearray.fromhex() method used for?,hybrid,bm25,0.0,what,True,pydocs

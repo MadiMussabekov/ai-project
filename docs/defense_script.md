@@ -10,7 +10,7 @@ The full text for each slide is in its speaker notes. The instructor can interru
 |---|---|---|---|---|
 | 1 | Madi Mussabekov | 1–2 | 1:30 | Intro, team, agenda |
 | 2 | Altair Kabdrakhmanov | 3–4 | 2:30 | Broader context, problem, claims |
-| 3 | Aslanbek Assylbekov | 5, 7 | 2:30 | Literature review, the seven routers |
+| 3 | Aslanbek Assylbekov | 5, 7 | 2:30 | Literature review, the agent types |
 | 4 | Madi Mussabekov | 6, 8 | 2:30 | System, oracle table, LinUCB, Q-learning |
 | 5 | Azat Amen | 9 | 1:30 | Data, domain corpus, BEIR sanity check |
 | 6 | Azat Abutalifov | 10–12 | 3:00 | Protocol, statistics, headline results |
@@ -23,7 +23,7 @@ The full text for each slide is in its speaker notes. The instructor can interru
 ## Before the defense (checklist)
 
 - [ ] Ollama running; `ollama list` shows `nomic-embed-text` and `llama3.1:8b`.
-- [ ] `run.bat test` gives 23 passed.
+- [ ] `run.bat test` gives 24 passed.
 - [ ] Open the demo once before the session (`run.bat demo`). The first load builds indexes, about 30 s.
 - [ ] Warm up the LLM with one `run.bat ask ... --answer`, because the first call loads the model (several seconds).
 - [ ] Every member has pushed their own files from their own GitHub account (see CONTRIBUTORS.md).
@@ -35,6 +35,7 @@ The full text for each slide is in its speaker notes. The instructor can interru
 run.bat run -d fiqa -r linucb --lam 0.1 --alpha 1.0 --seed 3     # any router, any lambda/alpha/seed
 run.bat run -d scifact -r lin-eps-greedy --eps 0.3 --epochs 3
 run.bat run -d pydocs -r classifier --C 0.1
+run.bat run -d scifact -r bm25-first                             # BM25 first, then decide
 run.bat run -d pydocs -r q-learning --lam 0.02 --q-alpha 0.2 --eps 0.3
 run.bat run -d fiqa -r rules --lam 0
 run.bat ask "your question" -d pydocs -r linucb --answer
@@ -52,17 +53,22 @@ every learner toward BM25. That is a good live check that the reward works.
   ones, so the agent explores there. With α = 0 it is greedy; with a large α it keeps exploring. Demo: `--alpha 0` vs `--alpha 2`.
 - **Why Sherman–Morrison?** It updates A⁻¹ after a rank-1 change in O(d²) instead of inverting in O(d³). A unit test checks it against `np.linalg.inv`.
 - **Why did LinUCB not beat hybrid?** The arms differ by 0.02–0.04 nDCG on average, a single question swings by about 0.4, and we
-  have 150–1,000 training questions. Even a full-information linear model barely ties the best fixed arm, so the features carry little signal.
+  have 141–1,000 training questions. Even a full-information linear model barely ties the best fixed arm, so the features carry little signal.
 - **Define the MDP of the extension.** States: identifier flag, length flag, then a confidence bin and the first action. Actions: BM25, dense, hybrid,
-  then stop, reformulate or escalate. Reward only at the end, γ = 1, with the Q-learning update rule. It is the best learned agent because it sees post-retrieval evidence.
+  then stop, reformulate or escalate. Reward only at the end, γ = 1, with the Q-learning update rule.
+- **Did you try letting the router look at the results first?** Yes, two ways. The Q-learning cascade sees a confidence bin after the first
+  retrieval, and the BM25-first routers run BM25 (under 1 ms) and add four features about its score list (top-1, margin, peak). That changed
+  reward by at most 0.004. BM25's confidence does not tell you whether dense would have done better.
 - **Is the oracle table cheating?** It is used only to simulate feedback on *train* and as an upper bound. Every reported number is on the test split.
 
 ### Azat Amen: data
 - **Why generate questions with an LLM instead of labelling by hand?** It is reproducible, gives twice as many questions, and keeps a gold passage
   by construction. The risks are false negatives and wording copied from the passage, which favours BM25. We report both.
+- **Did anyone check the questions?** Yes. An LLM check flagged only 1 of 300, too lenient, so we read all 300 and removed 18 (vague, "this function",
+  or the gold passage is not the obvious answer). Every removal has a reason in `spot_check.csv`. 282 remain, 141 train and 141 test.
 - **How did you chunk the docs?** By section heading, about 180 words per passage, never crossing a heading. The heading goes into the title.
 - **Why are only 1,000 FiQA train questions used?** To keep the oracle table cheap. It is a seeded random sample of 5,500.
-- **What do the identifier vs non-identifier numbers show?** BM25 gets 0.873 with an identifier and 0.537 without, so the signal is strong, and that is why the rules win.
+- **What do the identifier vs non-identifier numbers show?** BM25 gets 0.874 with an identifier and 0.546 without, so the signal is strong, and that is why the rules win.
 
 ### Altair: retrieval
 - **Explain BM25 and your parameters.** BM25 combines IDF with saturated term frequency normalised by document length. k1 = 0.9 and b = 0.4
@@ -76,6 +82,8 @@ every learner toward BM25. That is a good live check that the reward works.
 - **Why a paired bootstrap?** Both routers answer the same questions, so we resample the per-question *differences*. We report the 95% percentile CI of the mean difference.
 - **The Wilcoxon p is tiny but the CI includes zero. Why?** Wilcoxon tests the median and is driven by many small, consistent latency savings. The bootstrap tests the mean,
   where quality differences are large but rare. We use the bootstrap CI as the primary test.
+- **Reward regression's CI on Python docs excludes zero. Isn't that a win?** Barely: the lower bound is +0.000, Wilcoxon gives p = 0.39, and we
+  compare about ten routers, so after a multiple-comparison correction it is not significant. We say so in the report.
 - **How do you handle ties in the oracle label?** The faster action wins. That turned out to make most labels BM25 (critique slide 14).
 
 ### Aslanbek: rules and classifier
@@ -88,8 +96,8 @@ every learner toward BM25. That is a good live check that the reward works.
 ### Shyngys: LLM router, demo, reliability
 - **Why is the LLM router so slow, and how would you fix it?** One llama3.1-8B generation takes 410–480 ms. Options are a much smaller model,
   caching, or distilling its decisions into the classifier. But its decisions were not better than the cheap routers anyway.
-- **What did the NIST AI RMF check find?** Failure modes on FiQA "how" questions, a BM25 bias in the classifier that survives transfer (72–100%),
-  p95 latency under 28 ms, and faithfulness of 80/60/25% by an LLM judge.
+- **What did the NIST AI RMF check find?** Failure modes on FiQA "how" questions, a BM25 bias in the classifier that survives transfer (73–100%),
+  p95 latency under 28 ms, and faithfulness of 90/60/25% by an LLM judge.
 - **Why is SciFact faithfulness only 25%?** SciFact queries are claims, not questions, so the generator often answers something else. The judge is also the same
   model family, which makes it lenient overall.
 - **What happens if the LLM returns invalid JSON?** It falls back to hybrid. A unit test covers this.

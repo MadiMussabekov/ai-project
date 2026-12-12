@@ -19,9 +19,7 @@ pd075	re#87	1
 pd274	pickle#33	1
 pd289	unittest.mock#53	1
 pd149	socket#12	1
-pd197	typing#21	1
 pd188	pathlib#40	1
-pd004	warnings#16	1
 pd037	argparse#62	1
 pd056	asyncio-task#5	1
 pd144	re#65	1
@@ -47,7 +45,6 @@ pd097	decimal#24	1
 pd072	unittest#32	1
 pd082	os#91	1
 pd141	typing#41	1
-pd061	concurrent.futures#11	1
 pd101	stdtypes#101	1
 pd246	logging#50	1
 pd180	warnings#0	1
@@ -61,7 +58,6 @@ pd030	http.client#9	1
 pd189	re#29	1
 pd296	shutil#33	1
 pd054	os#0	1
-pd003	time#19	1
 pd077	csv#19	1
 pd085	urllib.request#27	1
 pd053	zipfile#12	1
@@ -106,11 +102,9 @@ pd106	re#78	1
 pd247	datetime#77	1
 pd280	stdtypes#142	1
 pd029	contextlib#24	1
-pd237	inspect#44	1
 pd283	exceptions#21	1
 pd265	re#60	1
 pd115	multiprocessing#52	1
-pd123	decimal#44	1
 pd242	datetime#59	1
 pd094	sqlite3#43	1
 pd192	stdtypes#84	1
@@ -121,7 +115,6 @@ pd213	random#10	1
 pd287	unittest.mock#17	1
 pd268	traceback#12	1
 pd195	sys#16	1
-pd176	doctest#36	1
 pd024	ssl#62	1
 pd253	exceptions#35	1
 pd218	os#21	1
@@ -141,11 +134,9 @@ pd295	threading#23	1
 pd148	pickle#28	1
 pd257	asyncio-task#22	1
 pd071	ssl#46	1
-pd028	zipfile#20	1
 pd111	traceback#14	1
 pd276	functions#34	1
 pd119	itertools#17	1
 pd224	unittest.mock#52	1
 pd205	sqlite3#58	1
 pd022	stdtypes#110	1
-pd125	threading#17	1

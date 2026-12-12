@@ -24,12 +24,14 @@ import pandas as pd
 
 from .config import ACTIONS, DATASETS, DEFAULT_LAMBDA, RAW, SEED
 
-ROUTERS = ["rules", "classifier", "eps-greedy", "lin-eps-greedy", "linucb", "llm", "q-learning"]
+ROUTERS = ["rules", "classifier", "reward-regression", "eps-greedy", "lin-eps-greedy", "linucb",
+           "bm25-first", "bm25-first-linucb", "llm", "q-learning"]
 
 
 def build_router(name: str, env, lam: float, args):
     from .bandits import BanditRouter
-    from .routers.classifier import ClassifierRouter
+    from .experiments import _PostRetrieval
+    from .routers.classifier import ClassifierRouter, RewardRegressionRouter
     from .routers.llm_router import LLMRouter
     from .routers.rules import RuleRouter
 
@@ -41,6 +43,13 @@ def build_router(name: str, env, lam: float, args):
         return BanditRouter(name, eps=args.eps, seed=args.seed, epochs=args.epochs).fit(env.Xtr, env.train, lam)
     if name == "linucb":
         return BanditRouter("linucb", alpha=args.alpha, seed=args.seed, epochs=args.epochs).fit(env.Xtr, env.train, lam)
+    if name == "reward-regression":
+        return RewardRegressionRouter().fit(env.Xtr, env.train, lam)
+    if name == "bm25-first":
+        return _PostRetrieval(RewardRegressionRouter(), "bm25-first regression").fit(env.Xtr_pr, env.train, lam)
+    if name == "bm25-first-linucb":
+        bandit = BanditRouter("linucb", alpha=args.alpha, seed=args.seed, epochs=args.epochs)
+        return _PostRetrieval(bandit, "bm25-first linucb").fit(env.Xtr_pr, env.train, lam)
     if name == "llm":
         return LLMRouter(cache_name=env.name)
     raise ValueError(name)
@@ -110,7 +119,7 @@ def cmd_run(args):
         print(q.policy_table().to_string(index=False))
     else:
         r = build_router(args.router, env, lam, args)
-        ch = r.choose(env.Xte, list(env.test["query"]))
+        ch = r.choose(env.Xte_pr if getattr(r, "bm25_first", False) else env.Xte, list(env.test["query"]))
         rows.append({"router": r.name, **evaluate_choices(env.test, ch, lam, decision_overhead(r, ch, env.test))})
     cols = ["router", "ndcg", "recall5", "mrr", "lat_mean", "lat_p95", "reward", "oracle_agree",
             "share_bm25", "share_dense", "share_hybrid"]
@@ -129,7 +138,7 @@ def cmd_ask(args):
 
     llm.embed(["warm-up"])  # load the embedding model so the timing below is fair
     qvec, ms = llm.embed_query(args.question)
-    x = env.fx.one(args.question, qvec)
+    x = (env.fx_pr if getattr(r, "bm25_first", False) else env.fx).one(args.question, qvec)
     a = int(r.choose(x[None, :], [args.question])[0])
     print(f"\nQuestion : {args.question}\nRouter   : {r.name} (lambda={args.lam})")
     print(f"Action   : {ACTIONS[a]}\nWhy      : {r.explain(x, args.question)}")

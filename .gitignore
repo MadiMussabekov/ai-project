@@ -8,3 +8,6 @@ data/raw/
 data/cache/*.npy
 logs/
 scripts_prepare_bg.py
+docs/slides/node_modules/
+docs/*.pdf
+!docs/pdf/

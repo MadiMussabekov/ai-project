@@ -39,7 +39,7 @@ const card = (s, x, y, w, h, fill = CARD, line = LINE) =>
   s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y, w, h, fill: { color: fill }, line: { color: line, width: 0.75 }, rectRadius: 0.06 });
 const content = (kicker, title, speaker, notes) => {
   const s = pres.addSlide({ masterName: "CONTENT" });
-  s.addText(kicker.toUpperCase() + "  ·  " + speaker, { placeholder: "kicker" });
+  s.addText(kicker.toUpperCase(), { placeholder: "kicker" });
   s.addText(title, { placeholder: "title" });
   s.addNotes(`[${speaker}] ${notes}`);
   return s;
@@ -62,32 +62,24 @@ const chartBase = {
   s.addText("SIS TEAM PROJECT · FINAL DEFENSE · WEEK 15", { placeholder: "kicker" });
   s.addText("Adaptive Retrieval Routing for RAG", { placeholder: "title" });
   T(s, "Can an agent learn which retriever to use for each question?", { x: 0.6, y: 2.05, w: 8.8, h: 0.4, fontSize: 16, color: "CADCFC" });
-  const team = [["Madi Mussabekov", "lead · bandits, Q-learning, integration"], ["Azat Amen", "datasets, domain corpus"],
-    ["Altair Kabdrakhmanov", "retrieval backends, answers"], ["Azat Abutalifov", "evaluation, oracle table, stats"],
-    ["Aslanbek Assylbekov", "rules, classifier routers"], ["Shyngys Utzhanov", "LLM router, demo, reliability"]];
-  team.forEach(([n, r], i) => {
-    const x = 0.6 + (i % 3) * 2.95, y = 3.35 + Math.floor(i / 3) * 0.62;
-    T(s, [{ text: n, options: { bold: true, color: WHITE, breakLine: true } }, { text: r, options: { color: "A9B0BC" } }],
-      { x, y, w: 2.85, h: 0.55, fontSize: 11 });
-  });
   T(s, "Introduction to Artificial Intelligence · KBTU · Fall 2026 · Prof. A. Zh. Akzhalova", { x: 0.6, y: 4.95, w: 8.8, h: 0.25, fontSize: 9, color: "A9B0BC" });
   s.addNotes("[Madi] Good morning. We are six students; each of us will introduce the part we built. Our question: can an agent learn, per question, whether to use keyword search, embedding search or both, and is it worth it once you count the time it costs? Short answer up front: the headroom is large, but most of it cannot be predicted from the question. We will show why.");
 }
 
 // ===================================================================== 2 agenda
 {
-  const s = content("Agenda", "What we will show, and who presents it", "Madi",
+  const s = content("Agenda", "What we will show", "Madi",
     "Here is the order. Each block is presented by the person who built it, so you can direct questions to the owner. The live code demo comes near the end.");
-  const rows = [["1", "Broader context and claims", "Altair"], ["2", "Literature: what others route, and how", "Aslanbek"],
-    ["3", "System, agents and algorithms", "Madi · Aslanbek"], ["4", "Data and experimental design", "Azat Amen · Azat Abutalifov"],
-    ["5", "Results and our critique", "Azat Abutalifov · Madi · Aslanbek"], ["6", "Reliability check and live demo", "Shyngys"],
-    ["7", "Conclusion and questions", "Madi"]];
+  const rows = [["1", "Broader context and claims", "why one retriever is not enough"], ["2", "Literature review", "what others route, and how"],
+    ["3", "System, agents and algorithms", "seven routers, bandits, Q-learning"], ["4", "Data and experimental design", "three corpora, statistics"],
+    ["5", "Results and our critique", "what worked, what did not, and why"], ["6", "Reliability check and live demo", "NIST AI RMF, code run"],
+    ["7", "Conclusion and questions", ""]];
   rows.forEach(([n, t, w], i) => {
     const y = 1.3 + i * 0.53;
     s.addShape(pres.shapes.OVAL, { x: 0.6, y, w: 0.38, h: 0.38, fill: { color: i === 4 ? ORANGE : BLUE }, line: { color: i === 4 ? ORANGE : BLUE } });
     T(s, n, { x: 0.6, y, w: 0.38, h: 0.38, fontSize: 12, bold: true, color: WHITE, align: "center", valign: "middle" });
-    T(s, t, { x: 1.15, y: y + 0.04, w: 5.2, h: 0.32, fontSize: 15, bold: true });
-    T(s, w, { x: 6.4, y: y + 0.07, w: 3.1, h: 0.3, fontSize: 12, color: MUTED });
+    T(s, t, { x: 1.15, y: y + 0.04, w: 4.4, h: 0.32, fontSize: 15, bold: true });
+    T(s, w, { x: 5.6, y: y + 0.07, w: 3.9, h: 0.3, fontSize: 12, color: MUTED });
   });
 }
 
@@ -417,7 +409,7 @@ const chartBase = {
 // ===================================================================== 18 conclusion
 {
   const s = pres.addSlide({ masterName: "DARK" });
-  s.addText("CONCLUSION  ·  Madi", { placeholder: "kicker" });
+  s.addText("CONCLUSION", { placeholder: "kicker" });
   s.addText("Routing has a large upside, but the question alone does not reveal it", { placeholder: "title" });
   const items = [["What we learned", ["An oracle gains +0.06 to +0.12 nDCG@10; no learned router captures it significantly",
     "A reflex rule (identifier → BM25) is the baseline every learned router must beat",
@@ -440,13 +432,6 @@ const chartBase = {
   const s = pres.addSlide({ masterName: "DARK" });
   s.addText("QUESTIONS", { placeholder: "kicker" });
   s.addText("Thank you. Questions?", { placeholder: "title" });
-  const team = [["Madi Mussabekov", "bandits, Q-learning, features, integration"], ["Azat Amen", "datasets, domain corpus, question generation"],
-    ["Altair Kabdrakhmanov", "BM25 / dense / hybrid, answer generation"], ["Azat Abutalifov", "metrics, oracle table, statistics"],
-    ["Aslanbek Assylbekov", "rules, classifier, reward regression"], ["Shyngys Utzhanov", "LLM router, demo, reliability"]];
-  team.forEach(([n, r], i) => {
-    const x = 0.6 + (i % 2) * 4.5, y = 2.5 + Math.floor(i / 2) * 0.75;
-    T(s, [{ text: n, options: { bold: true, color: WHITE, breakLine: true } }, { text: r, options: { color: "A9B0BC" } }], { x, y, w: 4.3, h: 0.65, fontSize: 12 });
-  });
   T(s, "Code, results and report: GitHub repository (link in the submitted report)", { x: 0.6, y: 4.85, w: 8.8, h: 0.3, fontSize: 10, color: "A9B0BC" });
   s.addNotes("[All] Questions. The owner of each topic answers; keep answers to two or three sentences and offer to show the code.");
 }

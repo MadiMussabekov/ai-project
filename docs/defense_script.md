@@ -27,7 +27,7 @@ The full text for each slide is in its speaker notes. The instructor can interru
 - [ ] Open the demo once before the session (`run.bat demo`). The first load builds indexes, about 30 s.
 - [ ] Warm up the LLM with one `run.bat ask ... --answer`, because the first call loads the model (several seconds).
 - [ ] Every member has pushed their own files from their own GitHub account (see CONTRIBUTORS.md).
-- [ ] Each member has submitted `<LastName>P1.pdf` (in `docs/pdf/`) and the GitHub link to Teams.
+- [ ] Report `docs/MussabekovP1.pdf` (with the GitHub link filled in) submitted to Teams.
 
 ## Commands the instructor may ask for
 

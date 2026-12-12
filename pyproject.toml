@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arr"
+version = "1.0.0"
+description = "Adaptive Retrieval Routing for RAG: an agent that learns which retriever to use per question"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy", "scipy", "scikit-learn", "pandas", "requests",
+    "snowballstemmer", "matplotlib", "tqdm", "streamlit", "tabulate",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+arr = "arr.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

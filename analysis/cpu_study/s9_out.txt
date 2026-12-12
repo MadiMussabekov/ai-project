@@ -1,0 +1,51 @@
+
+== scifact  current z-fusion: nDCG=0.7593 reward=0.7517 lat=15.09ms
+current cascade (b_peak)           reward=0.7532 stop=0.26  dReward vs z-fusion +0.0015 [-0.0008,+0.0039]
+bm25fus                            nDCG=0.7635 dNDCG +0.0042 [-0.0012,+0.0098]  reward=0.7559 dR +0.0042 [-0.0012,+0.0097]  +0.09ms
+bm25fus_nobigram                   nDCG=0.7600 dNDCG +0.0007 [-0.0034,+0.0049]  reward=0.7524 dR +0.0007 [-0.0034,+0.0049]  +0.00ms
+depth_only_(base_bm25)             nDCG=0.7605 dNDCG +0.0013 [-0.0017,+0.0042]  reward=0.7528 dR +0.0011 [-0.0019,+0.0040]  +0.37ms
+cen_only_(base,_d100)              nDCG=0.7610 dNDCG +0.0017 [-0.0037,+0.0071]  reward=0.7534 dR +0.0016 [-0.0038,+0.0071]  +0.16ms
+nbd_only_(base,_d100)              nDCG=0.7598 dNDCG +0.0006 [-0.0034,+0.0045]  reward=0.7522 dR +0.0005 [-0.0035,+0.0045]  +0.16ms
+depth+cen+nbd_(base_bm25)          nDCG=0.7629 dNDCG +0.0036 [-0.0020,+0.0093]  reward=0.7543 dR +0.0026 [-0.0030,+0.0083]  +2.03ms
+everything                         nDCG=0.7601 dNDCG +0.0008 [-0.0054,+0.0069]  reward=0.7515 dR -0.0002 [-0.0064,+0.0059]  +2.10ms
+bm25fus + cascade cur              reward=0.7571 stop=0.24  dR vs z-fusion +0.0054 [-0.0005,+0.0114]  vs current cascade +0.0039 [-0.0015,+0.0095]
+bm25fus + cascade logit            reward=0.7570 stop=0.25  dR vs z-fusion +0.0053 [-0.0004,+0.0110]  vs current cascade +0.0038 [-0.0019,+0.0097]
+bm25fus_nobigram + cascade cur     reward=0.7540 stop=0.25  dR vs z-fusion +0.0023 [-0.0023,+0.0069]  vs current cascade +0.0008 [-0.0031,+0.0049]
+bm25fus_nobigram + cascade logit   reward=0.7538 stop=0.23  dR vs z-fusion +0.0020 [-0.0023,+0.0065]  vs current cascade +0.0006 [-0.0039,+0.0052]
+current fusion + cascade single    reward=0.7506 stop=0.29  vs current cascade -0.0026 [-0.0051,-0.0006]
+current fusion + cascade logit     reward=0.7526 stop=0.23  vs current cascade -0.0006 [-0.0028,+0.0014]
+current fusion + cascade gbm       reward=0.7511 stop=0.19  vs current cascade -0.0021 [-0.0048,+0.0004]
+
+== fiqa  current z-fusion: nDCG=0.3798 reward=0.3681 lat=23.39ms
+current cascade (b_peak)           reward=0.3680 stop=0.00  dReward vs z-fusion -0.0002 [-0.0002,-0.0001]
+bm25fus                            nDCG=0.3833 dNDCG +0.0035 [+0.0001,+0.0071]  reward=0.3716 dR +0.0035 [+0.0000,+0.0071]  +0.14ms
+bm25fus_nobigram                   nDCG=0.3844 dNDCG +0.0046 [+0.0010,+0.0084]  reward=0.3727 dR +0.0046 [+0.0010,+0.0084]  +0.00ms
+depth_only_(base_bm25)             nDCG=0.3825 dNDCG +0.0027 [+0.0002,+0.0053]  reward=0.3707 dR +0.0025 [+0.0000,+0.0052]  +0.31ms
+cen_only_(base,_d100)              nDCG=0.3798 dNDCG +0.0000 [+0.0000,+0.0000]  reward=0.3680 dR -0.0001 [-0.0001,-0.0001]  +0.24ms
+nbd_only_(base,_d100)              nDCG=0.3814 dNDCG +0.0016 [-0.0010,+0.0042]  reward=0.3696 dR +0.0015 [-0.0011,+0.0041]  +0.24ms
+depth+cen+nbd_(base_bm25)          nDCG=0.3811 dNDCG +0.0013 [-0.0016,+0.0042]  reward=0.3682 dR +0.0000 [-0.0028,+0.0029]  +2.49ms
+everything                         nDCG=0.3824 dNDCG +0.0026 [-0.0003,+0.0056]  reward=0.3694 dR +0.0013 [-0.0016,+0.0043]  +2.60ms
+bm25fus + cascade cur              reward=0.3714 stop=0.00  dR vs z-fusion +0.0033 [-0.0002,+0.0069]  vs current cascade +0.0035 [+0.0000,+0.0071]
+bm25fus + cascade logit            reward=0.3713 stop=0.01  dR vs z-fusion +0.0032 [-0.0003,+0.0068]  vs current cascade +0.0033 [-0.0001,+0.0069]
+bm25fus_nobigram + cascade cur     reward=0.3726 stop=0.00  dR vs z-fusion +0.0045 [+0.0008,+0.0083]  vs current cascade +0.0046 [+0.0010,+0.0084]
+bm25fus_nobigram + cascade logit   reward=0.3725 stop=0.00  dR vs z-fusion +0.0044 [+0.0008,+0.0082]  vs current cascade +0.0046 [+0.0010,+0.0084]
+current fusion + cascade single    reward=0.3671 stop=0.01  vs current cascade -0.0009 [-0.0017,-0.0003]
+current fusion + cascade logit     reward=0.3679 stop=0.00  vs current cascade -0.0000 [-0.0001,+0.0000]
+current fusion + cascade gbm       reward=0.3679 stop=0.00  vs current cascade -0.0001 [-0.0005,+0.0003]
+
+== pydocs  current z-fusion: nDCG=0.7711 reward=0.7655 lat=11.24ms
+current cascade (b_peak)           reward=0.7612 stop=0.32  dReward vs z-fusion -0.0043 [-0.0119,+0.0017]
+bm25fus                            nDCG=0.7639 dNDCG -0.0072 [-0.0202,+0.0042]  reward=0.7582 dR -0.0073 [-0.0203,+0.0041]  +0.12ms
+bm25fus_nobigram                   nDCG=0.7660 dNDCG -0.0051 [-0.0170,+0.0057]  reward=0.7604 dR -0.0051 [-0.0170,+0.0057]  +0.00ms
+depth_only_(base_bm25)             nDCG=0.7696 dNDCG -0.0015 [-0.0033,-0.0002]  reward=0.7639 dR -0.0016 [-0.0035,-0.0003]  +0.27ms
+cen_only_(base,_d100)              nDCG=0.7617 dNDCG -0.0094 [-0.0196,-0.0008]  reward=0.7561 dR -0.0094 [-0.0196,-0.0008]  +0.07ms
+nbd_only_(base,_d100)              nDCG=0.7711 dNDCG -0.0000 [-0.0082,+0.0076]  reward=0.7654 dR -0.0001 [-0.0082,+0.0075]  +0.07ms
+depth+cen+nbd_(base_bm25)          nDCG=0.7633 dNDCG -0.0079 [-0.0212,+0.0046]  reward=0.7566 dR -0.0089 [-0.0222,+0.0035]  +2.05ms
+everything                         nDCG=0.7627 dNDCG -0.0084 [-0.0221,+0.0047]  reward=0.7560 dR -0.0095 [-0.0232,+0.0036]  +2.10ms
+bm25fus + cascade cur              reward=0.7515 stop=0.38  dR vs z-fusion -0.0140 [-0.0307,+0.0016]  vs current cascade -0.0097 [-0.0236,+0.0029]
+bm25fus + cascade logit            reward=0.7572 stop=0.35  dR vs z-fusion -0.0083 [-0.0237,+0.0056]  vs current cascade -0.0040 [-0.0184,+0.0095]
+bm25fus_nobigram + cascade cur     reward=0.7509 stop=0.38  dR vs z-fusion -0.0146 [-0.0324,+0.0013]  vs current cascade -0.0103 [-0.0237,+0.0020]
+bm25fus_nobigram + cascade logit   reward=0.7599 stop=0.29  dR vs z-fusion -0.0056 [-0.0193,+0.0070]  vs current cascade -0.0013 [-0.0152,+0.0120]
+current fusion + cascade single    reward=0.7637 stop=0.34  vs current cascade +0.0025 [-0.0054,+0.0111]
+current fusion + cascade logit     reward=0.7654 stop=0.25  vs current cascade +0.0042 [-0.0018,+0.0117]
+current fusion + cascade gbm       reward=0.7683 stop=0.11  vs current cascade +0.0071 [+0.0000,+0.0151]

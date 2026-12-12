@@ -16,3 +16,13 @@ implements only that. Run from the project root, in order:
     venv\Scripts\python.exe analysis\final_recipe.py
 
 Caches go to `data/cache/analysis/` (git-ignored).
+
+## Later studies (exploratory, train only)
+
+* `cpu_study/` - BM25 tuning, fusion variants, query expansion, cascade features (CPU only).
+* `gpu_study/` - other embedders, in-process embedding latency, cross-encoder reranking.
+
+They were run from a scratch folder, so the paths at the top of `common.py` must be
+pointed at this repository before re-running. Their outputs (`*_out.txt`, `*.log`)
+are kept next to the scripts. The negative-results table in the report (section 6.5)
+comes from these runs; `src/arr/deploy.py` is the tested, final version.

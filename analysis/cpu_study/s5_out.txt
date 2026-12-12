@@ -1,0 +1,33 @@
+
+== scifact: current z-fusion CV=0.7593
+depth only (base bm25)       CV=0.7605 vs cur +0.0013 [-0.0017,+0.0042]  full-train best (('base', 0.9, 0.4, 1, 0.0), 1000, 3, np.float64(0.25), 0.0, 0.0) (0.7612)  most-chosen (('base', 0.9, 0.4, 1, 0.0), 1000, 3, np.float64(0.25), 0.0, 0.0) x14/15
+bm25 grid only (d100)        CV=0.7652 vs cur +0.0059 [+0.0002,+0.0117]  full-train best (('base', 0.4, 0.4, 1, 0.5), 100, 3, np.float64(0.3), 0.0, 0.0) (0.7658)  most-chosen (('base', 0.4, 0.4, 1, 0.5), 100, 3, np.float64(0.3), 0.0, 0.0) x14/15
+cen only (base, d100)        CV=0.7610 vs cur +0.0017 [-0.0037,+0.0071]  full-train best (('base', 0.9, 0.4, 1, 0.0), 100, 3, np.float64(0.25), 0.5, 0.0) (0.7648)  most-chosen (('base', 0.9, 0.4, 1, 0.0), 100, 3, np.float64(0.25), 0.5, 0.0) x8/15
+nbd only (base, d100)        CV=0.7598 vs cur +0.0006 [-0.0034,+0.0045]  full-train best (('base', 0.9, 0.4, 1, 0.0), 100, 3, np.float64(0.35), 0.0, 0.2) (0.7618)  most-chosen (('base', 0.9, 0.4, 1, 0.0), 100, 3, np.float64(0.35), 0.0, 0.2) x12/15
+depth+cen+nbd (base bm25)    CV=0.7629 vs cur +0.0036 [-0.0020,+0.0093]  full-train best (('base', 0.9, 0.4, 1, 0.0), 100, 5, np.float64(0.35), 0.35, 0.1) (0.7661)  most-chosen (('base', 0.9, 0.4, 1, 0.0), 100, 5, np.float64(0.35), 0.35, 0.1) x6/15
+bm25 grid + depth            CV=0.7653 vs cur +0.0061 [-0.0000,+0.0123]  full-train best (('base', 0.4, 0.6, 1, 0.5), 1000, 3, np.float64(0.25), 0.0, 0.0) (0.7669)  most-chosen (('base', 0.4, 0.6, 1, 0.5), 1000, 3, np.float64(0.25), 0.0, 0.0) x11/15
+bm25 grid (no bigram) + depth CV=0.7607 vs cur +0.0015 [-0.0019,+0.0049]  full-train best (('base', 0.4, 0.6, 1, 0.0), 1000, 3, np.float64(0.25), 0.0, 0.0) (0.7637)  most-chosen (('base', 0.4, 0.6, 1, 0.0), 1000, 3, np.float64(0.25), 0.0, 0.0) x9/15
+everything                   CV=0.7601 vs cur +0.0008 [-0.0054,+0.0069]  full-train best (('base', 0.4, 0.3, 1, 0.5), 100, 3, np.float64(0.35), 0.5, 0.1) (0.7686)  most-chosen (('base', 0.4, 0.6, 1, 0.0), 100, 3, np.float64(0.35), 0.5, 0.2) x4/15
+BM25 alone: current=0.6928  CV-tuned=0.6914 -0.0014 [-0.0041,+0.0012]  best ('base', 0.9, 0.6, 1, 0.0)
+
+== fiqa: current z-fusion CV=0.3798
+depth only (base bm25)       CV=0.3825 vs cur +0.0027 [+0.0002,+0.0053]  full-train best (('base', 0.9, 0.4, 1, 0.0), 1000, 3, np.float64(0.15), 0.0, 0.0) (0.3836)  most-chosen (('base', 0.9, 0.4, 1, 0.0), 1000, 3, np.float64(0.15), 0.0, 0.0) x9/15
+bm25 grid only (d100)        CV=0.3852 vs cur +0.0053 [+0.0023,+0.0086]  full-train best (('base', 0.4, 0.3, 1, 0.0), 100, 3, np.float64(0.25), 0.0, 0.0) (0.3862)  most-chosen (('base', 0.4, 0.3, 1, 0.0), 100, 3, np.float64(0.25), 0.0, 0.0) x11/15
+cen only (base, d100)        CV=0.3798 vs cur +0.0000 [+0.0000,+0.0000]  full-train best (('base', 0.9, 0.4, 1, 0.0), 100, 3, np.float64(0.25), 0.0, 0.0) (0.3823)  most-chosen (('base', 0.9, 0.4, 1, 0.0), 100, 3, np.float64(0.25), 0.0, 0.0) x9/15
+nbd only (base, d100)        CV=0.3814 vs cur +0.0016 [-0.0010,+0.0042]  full-train best (('base', 0.9, 0.4, 1, 0.0), 100, 3, np.float64(0.2), 0.0, 0.1) (0.3834)  most-chosen (('base', 0.9, 0.4, 1, 0.0), 100, 3, np.float64(0.2), 0.0, 0.1) x11/15
+depth+cen+nbd (base bm25)    CV=0.3811 vs cur +0.0013 [-0.0016,+0.0042]  full-train best (('base', 0.9, 0.4, 1, 0.0), 1000, 3, np.float64(0.2), 0.0, 0.1) (0.3840)  most-chosen (('base', 0.9, 0.4, 1, 0.0), 1000, 3, np.float64(0.2), 0.0, 0.1) x5/15
+bm25 grid + depth            CV=0.3843 vs cur +0.0045 [+0.0016,+0.0075]  full-train best (('base', 0.4, 0.4, 1, 0.0), 1000, 3, np.float64(0.25), 0.0, 0.0) (0.3867)  most-chosen (('base', 0.4, 0.4, 1, 0.0), 1000, 3, np.float64(0.25), 0.0, 0.0) x7/15
+bm25 grid (no bigram) + depth CV=0.3843 vs cur +0.0045 [+0.0016,+0.0075]  full-train best (('base', 0.4, 0.4, 1, 0.0), 1000, 3, np.float64(0.25), 0.0, 0.0) (0.3867)  most-chosen (('base', 0.4, 0.4, 1, 0.0), 1000, 3, np.float64(0.25), 0.0, 0.0) x7/15
+everything                   CV=0.3824 vs cur +0.0026 [-0.0003,+0.0056]  full-train best (('base', 0.4, 0.4, 1, 0.0), 1000, 3, np.float64(0.25), 0.0, 0.0) (0.3867)  most-chosen (('base', 0.4, 0.4, 1, 0.0), 1000, 3, np.float64(0.25), 0.0, 0.0) x6/15
+BM25 alone: current=0.2558  CV-tuned=0.2594 +0.0035 [-0.0017,+0.0089]  best ('base', 0.9, 0.6, 1, 0.0)
+
+== pydocs: current z-fusion CV=0.7711
+depth only (base bm25)       CV=0.7696 vs cur -0.0015 [-0.0033,-0.0002]  full-train best (('base', 0.9, 0.4, 1, 0.0), 100, 3, np.float64(0.35), 0.0, 0.0) (0.7745)  most-chosen (('base', 0.9, 0.4, 1, 0.0), 100, 3, np.float64(0.35), 0.0, 0.0) x12/15
+bm25 grid only (d100)        CV=0.7634 vs cur -0.0077 [-0.0189,+0.0028]  full-train best (('base', 0.9, 0.3, 1, 0.0), 100, 3, np.float64(0.35), 0.0, 0.0) (0.7771)  most-chosen (('base', 0.9, 0.3, 1, 0.0), 100, 3, np.float64(0.35), 0.0, 0.0) x9/15
+cen only (base, d100)        CV=0.7617 vs cur -0.0094 [-0.0196,-0.0008]  full-train best (('base', 0.9, 0.4, 1, 0.0), 100, 3, np.float64(0.35), 0.0, 0.0) (0.7745)  most-chosen (('base', 0.9, 0.4, 1, 0.0), 100, 3, np.float64(0.35), 0.0, 0.0) x8/15
+nbd only (base, d100)        CV=0.7711 vs cur -0.0000 [-0.0082,+0.0076]  full-train best (('base', 0.9, 0.4, 1, 0.0), 100, 3, np.float64(0.35), 0.0, 0.1) (0.7792)  most-chosen (('base', 0.9, 0.4, 1, 0.0), 100, 3, np.float64(0.35), 0.0, 0.1) x9/15
+depth+cen+nbd (base bm25)    CV=0.7633 vs cur -0.0079 [-0.0212,+0.0046]  full-train best (('base', 0.9, 0.4, 1, 0.0), 100, 5, np.float64(0.35), 0.2, 0.2) (0.7797)  most-chosen (('base', 0.9, 0.4, 1, 0.0), 100, 5, np.float64(0.35), 0.2, 0.2) x3/15
+bm25 grid + depth            CV=0.7612 vs cur -0.0099 [-0.0206,-0.0001]  full-train best (('base', 0.9, 0.3, 1, 0.0), 100, 3, np.float64(0.35), 0.0, 0.0) (0.7771)  most-chosen (('base', 0.9, 0.3, 1, 0.0), 100, 3, np.float64(0.35), 0.0, 0.0) x8/15
+bm25 grid (no bigram) + depth CV=0.7670 vs cur -0.0041 [-0.0154,+0.0059]  full-train best (('base', 0.9, 0.3, 1, 0.0), 100, 3, np.float64(0.35), 0.0, 0.0) (0.7771)  most-chosen (('base', 0.9, 0.3, 1, 0.0), 100, 3, np.float64(0.35), 0.0, 0.0) x10/15
+everything                   CV=0.7627 vs cur -0.0084 [-0.0221,+0.0047]  full-train best (('base', 0.6, 0.3, 1, 0.0), 100, 3, np.float64(0.35), 0.0, 0.2) (0.7835)  most-chosen (('base', 0.6, 0.3, 1, 0.0), 100, 3, np.float64(0.35), 0.0, 0.2) x5/15
+BM25 alone: current=0.6813  CV-tuned=0.6755 -0.0057 [-0.0141,+0.0020]  best ('base', 0.9, 0.3, 1, 0.0)

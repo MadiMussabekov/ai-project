@@ -6,7 +6,7 @@ each of us two open questions and may ask to re-run code with new parameters.
 
 | Member | Role | Files | Tests |
 |---|---|---|---|
-| Madi Mussabekov | Team lead; bandits, BM25-first routers, Q-learning, features, integration | `src/arr/bandits.py`, `src/arr/qlearning.py`, `src/arr/features.py`, `src/arr/config.py`, `src/arr/cli.py`, `src/arr/experiments.py` (integration part), `src/arr/routers/__init__.py` | `tests/test_bandits.py`, `tests/test_features.py` |
+| Madi Mussabekov | Team lead; bandits, BM25-first routers, Q-learning, features, integration | `src/arr/bandits.py`, `src/arr/qlearning.py`, `src/arr/features.py`, `src/arr/config.py`, `src/arr/cli.py`, `src/arr/experiments.py` (integration part), `src/arr/fusion.py`, `src/arr/deploy.py`, `src/arr/routers/__init__.py` | `tests/test_bandits.py`, `tests/test_features.py` |
 | Azat Amen | Datasets, domain corpus, question labelling | `src/arr/data.py`, `data/processed/pydocs/spot_check.csv` (manual check) | `tests/test_data.py` |
 | Altair Kabdrakhmanov | Retrieval backends, answer generation | `src/arr/retrieval.py`, `src/arr/llm.py` | `tests/test_retrieval.py` |
 | Azat Abutalifov | Evaluation harness, oracle table, statistics | `src/arr/evaluation.py`, `experiments.py`: `significance`, `fixed_retriever_table`, `by_question_type` | `tests/test_evaluation.py` |

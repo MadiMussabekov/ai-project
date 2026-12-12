@@ -106,6 +106,13 @@ def cmd_fusion(args):
     print(main.round(4).to_string(index=False))
 
 
+def cmd_deploy(args):
+    from .deploy import run_all
+
+    df = run_all(tuple(args.datasets))
+    print(df.round(4).to_string(index=False))
+
+
 def cmd_run(args):
     """Evaluate one router with user-chosen parameters next to the fixed baselines."""
     from .evaluation import evaluate_choices
@@ -224,6 +231,8 @@ def main(argv=None):
     s.add_argument("--no-llm", action="store_true"); s.set_defaults(fn=cmd_experiment)
     s = sub.add_parser("fusion", help="tuned z-fusion and BM25-first cascade (params from train)")
     s.add_argument("--datasets", nargs="+", default=list(DATASETS)); s.set_defaults(fn=cmd_fusion)
+    s = sub.add_parser("deploy", help="final system on in-process embedders (needs pip install -e .[fast])")
+    s.add_argument("--datasets", nargs="+", default=list(DATASETS)); s.set_defaults(fn=cmd_deploy)
 
     for name, fn in (("run", cmd_run), ("ask", cmd_ask)):
         s = sub.add_parser(name)

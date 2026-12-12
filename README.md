@@ -30,7 +30,10 @@ BM25 choice did not need).
 **Result in one line.** Per-question routers do not beat the best fixed retriever, but the
 learned cascade (BM25, then z-fusion when BM25 is not confident) does: +0.022 nDCG@10 on
 FiQA and +0.037 on the Python docs (95% CIs exclude 0), and equal quality at 26% lower
-latency on SciFact. See `docs/report.html`, section 6.4.
+latency on SciFact. Run on in-process embedders it gives two modes: **fast**
+(granite-30m, same or better quality at 2.1-2.6x lower latency) and **quality**
+(mxbai-large, +0.03 / +0.09 / +0.07 nDCG@10 over the best fixed retriever on all
+three sets, at hybrid's latency). See `docs/report.html`, sections 6.4-6.5.
 
 ## Data
 
@@ -59,6 +62,7 @@ and `venv/bin/arr <command>`.
 ```
 run.bat experiment          # all routers x 3 datasets x 7 lambdas, stats, figures
 run.bat fusion              # tuned z-fusion + BM25-first cascade (params from train)
+run.bat deploy              # final system on in-process embedders (pip install -e .[fast])
 run.bat reliability         # NIST AI RMF checks + answer faithfulness
 ```
 

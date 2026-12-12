@@ -1,6 +1,6 @@
 # Final defense: script and Q&A prep
 
-Deck: `docs/Defense_Adaptive_Retrieval_Routing.pptx` (21 slides, about 20 min plus the demo).
+Deck: `docs/Defense_Adaptive_Retrieval_Routing.pptx` (22 slides, about 21 min plus the demo).
 The full text for each slide is in its speaker notes. The instructor can interrupt at any time, asks
 **two open questions per member** at the end (about 3 min each), and may ask us to **run the code with new parameters**.
 
@@ -17,9 +17,9 @@ The full text for each slide is in its speaker notes. The instructor can interru
 | 7 | Shyngys Utzhanov | 13 | 1:15 | The LLM-router surprise |
 | 8 | Madi Mussabekov | 14 | 1:30 | Critique: why learning did not help more |
 | 9 | Azat Amen | 15 | 1:15 | What worked: identifiers, transfer |
-| 10 | Madi Mussabekov | 16–17 | 2:00 | From critique to a better system: z-fusion and cascade |
-| 11 | Shyngys Utzhanov | 18–19 | 3:00 | NIST reliability check, live demo |
-| 12 | Madi Mussabekov | 20–21 | 1:00 | Conclusion, questions |
+| 10 | Madi Mussabekov | 16–18 | 3:00 | From critique to a better system: z-fusion, cascade, fast and quality modes |
+| 11 | Shyngys Utzhanov | 19–20 | 3:00 | NIST reliability check, live demo |
+| 12 | Madi Mussabekov | 21–22 | 1:00 | Conclusion, questions |
 
 ## Before the defense (checklist)
 
@@ -38,6 +38,7 @@ run.bat run -d scifact -r lin-eps-greedy --eps 0.3 --epochs 3
 run.bat run -d pydocs -r classifier --C 0.1
 run.bat run -d scifact -r bm25-first                             # BM25 first, then decide
 run.bat run -d pydocs -r cascade --lam 0.2                       # our final system, params from train
+run.bat deploy --datasets pydocs                                 # fast (granite) and quality (mxbai) modes, ~1 min
 run.bat ask "json.dumps" -d pydocs -r cascade                    # confident BM25 -> stops in < 1 ms
 run.bat run -d pydocs -r q-learning --lam 0.02 --q-alpha 0.2 --eps 0.3
 run.bat run -d fiqa -r rules --lam 0
@@ -71,6 +72,12 @@ every learner toward BM25. That is a good live check that the reward works.
   z-scores keep it. Bruch et al. (TOIS 2024) found the same on BEIR.
 - **How do you know the cascade is not just cheap?** At the same share of stopped questions, random stopping loses
   0.012–0.013 nDCG on SciFact and Python docs (slide 17).
+- **Why is in-process embedding so much faster?** Ollama's HTTP path costs about 10 ms per call whatever the model:
+  granite-30m takes ~14 ms through Ollama and ~5 ms in-process. The vectors are the same model, so quality does not change.
+- **Isn't mxbai's gain just memorised BEIR data?** Possibly in part, we say so. But our own Python-docs corpus is certainly
+  unseen and shows +0.072 nDCG@10 over hybrid, CI [+0.042, +0.104].
+- **Why not a cross-encoder reranker?** We tried three. Only bge-reranker-v2-m3 helps (+0.01 to +0.04 on train), and it costs
+  100–500 ms per question, 7–35× the whole pipeline. At our price of time it does not pay.
 - **Is the oracle table cheating?** It is used only to simulate feedback on *train* and as an upper bound. Every reported number is on the test split.
 
 ### Azat Amen: data

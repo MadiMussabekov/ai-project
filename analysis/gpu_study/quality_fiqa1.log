@@ -1,0 +1,3 @@
+fiqa nomic-embed-text {"dense": 0.3653, "zfusion_cv": 0.3806, "alpha": 0.25, "zfusion_train_best": 0.3823}
+fiqa embeddinggemma {"dense": 0.4705, "zfusion_cv": 0.4726, "alpha": 0.1, "zfusion_train_best": 0.4744}
+fiqa nomic-embed-text+embeddinggemma {"zfusion3_cv": 0.47271066399762396, "w": [0.1, 0.05, 0.85], "train_best": 0.4751690034525056}

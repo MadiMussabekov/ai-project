@@ -1,0 +1,20 @@
+  0/5183 20s
+granite-embedding:30m scifact: docs 5183 in 54s
+{"model": "granite-embedding:30m", "dataset": "scifact", "n": 200, "median_ms": 14.283199999226781, "mean_ms": 14.557815499965727, "p95_ms": 18.81693499981338}
+  0/3150 3s
+granite-embedding:30m pydocs: docs 3150 in 19s
+  0/5183 14s
+embeddinggemma scifact: docs 5183 in 101s
+{"model": "embeddinggemma", "dataset": "scifact", "n": 200, "median_ms": 18.265249999785738, "mean_ms": 18.099886999916635, "p95_ms": 22.256574999937584}
+  0/3150 3s
+embeddinggemma pydocs: docs 3150 in 58s
+  0/5183 10s
+mxbai-embed-large scifact: docs 5183 in 99s
+{"model": "mxbai-embed-large", "dataset": "scifact", "n": 200, "median_ms": 17.254350000257546, "mean_ms": 17.469113499964806, "p95_ms": 20.662499999889405}
+  0/3150 3s
+mxbai-embed-large pydocs: docs 3150 in 54s
+  0/5183 10s
+snowflake-arctic-embed2 scifact: docs 5183 in 102s
+{"model": "snowflake-arctic-embed2", "dataset": "scifact", "n": 200, "median_ms": 14.73580000038055, "mean_ms": 15.455713999945146, "p95_ms": 18.694564999259455}
+  0/3150 3s
+snowflake-arctic-embed2 pydocs: docs 3150 in 55s

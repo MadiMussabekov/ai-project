@@ -108,7 +108,7 @@ const chartBase = {
 // ===================================================================== 4 claims
 {
   const s = content("1 · Problem statement and claims", "Routing as a decision under uncertainty", "Altair",
-    "Formally: the state is the question's feature vector, the action is the retriever, and the reward is nDCG at 10 minus lambda times latency. Lambda is the price of time. We only see the reward of the action we take, which makes this a contextual bandit. We set out four claims, and we will tell you honestly which ones survived: headroom yes, learned routing capturing it no, latency savings yes, and one we did not expect, that hard labels are a bad training signal. The fifth claim came from our own critique: learn what is stable, the fusion weight and one confidence threshold, instead of a per-question choice. That one held on two of three corpora.");
+    "Formally: the state is the question's feature vector, the action is the retriever, and the reward is nDCG at 10 minus lambda times latency. Lambda is the price of time. We only see the reward of the action we take, which makes this a contextual bandit. We set out four claims, and we will tell you honestly which ones survived: headroom yes, learned routing capturing it no, latency savings yes, and one we did not expect, that hard labels are a bad training signal. The fifth claim came from our own critique: learn what is stable, the fusion weight and one confidence threshold, instead of a per-question choice. That one held: on two of three corpora with our original embedder, and on all three with a stronger one.");
   card(s, 0.5, 1.3, 4.3, 1.35, NAVY, NAVY);
   T(s, "REWARD", { x: 0.7, y: 1.42, w: 3.9, h: 0.2, fontSize: 9, bold: true, color: "A9B0BC" });
   T(s, "r(q, a) = nDCG@10 − λ · latency / 100 ms", { x: 0.7, y: 1.67, w: 3.9, h: 0.4, fontSize: 16, bold: true, color: WHITE });
@@ -124,7 +124,7 @@ const chartBase = {
     ["C2 A learned router captures a significant part of it", "NOT CONFIRMED", ORANGE],
     ["C3 Routing saves latency at equal quality", "CONFIRMED*", GREEN],
     ["C4 Hard oracle labels are a poor training signal", "FOUND", BLUE],
-    ["C5 Learned fusion + cascade beat the best fixed", "2 OF 3 SETS", GREEN]];
+    ["C5 Learned fusion + cascade beat the best fixed", "CONFIRMED", GREEN]];
   claims.forEach(([c, v, col], i) => {
     const y = 1.68 + i * 0.62;
     card(s, 5.2, y, 4.3, 0.54, WHITE);
@@ -395,6 +395,21 @@ const chartBase = {
   { x: 0.65, y: 4.45, w: 8.7, h: 0.6, fontSize: 11 });
 }
 
+// ===================================================================== 18 deployment modes
+{
+  const s = content("5 · From critique to a better system", "Two modes: faster than hybrid, or better everywhere", "Madi",
+    "Last step. Our latency is mostly the query embedding, and we found that Ollama's HTTP path adds about 10 milliseconds to every call, whatever the model. So we ran the same final system with embedders loaded in-process on the GPU. Fast mode uses granite, a 30-million-parameter model: the same or better quality than the best fixed retriever at 2 to 2.6 times lower latency. Quality mode uses mxbai-large: it beats the best fixed retriever on all three corpora, every interval above zero, at the latency of hybrid. One caveat: the BEIR training sets may be in mxbai's training data, but our own Python corpus is certainly unseen and shows the same gain, plus 0.07. Same protocol as before: parameters from train, test run once.");
+  s.addImage({ path: FIG("deploy_pareto.png"), x: 0.75, y: 1.12, w: 8.5, h: 2.98 });
+  const st = [["Fast · granite-30m", "2.1–2.6× faster than the best fixed retriever, same or better quality", BLUE],
+    ["Quality · mxbai-large", "+0.03 / +0.09 / +0.07 nDCG@10 over the best fixed, every CI > 0, at hybrid's latency", ORANGE]];
+  st.forEach(([h, l, c], i) => {
+    const x = 0.5 + i * 4.55;
+    card(s, x, 4.2, 4.45, 0.9, WHITE);
+    T(s, h, { x: x + 0.15, y: 4.27, w: 4.15, h: 0.3, fontSize: 13, bold: true, color: c });
+    T(s, l, { x: x + 0.15, y: 4.58, w: 4.15, h: 0.48, fontSize: 11, color: INK });
+  });
+}
+
 // ===================================================================== 16 reliability
 {
   const s = content("6 · Reliability", "NIST AI RMF checklist: where the router fails", "Shyngys",
@@ -425,6 +440,7 @@ const chartBase = {
     { text: "run.bat run -d fiqa -r linucb --lam 0.1 --alpha 1.0", options: { breakLine: true, color: WHITE } },
     { text: "run.bat run -d pydocs -r q-learning --lam 0.02", options: { breakLine: true, color: WHITE } },
     { text: "run.bat run -d pydocs -r cascade", options: { breakLine: true, color: WHITE } },
+    { text: "run.bat deploy --datasets pydocs", options: { breakLine: true, color: WHITE } },
     { text: " ", options: { breakLine: true } },
     { text: "run.bat ask \"How do I make json.dumps", options: { breakLine: true, color: WHITE } },
     { text: "  sort the keys?\" -d pydocs -r cascade --answer", options: { breakLine: true, color: WHITE } },
@@ -446,10 +462,10 @@ const chartBase = {
   s.addText("CONCLUSION", { placeholder: "kicker" });
   s.addText("Routing has a large upside, but the question alone does not reveal it", { placeholder: "title" });
   const items = [["What we learned", ["Per-question routing: big oracle headroom, but the question does not reveal it",
-    "Learn what is stable instead: one fusion weight + one BM25 threshold beat the best fixed retriever (FiQA, Python docs)",
-    "Hard labels break on ties; predict the reward instead",
+    "Learn what is stable instead: one fusion weight + one BM25 threshold beat the best fixed retriever",
+    "Run the embedder in-process: 2–2.6× faster, or a stronger model at hybrid's latency",
     "Charge the router for its own time: the LLM router fails that test"]],
-  ["Next steps", ["A stronger relevance signal (a small cross-encoder on the top results), charged for its cost",
+  ["Next steps", ["A cheap reranker: today only bge-reranker-v2-m3 helps, at 100–500 ms",
     "More training questions per domain; contextual Thompson sampling",
     "A second reviewer for domain questions; a judge from a different model family"]]];
   items.forEach(([h, list], i) => {
@@ -458,7 +474,7 @@ const chartBase = {
     T(s, list.map((t, j) => ({ text: t, options: { bullet: true, breakLine: j < list.length - 1 } })),
       { x, y: 2.75, w: 4.2, h: 2.4, fontSize: 12, color: WHITE, paraSpaceAfter: 6 });
   });
-  s.addNotes("[Madi] To conclude. The upside of per-question routing is real, 6 to 12 points of nDCG, but question features reveal little of it, and no learned router captured a significant part. A one-line reflex rule is the baseline to beat. Hard labels break on ties, so predict rewards. And always charge a router for its own decision time. We also tried letting the agent look at BM25's scores before deciding, and that did not help either. For future work, the router needs a stronger relevance signal, such as a small cross-encoder, and it must pay for it. But learning what is stable, one fusion weight per corpus and one confidence threshold for BM25, gave a system that beats the best fixed retriever on FiQA and on the Python docs, and matches it on SciFact at a quarter less latency. Thank you; we are happy to take questions, and each topic's owner will answer.");
+  s.addNotes("[Madi] To conclude. The upside of per-question routing is real, 6 to 12 points of nDCG, but question features reveal little of it, and no learned router captured a significant part. A one-line reflex rule is the baseline to beat. Hard labels break on ties, so predict rewards. And always charge a router for its own decision time. We also tried letting the agent look at BM25's scores before deciding, and that did not help either. For future work, the router needs a stronger relevance signal, such as a small cross-encoder, and it must pay for it. But learning what is stable, one fusion weight per corpus and one confidence threshold for BM25, gave a system that beats the best fixed retriever on FiQA and on the Python docs, and matches it on SciFact at a quarter less latency. With an in-process embedder we can choose: the same quality at less than half the latency, or better quality than every fixed retriever at the same latency. Thank you; we are happy to take questions, and each topic's owner will answer.");
 }
 
 // ===================================================================== 19 questions

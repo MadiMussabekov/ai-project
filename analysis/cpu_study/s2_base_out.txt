@@ -1,0 +1,126 @@
+
+== scifact (base BM25)  current z-fusion CV = 0.7593
+A: z, depth100 (sanity, tuned bm25?)   CV=0.7593  vs cur +0.0000 [+0.0000,+0.0000]  full-train best ('z', 100, np.float64(0.35)) 0.7600  chosen-set 2
+A: norm=z, depth CV-chosen             CV=0.7605  vs cur +0.0013 [-0.0017,+0.0042]  full-train best ('z', 1000, np.float64(0.25)) 0.7612  chosen-set 2
+A: norm=mm, depth CV-chosen            CV=0.7570  vs cur -0.0022 [-0.0054,+0.0009]  full-train best ('mm', 200, np.float64(0.35)) 0.7598  chosen-set 5
+A: norm=r10, depth CV-chosen           CV=0.7404  vs cur -0.0189 [-0.0270,-0.0109]  full-train best ('r10', 1000, np.float64(0.4)) 0.7432  chosen-set 3
+A: norm=r30, depth CV-chosen           CV=0.7378  vs cur -0.0215 [-0.0298,-0.0132]  full-train best ('r30', 1000, np.float64(0.5)) 0.7424  chosen-set 4
+A: norm=r60, depth CV-chosen           CV=0.7366  vs cur -0.0227 [-0.0310,-0.0144]  full-train best ('r60', 50, np.float64(0.5)) 0.7412  chosen-set 5
+A: norm=r100, depth CV-chosen          CV=0.7359  vs cur -0.0234 [-0.0324,-0.0146]  full-train best ('r100', 1000, np.float64(0.2)) 0.7412  chosen-set 5
+A: z, depth=50                         CV=0.7593  vs cur +0.0000 [-0.0024,+0.0024]  full-train best ('z', 50, np.float64(0.4)) 0.7593  chosen-set 1
+A: z, depth=100                        CV=0.7593  vs cur +0.0000 [+0.0000,+0.0000]  full-train best ('z', 100, np.float64(0.35)) 0.7600  chosen-set 2
+A: z, depth=200                        CV=0.7593  vs cur +0.0000 [-0.0034,+0.0036]  full-train best ('z', 200, np.float64(0.3)) 0.7602  chosen-set 2
+A: z, depth=1000                       CV=0.7612  vs cur +0.0019 [-0.0012,+0.0051]  full-train best ('z', 1000, np.float64(0.25)) 0.7612  chosen-set 1
+A: all norm x depth x alpha            CV=0.7606  vs cur +0.0014 [-0.0016,+0.0044]  full-train best ('z', 1000, np.float64(0.25)) 0.7612  chosen-set 2
+B: rm3 only, m=3                       CV=0.7547  vs cur -0.0046 [-0.0093,-0.0001]  full-train best (3, np.float64(0.3), np.float64(0.1), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.7604  chosen-set 6
+B: rm3 only, m=5                       CV=0.7564  vs cur -0.0028 [-0.0071,+0.0012]  full-train best (5, np.float64(0.3), np.float64(0.1), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.7608  chosen-set 5
+B: rm3 only, m=10                      CV=0.7581  vs cur -0.0011 [-0.0052,+0.0028]  full-train best (10, np.float64(0.3), np.float64(0.1), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.7611  chosen-set 4
+B: rm3 only, m=CV                      CV=0.7545  vs cur -0.0047 [-0.0093,-0.0005]  full-train best (10, np.float64(0.3), np.float64(0.1), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.7611  chosen-set 8
+B: cen (Rocchio) only, m=3             CV=0.7634  vs cur +0.0041 [-0.0020,+0.0105]  full-train best (3, np.float64(0.25), np.float64(0.0), np.float64(0.5), np.float64(0.0), np.float64(0.0)) 0.7648  chosen-set 3
+B: cen (Rocchio) only, m=5             CV=0.7614  vs cur +0.0021 [-0.0027,+0.0070]  full-train best (5, np.float64(0.3), np.float64(0.0), np.float64(0.35), np.float64(0.0), np.float64(0.0)) 0.7643  chosen-set 3
+B: cen (Rocchio) only, m=10            CV=0.7584  vs cur -0.0009 [-0.0046,+0.0029]  full-train best (10, np.float64(0.35), np.float64(0.0), np.float64(0.1), np.float64(0.0), np.float64(0.0)) 0.7613  chosen-set 5
+B: cen (Rocchio) only, m=CV            CV=0.7610  vs cur +0.0017 [-0.0037,+0.0071]  full-train best (3, np.float64(0.25), np.float64(0.0), np.float64(0.5), np.float64(0.0), np.float64(0.0)) 0.7648  chosen-set 5
+B: nbd only, m=3                       CV=0.7598  vs cur +0.0006 [-0.0034,+0.0045]  full-train best (3, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.2), np.float64(0.0)) 0.7618  chosen-set 3
+B: nbd only, m=5                       CV=0.7598  vs cur +0.0006 [-0.0034,+0.0045]  full-train best (5, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.2), np.float64(0.0)) 0.7618  chosen-set 3
+B: nbd only, m=10                      CV=0.7598  vs cur +0.0006 [-0.0034,+0.0045]  full-train best (10, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.2), np.float64(0.0)) 0.7618  chosen-set 3
+B: nbd only, m=CV                      CV=0.7598  vs cur +0.0006 [-0.0034,+0.0045]  full-train best (3, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.2), np.float64(0.0)) 0.7618  chosen-set 3
+B: nbb only, m=3                       CV=0.7606  vs cur +0.0013 [-0.0028,+0.0054]  full-train best (3, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.1)) 0.7622  chosen-set 2
+B: nbb only, m=5                       CV=0.7606  vs cur +0.0013 [-0.0028,+0.0054]  full-train best (5, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.1)) 0.7622  chosen-set 2
+B: nbb only, m=10                      CV=0.7606  vs cur +0.0013 [-0.0028,+0.0054]  full-train best (10, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.1)) 0.7622  chosen-set 2
+B: nbb only, m=CV                      CV=0.7606  vs cur +0.0013 [-0.0028,+0.0054]  full-train best (3, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.1)) 0.7622  chosen-set 2
+B: rm3+cen, m=3                        CV=0.7634  vs cur +0.0041 [-0.0020,+0.0105]  full-train best (3, np.float64(0.25), np.float64(0.0), np.float64(0.5), np.float64(0.0), np.float64(0.0)) 0.7648  chosen-set 3
+B: rm3+cen, m=5                        CV=0.7614  vs cur +0.0021 [-0.0027,+0.0070]  full-train best (5, np.float64(0.3), np.float64(0.0), np.float64(0.35), np.float64(0.0), np.float64(0.0)) 0.7643  chosen-set 3
+B: rm3+cen, m=10                       CV=0.7567  vs cur -0.0026 [-0.0066,+0.0014]  full-train best (10, np.float64(0.35), np.float64(0.0), np.float64(0.1), np.float64(0.0), np.float64(0.0)) 0.7613  chosen-set 7
+B: rm3+cen, m=CV                       CV=0.7610  vs cur +0.0017 [-0.0037,+0.0071]  full-train best (3, np.float64(0.25), np.float64(0.0), np.float64(0.5), np.float64(0.0), np.float64(0.0)) 0.7648  chosen-set 5
+B: cen+nbd, m=3                        CV=0.7628  vs cur +0.0035 [-0.0025,+0.0096]  full-train best (3, np.float64(0.3), np.float64(0.0), np.float64(0.5), np.float64(0.1), np.float64(0.0)) 0.7650  chosen-set 4
+B: cen+nbd, m=5                        CV=0.7639  vs cur +0.0046 [-0.0015,+0.0108]  full-train best (5, np.float64(0.35), np.float64(0.0), np.float64(0.35), np.float64(0.1), np.float64(0.0)) 0.7661  chosen-set 5
+B: cen+nbd, m=10                       CV=0.7563  vs cur -0.0029 [-0.0069,+0.0009]  full-train best (10, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.2), np.float64(0.0)) 0.7618  chosen-set 8
+B: cen+nbd, m=CV                       CV=0.7635  vs cur +0.0043 [-0.0019,+0.0104]  full-train best (5, np.float64(0.35), np.float64(0.0), np.float64(0.35), np.float64(0.1), np.float64(0.0)) 0.7661  chosen-set 6
+B: everything, m=3                     CV=0.7617  vs cur +0.0024 [-0.0032,+0.0082]  full-train best (3, np.float64(0.3), np.float64(0.0), np.float64(0.5), np.float64(0.1), np.float64(0.0)) 0.7650  chosen-set 5
+B: everything, m=5                     CV=0.7639  vs cur +0.0046 [-0.0015,+0.0108]  full-train best (5, np.float64(0.35), np.float64(0.0), np.float64(0.35), np.float64(0.1), np.float64(0.0)) 0.7661  chosen-set 5
+B: everything, m=10                    CV=0.7553  vs cur -0.0040 [-0.0080,+0.0001]  full-train best (10, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.1)) 0.7622  chosen-set 11
+B: everything, m=CV                    CV=0.7635  vs cur +0.0043 [-0.0019,+0.0104]  full-train best (5, np.float64(0.35), np.float64(0.0), np.float64(0.35), np.float64(0.1), np.float64(0.0)) 0.7661  chosen-set 6
+
+== fiqa (base BM25)  current z-fusion CV = 0.3798
+A: z, depth100 (sanity, tuned bm25?)   CV=0.3798  vs cur +0.0000 [+0.0000,+0.0000]  full-train best ('z', 100, np.float64(0.25)) 0.3823  chosen-set 3
+A: norm=z, depth CV-chosen             CV=0.3825  vs cur +0.0027 [+0.0002,+0.0053]  full-train best ('z', 1000, np.float64(0.15)) 0.3836  chosen-set 2
+A: norm=mm, depth CV-chosen            CV=0.3821  vs cur +0.0023 [+0.0003,+0.0044]  full-train best ('mm', 1000, np.float64(0.15)) 0.3837  chosen-set 2
+A: norm=r10, depth CV-chosen           CV=0.3778  vs cur -0.0021 [-0.0075,+0.0035]  full-train best ('r10', 1000, np.float64(0.25)) 0.3791  chosen-set 3
+A: norm=r30, depth CV-chosen           CV=0.3783  vs cur -0.0015 [-0.0074,+0.0043]  full-train best ('r30', 200, np.float64(0.2)) 0.3788  chosen-set 2
+A: norm=r60, depth CV-chosen           CV=0.3754  vs cur -0.0044 [-0.0107,+0.0017]  full-train best ('r60', 100, np.float64(0.2)) 0.3767  chosen-set 3
+A: norm=r100, depth CV-chosen          CV=0.3751  vs cur -0.0047 [-0.0107,+0.0014]  full-train best ('r100', 100, np.float64(0.15)) 0.3758  chosen-set 2
+A: z, depth=50                         CV=0.3798  vs cur -0.0000 [-0.0027,+0.0027]  full-train best ('z', 50, np.float64(0.15)) 0.3820  chosen-set 3
+A: z, depth=100                        CV=0.3798  vs cur +0.0000 [+0.0000,+0.0000]  full-train best ('z', 100, np.float64(0.25)) 0.3823  chosen-set 3
+A: z, depth=200                        CV=0.3808  vs cur +0.0010 [-0.0007,+0.0028]  full-train best ('z', 200, np.float64(0.2)) 0.3826  chosen-set 3
+A: z, depth=1000                       CV=0.3825  vs cur +0.0027 [+0.0002,+0.0053]  full-train best ('z', 1000, np.float64(0.15)) 0.3836  chosen-set 2
+A: all norm x depth x alpha            CV=0.3819  vs cur +0.0021 [-0.0002,+0.0044]  full-train best ('mm', 1000, np.float64(0.15)) 0.3837  chosen-set 4
+B: rm3 only, m=3                       CV=0.3798  vs cur +0.0000 [+0.0000,+0.0000]  full-train best (3, np.float64(0.25), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.3823  chosen-set 3
+B: rm3 only, m=5                       CV=0.3791  vs cur -0.0007 [-0.0014,-0.0000]  full-train best (5, np.float64(0.25), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.3823  chosen-set 4
+B: rm3 only, m=10                      CV=0.3798  vs cur +0.0000 [+0.0000,+0.0000]  full-train best (10, np.float64(0.25), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.3823  chosen-set 3
+B: rm3 only, m=CV                      CV=0.3791  vs cur -0.0007 [-0.0014,-0.0000]  full-train best (3, np.float64(0.25), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.3823  chosen-set 4
+B: cen (Rocchio) only, m=3             CV=0.3795  vs cur -0.0003 [-0.0008,+0.0001]  full-train best (3, np.float64(0.25), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.3823  chosen-set 4
+B: cen (Rocchio) only, m=5             CV=0.3798  vs cur +0.0000 [+0.0000,+0.0000]  full-train best (5, np.float64(0.25), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.3823  chosen-set 3
+B: cen (Rocchio) only, m=10            CV=0.3798  vs cur +0.0000 [+0.0000,+0.0000]  full-train best (10, np.float64(0.25), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.3823  chosen-set 3
+B: cen (Rocchio) only, m=CV            CV=0.3795  vs cur -0.0003 [-0.0008,+0.0001]  full-train best (3, np.float64(0.25), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.3823  chosen-set 4
+B: nbd only, m=3                       CV=0.3814  vs cur +0.0016 [-0.0010,+0.0042]  full-train best (3, np.float64(0.2), np.float64(0.0), np.float64(0.0), np.float64(0.1), np.float64(0.0)) 0.3834  chosen-set 3
+B: nbd only, m=5                       CV=0.3814  vs cur +0.0016 [-0.0010,+0.0042]  full-train best (5, np.float64(0.2), np.float64(0.0), np.float64(0.0), np.float64(0.1), np.float64(0.0)) 0.3834  chosen-set 3
+B: nbd only, m=10                      CV=0.3814  vs cur +0.0016 [-0.0010,+0.0042]  full-train best (10, np.float64(0.2), np.float64(0.0), np.float64(0.0), np.float64(0.1), np.float64(0.0)) 0.3834  chosen-set 3
+B: nbd only, m=CV                      CV=0.3814  vs cur +0.0016 [-0.0010,+0.0042]  full-train best (3, np.float64(0.2), np.float64(0.0), np.float64(0.0), np.float64(0.1), np.float64(0.0)) 0.3834  chosen-set 3
+B: nbb only, m=3                       CV=0.3798  vs cur +0.0000 [+0.0000,+0.0000]  full-train best (3, np.float64(0.25), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.3823  chosen-set 3
+B: nbb only, m=5                       CV=0.3798  vs cur +0.0000 [+0.0000,+0.0000]  full-train best (5, np.float64(0.25), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.3823  chosen-set 3
+B: nbb only, m=10                      CV=0.3798  vs cur +0.0000 [+0.0000,+0.0000]  full-train best (10, np.float64(0.25), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.3823  chosen-set 3
+B: nbb only, m=CV                      CV=0.3798  vs cur +0.0000 [+0.0000,+0.0000]  full-train best (3, np.float64(0.25), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.3823  chosen-set 3
+B: rm3+cen, m=3                        CV=0.3795  vs cur -0.0003 [-0.0008,+0.0001]  full-train best (3, np.float64(0.25), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.3823  chosen-set 4
+B: rm3+cen, m=5                        CV=0.3791  vs cur -0.0007 [-0.0014,-0.0000]  full-train best (5, np.float64(0.25), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.3823  chosen-set 4
+B: rm3+cen, m=10                       CV=0.3798  vs cur +0.0000 [+0.0000,+0.0000]  full-train best (10, np.float64(0.25), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.3823  chosen-set 3
+B: rm3+cen, m=CV                       CV=0.3788  vs cur -0.0010 [-0.0019,-0.0002]  full-train best (3, np.float64(0.25), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.3823  chosen-set 5
+B: cen+nbd, m=3                        CV=0.3808  vs cur +0.0009 [-0.0016,+0.0036]  full-train best (3, np.float64(0.2), np.float64(0.0), np.float64(0.0), np.float64(0.1), np.float64(0.0)) 0.3834  chosen-set 4
+B: cen+nbd, m=5                        CV=0.3814  vs cur +0.0016 [-0.0010,+0.0042]  full-train best (5, np.float64(0.2), np.float64(0.0), np.float64(0.0), np.float64(0.1), np.float64(0.0)) 0.3834  chosen-set 3
+B: cen+nbd, m=10                       CV=0.3814  vs cur +0.0016 [-0.0010,+0.0042]  full-train best (10, np.float64(0.2), np.float64(0.0), np.float64(0.0), np.float64(0.1), np.float64(0.0)) 0.3834  chosen-set 3
+B: cen+nbd, m=CV                       CV=0.3808  vs cur +0.0009 [-0.0016,+0.0036]  full-train best (3, np.float64(0.2), np.float64(0.0), np.float64(0.0), np.float64(0.1), np.float64(0.0)) 0.3834  chosen-set 4
+B: everything, m=3                     CV=0.3808  vs cur +0.0009 [-0.0016,+0.0036]  full-train best (3, np.float64(0.2), np.float64(0.0), np.float64(0.0), np.float64(0.1), np.float64(0.0)) 0.3834  chosen-set 4
+B: everything, m=5                     CV=0.3806  vs cur +0.0008 [-0.0017,+0.0033]  full-train best (5, np.float64(0.2), np.float64(0.0), np.float64(0.0), np.float64(0.1), np.float64(0.0)) 0.3834  chosen-set 4
+B: everything, m=10                    CV=0.3814  vs cur +0.0016 [-0.0010,+0.0042]  full-train best (10, np.float64(0.2), np.float64(0.0), np.float64(0.0), np.float64(0.1), np.float64(0.0)) 0.3834  chosen-set 3
+B: everything, m=CV                    CV=0.3808  vs cur +0.0009 [-0.0016,+0.0036]  full-train best (3, np.float64(0.2), np.float64(0.0), np.float64(0.0), np.float64(0.1), np.float64(0.0)) 0.3834  chosen-set 4
+
+== pydocs (base BM25)  current z-fusion CV = 0.7711
+A: z, depth100 (sanity, tuned bm25?)   CV=0.7711  vs cur +0.0000 [+0.0000,+0.0000]  full-train best ('z', 100, np.float64(0.35)) 0.7745  chosen-set 2
+A: norm=z, depth CV-chosen             CV=0.7683  vs cur -0.0028 [-0.0111,+0.0041]  full-train best ('z', 50, np.float64(0.4)) 0.7751  chosen-set 3
+A: norm=mm, depth CV-chosen            CV=0.7583  vs cur -0.0128 [-0.0243,-0.0026]  full-train best ('mm', 50, np.float64(0.35)) 0.7686  chosen-set 5
+A: norm=r10, depth CV-chosen           CV=0.7215  vs cur -0.0496 [-0.0731,-0.0271]  full-train best ('r10', 50, np.float64(0.55)) 0.7371  chosen-set 5
+A: norm=r30, depth CV-chosen           CV=0.7241  vs cur -0.0470 [-0.0739,-0.0215]  full-train best ('r30', 50, np.float64(0.55)) 0.7373  chosen-set 5
+A: norm=r60, depth CV-chosen           CV=0.7189  vs cur -0.0522 [-0.0790,-0.0269]  full-train best ('r60', 50, np.float64(0.55)) 0.7357  chosen-set 7
+A: norm=r100, depth CV-chosen          CV=0.7218  vs cur -0.0493 [-0.0780,-0.0220]  full-train best ('r100', 100, np.float64(0.55)) 0.7352  chosen-set 5
+A: z, depth=50                         CV=0.7693  vs cur -0.0018 [-0.0121,+0.0078]  full-train best ('z', 50, np.float64(0.4)) 0.7751  chosen-set 2
+A: z, depth=100                        CV=0.7711  vs cur +0.0000 [+0.0000,+0.0000]  full-train best ('z', 100, np.float64(0.35)) 0.7745  chosen-set 2
+A: z, depth=200                        CV=0.7633  vs cur -0.0078 [-0.0149,-0.0019]  full-train best ('z', 200, np.float64(0.35)) 0.7702  chosen-set 3
+A: z, depth=1000                       CV=0.7686  vs cur -0.0025 [-0.0099,+0.0047]  full-train best ('z', 1000, np.float64(0.35)) 0.7704  chosen-set 2
+A: all norm x depth x alpha            CV=0.7683  vs cur -0.0028 [-0.0111,+0.0041]  full-train best ('z', 50, np.float64(0.4)) 0.7751  chosen-set 3
+B: rm3 only, m=3                       CV=0.7711  vs cur +0.0000 [+0.0000,+0.0000]  full-train best (3, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.7745  chosen-set 2
+B: rm3 only, m=5                       CV=0.7711  vs cur +0.0000 [+0.0000,+0.0000]  full-train best (5, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.7745  chosen-set 2
+B: rm3 only, m=10                      CV=0.7711  vs cur +0.0000 [+0.0000,+0.0000]  full-train best (10, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.7745  chosen-set 2
+B: rm3 only, m=CV                      CV=0.7711  vs cur +0.0000 [+0.0000,+0.0000]  full-train best (3, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.7745  chosen-set 2
+B: cen (Rocchio) only, m=3             CV=0.7619  vs cur -0.0092 [-0.0202,-0.0002]  full-train best (3, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.7745  chosen-set 4
+B: cen (Rocchio) only, m=5             CV=0.7695  vs cur -0.0016 [-0.0046,+0.0004]  full-train best (5, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.7745  chosen-set 3
+B: cen (Rocchio) only, m=10            CV=0.7702  vs cur -0.0009 [-0.0077,+0.0042]  full-train best (10, np.float64(0.35), np.float64(0.0), np.float64(0.1), np.float64(0.0), np.float64(0.0)) 0.7753  chosen-set 3
+B: cen (Rocchio) only, m=CV            CV=0.7629  vs cur -0.0082 [-0.0182,-0.0001]  full-train best (10, np.float64(0.35), np.float64(0.0), np.float64(0.1), np.float64(0.0), np.float64(0.0)) 0.7753  chosen-set 5
+B: nbd only, m=3                       CV=0.7652  vs cur -0.0059 [-0.0165,+0.0039]  full-train best (3, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.1), np.float64(0.0)) 0.7792  chosen-set 6
+B: nbd only, m=5                       CV=0.7652  vs cur -0.0059 [-0.0165,+0.0039]  full-train best (5, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.1), np.float64(0.0)) 0.7792  chosen-set 6
+B: nbd only, m=10                      CV=0.7652  vs cur -0.0059 [-0.0165,+0.0039]  full-train best (10, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.1), np.float64(0.0)) 0.7792  chosen-set 6
+B: nbd only, m=CV                      CV=0.7652  vs cur -0.0059 [-0.0165,+0.0039]  full-train best (3, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.1), np.float64(0.0)) 0.7792  chosen-set 6
+B: nbb only, m=3                       CV=0.7683  vs cur -0.0028 [-0.0082,+0.0000]  full-train best (3, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.7745  chosen-set 3
+B: nbb only, m=5                       CV=0.7683  vs cur -0.0028 [-0.0082,+0.0000]  full-train best (5, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.7745  chosen-set 3
+B: nbb only, m=10                      CV=0.7683  vs cur -0.0028 [-0.0082,+0.0000]  full-train best (10, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.7745  chosen-set 3
+B: nbb only, m=CV                      CV=0.7683  vs cur -0.0028 [-0.0082,+0.0000]  full-train best (3, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.7745  chosen-set 3
+B: rm3+cen, m=3                        CV=0.7619  vs cur -0.0092 [-0.0202,-0.0002]  full-train best (3, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.7745  chosen-set 4
+B: rm3+cen, m=5                        CV=0.7695  vs cur -0.0016 [-0.0046,+0.0004]  full-train best (5, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)) 0.7745  chosen-set 3
+B: rm3+cen, m=10                       CV=0.7702  vs cur -0.0009 [-0.0077,+0.0042]  full-train best (10, np.float64(0.35), np.float64(0.0), np.float64(0.1), np.float64(0.0), np.float64(0.0)) 0.7753  chosen-set 3
+B: rm3+cen, m=CV                       CV=0.7629  vs cur -0.0082 [-0.0182,-0.0001]  full-train best (10, np.float64(0.35), np.float64(0.0), np.float64(0.1), np.float64(0.0), np.float64(0.0)) 0.7753  chosen-set 5
+B: cen+nbd, m=3                        CV=0.7594  vs cur -0.0117 [-0.0270,+0.0021]  full-train best (3, np.float64(0.4), np.float64(0.0), np.float64(0.5), np.float64(0.2), np.float64(0.0)) 0.7795  chosen-set 10
+B: cen+nbd, m=5                        CV=0.7643  vs cur -0.0068 [-0.0189,+0.0049]  full-train best (5, np.float64(0.35), np.float64(0.0), np.float64(0.2), np.float64(0.2), np.float64(0.0)) 0.7797  chosen-set 7
+B: cen+nbd, m=10                       CV=0.7637  vs cur -0.0074 [-0.0173,+0.0019]  full-train best (10, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.1), np.float64(0.0)) 0.7792  chosen-set 8
+B: cen+nbd, m=CV                       CV=0.7600  vs cur -0.0111 [-0.0261,+0.0030]  full-train best (5, np.float64(0.35), np.float64(0.0), np.float64(0.2), np.float64(0.2), np.float64(0.0)) 0.7797  chosen-set 11
+B: everything, m=3                     CV=0.7594  vs cur -0.0117 [-0.0270,+0.0021]  full-train best (3, np.float64(0.4), np.float64(0.0), np.float64(0.5), np.float64(0.2), np.float64(0.0)) 0.7795  chosen-set 10
+B: everything, m=5                     CV=0.7643  vs cur -0.0068 [-0.0189,+0.0049]  full-train best (5, np.float64(0.35), np.float64(0.0), np.float64(0.2), np.float64(0.2), np.float64(0.0)) 0.7797  chosen-set 7
+B: everything, m=10                    CV=0.7637  vs cur -0.0074 [-0.0173,+0.0019]  full-train best (10, np.float64(0.35), np.float64(0.0), np.float64(0.0), np.float64(0.1), np.float64(0.0)) 0.7792  chosen-set 8
+B: everything, m=CV                    CV=0.7600  vs cur -0.0111 [-0.0261,+0.0030]  full-train best (5, np.float64(0.35), np.float64(0.0), np.float64(0.2), np.float64(0.2), np.float64(0.0)) 0.7797  chosen-set 11

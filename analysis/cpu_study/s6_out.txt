@@ -1,0 +1,36 @@
+
+== scifact (n=300)
+  tokenize query                               0.009 ms
+  bm25 scores (current)                        0.089 ms
+  bm25 scores (title wt 3)                     0.111 ms
+  bm25 + bigram field                          0.176 ms
+  dense scores 768d                            0.219 ms
+  dense scores pca512 (incl. q transform)      0.197 ms
+  zfuse depth100                               0.127 ms
+  zfuse depth1000                              0.497 ms
+  zfuse100 + cen(m5) + nbd                     0.283 ms
+  zfuse1000 + cen(m5) + nbd                    2.156 ms
+
+== fiqa (n=300)
+  tokenize query                               0.008 ms
+  bm25 scores (current)                        0.191 ms
+  bm25 scores (title wt 3)                     0.168 ms
+  bm25 + bigram field                          0.329 ms
+  dense scores 768d                            6.546 ms
+  dense scores pca512 (incl. q transform)      4.925 ms
+  zfuse depth100                               0.400 ms
+  zfuse depth1000                              0.710 ms
+  zfuse100 + cen(m5) + nbd                     0.638 ms
+  zfuse1000 + cen(m5) + nbd                    2.890 ms
+
+== pydocs (n=141)
+  tokenize query                               0.010 ms
+  bm25 scores (current)                        0.094 ms
+  bm25 scores (title wt 3)                     0.109 ms
+  bm25 + bigram field                          0.217 ms
+  dense scores 768d                            0.141 ms
+  dense scores pca512 (incl. q transform)      0.166 ms
+  zfuse depth100                               0.154 ms
+  zfuse depth1000                              0.428 ms
+  zfuse100 + cen(m5) + nbd                     0.227 ms
+  zfuse1000 + cen(m5) + nbd                    2.199 ms

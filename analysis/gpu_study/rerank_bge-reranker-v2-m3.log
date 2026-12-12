@@ -1,0 +1,164 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights:   2%|2         | 9/393 [00:00<00:05, 67.86it/s]Loading weights:  13%|#3        | 53/393 [00:00<00:01, 258.96it/s]Loading weights:  24%|##4       | 95/393 [00:00<00:00, 306.65it/s]Loading weights:  33%|###3      | 131/393 [00:00<00:00, 321.60it/s]Loading weights:  43%|####3     | 169/393 [00:00<00:00, 337.33it/s]Loading weights:  53%|#####2    | 207/393 [00:00<00:00, 339.03it/s]Loading weights:  62%|######2   | 244/393 [00:00<00:00, 342.78it/s]Loading weights:  73%|#######2  | 285/393 [00:00<00:00, 344.33it/s]Loading weights:  82%|########2 | 324/393 [00:00<00:00, 352.04it/s]Loading weights:  93%|#########2| 365/393 [00:01<00:00, 361.89it/s]Loading weights: 100%|##########| 393/393 [00:01<00:00, 334.07it/s]
+{
+ "model": "BAAI/bge-reranker-v2-m3",
+ "dataset": "scifact",
+ "alpha": 0.35,
+ "zf_ndcg": 0.759998341292004,
+ "score_all_s": 429.44995284080505,
+ "k": {
+  "10": {
+   "pure_ndcg": 0.7592407002653461,
+   "interp_cv_ndcg": 0.7671907812377041,
+   "beta": 0.4,
+   "interp_train_best": 0.7705658871521869,
+   "lat": {
+    "mean_ms": 109.25294550001126,
+    "median_ms": 108.21074999967095,
+    "p95_ms": 125.01524000017524
+   },
+   "cascade_pure_ndcg": 0.760349560324489,
+   "cascade_interp_ndcg": 0.7708128528577034,
+   "cascade_rerank_share": 0.7008652657601977,
+   "cascade_added_ms": 76.5715946829498
+  },
+  "20": {
+   "pure_ndcg": 0.7543185284389696,
+   "interp_cv_ndcg": 0.7730445140097619,
+   "beta": 0.5,
+   "interp_train_best": 0.7741712424134106,
+   "lat": {
+    "mean_ms": 211.42844799996055,
+    "median_ms": 204.40045000123064,
+    "p95_ms": 238.17514500115067
+   },
+   "cascade_pure_ndcg": 0.7559068205406092,
+   "cascade_interp_ndcg": 0.7755545404434272,
+   "cascade_rerank_share": 0.7008652657601977,
+   "cascade_added_ms": 148.1828553967585
+  },
+  "50": {
+   "pure_ndcg": 0.7470923021846649,
+   "interp_cv_ndcg": 0.7756845590257537,
+   "beta": 0.4,
+   "interp_train_best": 0.7756845590257537,
+   "lat": {
+    "mean_ms": 517.2679970000263,
+    "median_ms": 510.35010000032344,
+    "p95_ms": 551.8246900009217
+   },
+   "cascade_pure_ndcg": 0.7486979305523482,
+   "cascade_interp_ndcg": 0.7770678570557701,
+   "cascade_rerank_share": 0.7008652657601977,
+   "cascade_added_ms": 362.5351721866686
+  }
+ }
+}
+{
+ "model": "BAAI/bge-reranker-v2-m3",
+ "dataset": "pydocs",
+ "alpha": 0.35,
+ "zf_ndcg": 0.7745265153067407,
+ "score_all_s": 72.65075087547302,
+ "k": {
+  "10": {
+   "pure_ndcg": 0.7686316142963668,
+   "interp_cv_ndcg": 0.7899603671215125,
+   "beta": 0.5,
+   "interp_train_best": 0.7947037504614451,
+   "lat": {
+    "mean_ms": 96.4607900709425,
+    "median_ms": 95.28580000005604,
+    "p95_ms": 117.1407999991061
+   },
+   "cascade_pure_ndcg": 0.7752868886818644,
+   "cascade_interp_ndcg": 0.7947037504614451,
+   "cascade_rerank_share": 0.7163120567375887,
+   "cascade_added_ms": 69.0960269302496
+  },
+  "20": {
+   "pure_ndcg": 0.7721318992816613,
+   "interp_cv_ndcg": 0.797522056570923,
+   "beta": 0.5,
+   "interp_train_best": 0.8040902545639932,
+   "lat": {
+    "mean_ms": 195.4852234042111,
+    "median_ms": 195.81020000077842,
+    "p95_ms": 229.43759999907343
+   },
+   "cascade_pure_ndcg": 0.7814046931453754,
+   "cascade_interp_ndcg": 0.8040902545639932,
+   "cascade_rerank_share": 0.7163120567375887,
+   "cascade_added_ms": 140.02842243847746
+  },
+  "50": {
+   "pure_ndcg": 0.7807495932362654,
+   "interp_cv_ndcg": 0.8149037019007036,
+   "beta": 0.5,
+   "interp_train_best": 0.8149037019007036,
+   "lat": {
+    "mean_ms": 508.61208794331685,
+    "median_ms": 508.68050000281073,
+    "p95_ms": 573.1273000019428
+   },
+   "cascade_pure_ndcg": 0.7900223870999795,
+   "cascade_interp_ndcg": 0.8149037019007036,
+   "cascade_rerank_share": 0.7163120567375887,
+   "cascade_added_ms": 364.3249707962766
+  }
+ }
+}
+{
+ "model": "BAAI/bge-reranker-v2-m3",
+ "dataset": "fiqa",
+ "alpha": 0.25,
+ "zf_ndcg": 0.38225885157479195,
+ "score_all_s": 527.1510872840881,
+ "k": {
+  "10": {
+   "pure_ndcg": 0.3961746817928733,
+   "interp_cv_ndcg": 0.39838379965038473,
+   "beta": 0.7,
+   "interp_train_best": 0.39968371996631924,
+   "lat": {
+    "mean_ms": 101.11522100000002,
+    "median_ms": 104.36945000037667,
+    "p95_ms": 113.74856500005988
+   },
+   "cascade_pure_ndcg": 0.3961746817928733,
+   "cascade_interp_ndcg": 0.39968371996631924,
+   "cascade_rerank_share": 1.0,
+   "cascade_added_ms": 101.11522100000002
+  },
+  "20": {
+   "pure_ndcg": 0.40430744310291833,
+   "interp_cv_ndcg": 0.41072401263203473,
+   "beta": 0.6,
+   "interp_train_best": 0.4119222621976895,
+   "lat": {
+    "mean_ms": 205.113650999956,
+    "median_ms": 203.06759999948554,
+    "p95_ms": 224.43025999855308
+   },
+   "cascade_pure_ndcg": 0.40430744310291833,
+   "cascade_interp_ndcg": 0.4119222621976895,
+   "cascade_rerank_share": 1.0,
+   "cascade_added_ms": 205.113650999956
+  },
+  "50": {
+   "pure_ndcg": 0.41064046164130985,
+   "interp_cv_ndcg": 0.41562219049331817,
+   "beta": 0.7,
+   "interp_train_best": 0.4192325584101942,
+   "lat": {
+    "mean_ms": 533.2778820000203,
+    "median_ms": 536.8871499995294,
+    "p95_ms": 567.4522999992405
+   },
+   "cascade_pure_ndcg": 0.41064046164130985,
+   "cascade_interp_ndcg": 0.4192325584101942,
+   "cascade_rerank_share": 1.0,
+   "cascade_added_ms": 533.2778820000203
+  }
+ }
+}

@@ -1,0 +1,21 @@
+[scifact] new fusion alone: reward=0.7559 vs current z-fusion +0.0042 [-0.0013,+0.0097]
+
+== scifact [current BM25 stop + bm25fus]  continue-branch reward=0.7559 ndcg=0.7635 lat=15.19ms | bm25 ndcg=0.6928 | oracle-stop reward=0.7789  feat ms=0.255
+cur     reward=0.7571 stop=0.24  vs no-cascade +0.0012 [-0.0012,+0.0037]  vs CURRENT z-fusion +0.0054 [-0.0005,+0.0114]  vs CURRENT cascade +0.0035 [-0.0020,+0.0091]
+single  reward=0.7553 stop=0.28  vs no-cascade -0.0006 [-0.0033,+0.0020]  vs CURRENT z-fusion +0.0036 [-0.0024,+0.0095]  vs CURRENT cascade +0.0017 [-0.0040,+0.0075]
+logit   reward=0.7570 stop=0.25  vs no-cascade +0.0011 [-0.0008,+0.0029]  vs CURRENT z-fusion +0.0053 [-0.0004,+0.0110]  vs CURRENT cascade +0.0034 [-0.0024,+0.0093]
+gbm     reward=0.7557 stop=0.24  vs no-cascade -0.0002 [-0.0024,+0.0019]  vs CURRENT z-fusion +0.0040 [-0.0018,+0.0098]  vs CURRENT cascade +0.0022 [-0.0037,+0.0079]
+[fiqa] new fusion alone: reward=0.3716 vs current z-fusion +0.0034 [+0.0000,+0.0070]
+
+== fiqa [current BM25 stop + bm25fus]  continue-branch reward=0.3716 ndcg=0.3833 lat=23.54ms | bm25 ndcg=0.2558 | oracle-stop reward=0.4014  feat ms=0.282
+cur     reward=0.3714 stop=0.00  vs no-cascade -0.0001 [-0.0001,-0.0001]  vs CURRENT z-fusion +0.0033 [-0.0001,+0.0069]  vs CURRENT cascade +0.0011 [-0.0025,+0.0050]
+single  reward=0.3703 stop=0.01  vs no-cascade -0.0013 [-0.0022,-0.0005]  vs CURRENT z-fusion +0.0022 [-0.0013,+0.0058]  vs CURRENT cascade +0.0000 [-0.0036,+0.0038]
+logit   reward=0.3713 stop=0.01  vs no-cascade -0.0002 [-0.0005,-0.0001]  vs CURRENT z-fusion +0.0032 [-0.0002,+0.0068]  vs CURRENT cascade +0.0010 [-0.0026,+0.0048]
+gbm     reward=0.3713 stop=0.00  vs no-cascade -0.0003 [-0.0006,-0.0001]  vs CURRENT z-fusion +0.0032 [-0.0003,+0.0068]  vs CURRENT cascade +0.0010 [-0.0027,+0.0048]
+[pydocs] new fusion alone: reward=0.7582 vs current z-fusion -0.0073 [-0.0203,+0.0041]
+
+== pydocs [current BM25 stop + bm25fus]  continue-branch reward=0.7582 ndcg=0.7639 lat=11.36ms | bm25 ndcg=0.6813 | oracle-stop reward=0.7909  feat ms=0.257
+cur     reward=0.7514 stop=0.38  vs no-cascade -0.0068 [-0.0174,+0.0023]  vs CURRENT z-fusion -0.0141 [-0.0307,+0.0015]  vs CURRENT cascade -0.0158 [-0.0308,-0.0019]
+single  reward=0.7494 stop=0.40  vs no-cascade -0.0088 [-0.0208,+0.0024]  vs CURRENT z-fusion -0.0161 [-0.0327,-0.0005]  vs CURRENT cascade -0.0178 [-0.0329,-0.0039]
+logit   reward=0.7571 stop=0.35  vs no-cascade -0.0011 [-0.0093,+0.0066]  vs CURRENT z-fusion -0.0084 [-0.0237,+0.0056]  vs CURRENT cascade -0.0101 [-0.0240,+0.0025]
+gbm     reward=0.7572 stop=0.25  vs no-cascade -0.0010 [-0.0106,+0.0083]  vs CURRENT z-fusion -0.0083 [-0.0216,+0.0046]  vs CURRENT cascade -0.0100 [-0.0221,+0.0014]

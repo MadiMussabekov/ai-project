@@ -1,0 +1,10 @@
+fiqa nomic-embed-text {"dense": 0.3653, "zfusion_cv": 0.3806, "alpha": 0.25, "zfusion_train_best": 0.3823}
+fiqa mxbai-embed-large {"dense": 0.4752, "zfusion_cv": 0.481, "alpha": 0.1, "zfusion_train_best": 0.4821}
+fiqa embeddinggemma {"dense": 0.4705, "zfusion_cv": 0.4726, "alpha": 0.1, "zfusion_train_best": 0.4744}
+fiqa granite-embedding:30m {"dense": 0.3646, "zfusion_cv": 0.3776, "alpha": 0.2, "zfusion_train_best": 0.3806}
+fiqa nomic-embed-text+mxbai-embed-large {"zfusion3_cv": 0.48313202291375457, "w": [0.1, 0.1, 0.8], "train_best": 0.4839820652979592}
+fiqa nomic-embed-text+embeddinggemma {"zfusion3_cv": 0.47271066399762396, "w": [0.1, 0.05, 0.85], "train_best": 0.4751690034525056}
+fiqa nomic-embed-text+granite-embedding:30m {"zfusion3_cv": 0.40127591025919923, "w": [0.15, 0.45, 0.4], "train_best": 0.4030695438805251}
+fiqa mxbai-embed-large+embeddinggemma {"zfusion3_cv": 0.5105706714506467, "w": [0.05, 0.5, 0.45], "train_best": 0.5105706714506467}
+fiqa mxbai-embed-large+granite-embedding:30m {"zfusion3_cv": 0.4808475856574618, "w": [0.1, 0.85, 0.05], "train_best": 0.4846829572045024}
+fiqa embeddinggemma+granite-embedding:30m {"zfusion3_cv": 0.4770696391791334, "w": [0.15, 0.75, 0.1], "train_best": 0.4770696391791334}

@@ -54,7 +54,10 @@ turns the Adaptive-RAG-style labels into "pick the fastest" and breaks the class
 not need it: a fusion weight learned on train (z-normalised score mixing instead of rank fusion) and a one-threshold
 BM25-first cascade. Both were chosen on train only and scored once on test. The final system beats the best fixed
 retriever on FiQA (+0.022 nDCG@10, CI [+0.012, +0.032]) and on the domain corpus (+0.037, CI [+0.015, +0.061], and
-3.4&nbsp;ms faster), and on SciFact matches hybrid at 26% lower latency.</div>
+3.4&nbsp;ms faster), and on SciFact matches hybrid at 26% lower latency. <b>Final step:</b> the same system on a stronger
+embedder (mxbai-embed-large, run in-process) beats the best fixed retriever on all three corpora (+0.028, +0.086 and
++0.072 nDCG@10, every CI above zero) at the latency of hybrid; on a tiny embedder (granite-30m) it matches or beats it
+at 40&ndash;45% of the latency.</div>
 
 <h2>1. Broader context</h2>
 <p>Retrieval-augmented generation (RAG) [1] grounds an LLM answer in documents found by a retriever, so the
@@ -82,7 +85,8 @@ C2: a learned router captures a significant part of it (<b>not confirmed</b>: ag
 save latency at equal quality (confirmed for rules on the domain corpus: &minus;5.9&nbsp;ms per question, CI
 [&minus;6.9, &minus;5.1]). C4: hard oracle labels are a poor training signal for routing (confirmed: 36&ndash;58% ties).
 C5, added after the critique: a fusion weight and a BM25-first threshold learned on train beat the best fixed retriever
-(confirmed on FiQA and the domain corpus; on SciFact equal quality at 26% lower latency; see 6.4).</p>
+(confirmed on FiQA and the domain corpus; on SciFact equal quality at 26% lower latency; see 6.4; with a stronger
+embedder, on all three corpora, see 6.5).</p>
 
 <h2>3. Comparative literature review</h2>
 <table>
@@ -287,7 +291,47 @@ domain corpus, against 0.736 and 0.780 for the cascade. Figure 5 shows this for 
 <figcaption>Figure 5. Test quality against latency. Each blue point is the cascade with &tau; chosen on train for one &lambda; in
 {0, &hellip;, 0.5}. Grey: stopping a random set of questions of the same size. Diamonds: fixed retrievers.</figcaption></figure>
 
-<h3>6.5 Reliability check (NIST AI RMF, Measure function) (Shyngys)</h3>
+<h3>6.5 Speed and quality: the final system on other embedders</h3>
+<p>Our latency is dominated by the query embedding, and a separate train-only study showed why: Ollama's HTTP path adds
+about 10&nbsp;ms to every call, whatever the model size. So we rebuilt the final system (z-fusion plus cascade) on two
+embedders run in-process (sentence-transformers, fp16 on the GPU): <b>granite-embedding-30m</b> [16], a tiny model, and
+<b>mxbai-embed-large</b> [15], a strong one. As before, &alpha; and &tau; were chosen on train and test was scored once.
+Query-embedding time was measured per test question, one query at a time. The router experiments above keep nomic.</p>
+<table>
+<tr><th class="l">Test nDCG@10 / ms</th><th>SciFact</th><th>FiQA</th><th>PyDocs</th></tr>
+<tr class="fix"><td>best fixed retriever (nomic)</td><td>0.738 / 15.3</td><td>0.375 / 22.4</td><td>0.743 / 11.6</td></tr>
+<tr><td>z-fusion, nomic via Ollama</td><td>0.739 / 15.3</td><td>0.396 / 23.8</td><td>0.788 / 11.6</td></tr>
+<tr><td><b>fast:</b> z-fusion, granite-30m</td><td>0.754 / <b>6.6</b></td><td>0.388 / <b>8.5</b></td><td>0.788 / <b>5.5</b></td></tr>
+<tr><td><b>quality:</b> z-fusion, mxbai-large</td><td><b>0.766</b> / 16.0</td><td><b>0.460</b> / 22.4</td><td><b>0.815</b> / 15.0</td></tr>
+<tr><td>cascade, mxbai-large</td><td>0.759 / 11.8</td><td>0.460 / 22.3</td><td>0.798 / 6.9</td></tr>
+</table>
+<ul>
+<li><b>Quality mode beats the best fixed retriever everywhere.</b> mxbai z-fusion: +0.028 nDCG@10 on SciFact, CI [+0.006, +0.050];
++0.086 on FiQA, CI [+0.066, +0.105]; +0.072 on the domain corpus, CI [+0.042, +0.104]. Its latency is within 1&ndash;3&nbsp;ms of hybrid.</li>
+<li><b>Fast mode keeps the quality at 2.1&ndash;2.6&times; lower latency.</b> granite z-fusion is 8.6&nbsp;ms (SciFact), 13.9&nbsp;ms (FiQA)
+and 6.1&nbsp;ms (domain) faster than the best fixed retriever. Its quality is +0.017 (CI [&minus;0.001, +0.035]), +0.013
+(CI [&minus;0.003, +0.029]) and +0.045 (CI [+0.010, +0.080]): never worse, and significantly better on the domain corpus.</li>
+<li><b>The cascade matters less once embedding is cheap.</b> With granite in-process, skipping the embedding saves only
+about 1.5&nbsp;ms, and at &lambda;&nbsp;=&nbsp;0.05 plain z-fusion has the higher reward. The cascade still pays off with a slow
+embedder (mxbai on the domain corpus: 0.798 at 6.9&nbsp;ms instead of 0.815 at 15.0&nbsp;ms) or a higher price of time.</li>
+<li><b>Caveat.</b> The BEIR training sets may be in mxbai's training data. The domain corpus is ours and certainly unseen,
+and it shows the same gain (+0.072), so the improvement is not only memorisation.</li>
+</ul>
+<figure><img src="../results/figures/deploy_pareto.png">
+<figcaption>Figure 6. Test quality against latency. Circles: z-fusion; squares: cascade; diamonds: fixed retrievers (nomic).
+The orange curves (mxbai) dominate on quality; the blue curves (granite) dominate on speed.</figcaption></figure>
+<p><b>What we tried that did not pay off</b> (all on train, cross-validated):</p>
+<table>
+<tr><th class="l">Idea</th><th class="l">Result on train</th></tr>
+<tr><td class="l">Cross-encoder reranking of the top 10&ndash;50 (MiniLM, bge-reranker-base, bge-reranker-v2-m3)</td><td class="l">only v2-m3 helps, +0.01 to +0.04 nDCG@10, at 100&ndash;500&nbsp;ms per question</td></tr>
+<tr><td class="l">Two embedders fused with BM25</td><td class="l">gains only where training-data overlap is likely; +3 to +23&nbsp;ms</td></tr>
+<tr><td class="l">Per-question fusion weight, or choosing among the result lists after retrieval</td><td class="l">&minus;0.006 to +0.007 reward over one weight per corpus</td></tr>
+<tr><td class="l">BM25 tuned for fusion (k1&nbsp;=&nbsp;0.4), word bigrams, title boost</td><td class="l">+0.005 on FiQA (significant), about 0 elsewhere</td></tr>
+<tr><td class="l">Query expansion (RM3, dense Rocchio), embedding whitening, neighbour smoothing</td><td class="l">0 or negative</td></tr>
+<tr><td class="l">19 extra stop features for the cascade (logistic regression, gradient boosting)</td><td class="l">within &plusmn;0.003 of the one-feature rule</td></tr>
+</table>
+
+<h3>6.6 Reliability check (NIST AI RMF, Measure function) (Shyngys)</h3>
 <ul>
 <li><b>Failure modes.</b> LinUCB loses the most against the oracle on FiQA "how" questions (0.16 nDCG) and on
 domain questions without an identifier (0.16), where BM25 and dense disagree most.</li>
@@ -318,7 +362,9 @@ parameter came from train and test was scored once. On SciFact the train gain di
 <p>Per-question retrieval routing has a large theoretical upside (+0.06 to +0.12 nDCG@10), but question-level features
 reveal little of it. What does work is learning the parts that are stable across questions: one fusion weight per corpus,
 and one confidence threshold for when BM25 is enough. That system beats the best fixed retriever on two of three
-corpora with a CI that excludes zero, and on the third matches it at 26% lower latency. A simple reflex rule ("identifier &rarr; BM25") is the most useful router we found, and it should be
+corpora with a CI that excludes zero, and on the third matches it at 26% lower latency. Run on a stronger in-process
+embedder it beats the best fixed retriever on all three corpora at the same latency, and on a tiny one it keeps the quality
+at less than half the latency. A simple reflex rule ("identifier &rarr; BM25") is the most useful router we found, and it should be
 the baseline any learned router must beat. We also tested the natural fix, letting the agent look at the BM25 result list before
 deciding, and it did not help: the signal that separates the retrievers is in the documents, not in the question or in BM25's
 scores. Future work should give the router a stronger relevance signal, for example a small cross-encoder score on the top
@@ -337,7 +383,7 @@ cascade rather than by a per-question router.</p>
 <tr><td>Shyngys Utzhanov</td><td class="l">LLM zero-shot router, Streamlit demo, NIST AI RMF reliability check (<code>routers/llm_router.py, reliability.py, app/</code>)</td></tr>
 </table>
 <p><b>Reproducibility.</b> <code>run.bat setup</code>, <code>run.bat prepare --questions 300</code>, review <code>spot_check.csv</code>,
-<code>run.bat experiment</code>, <code>run.bat fusion</code>, <code>run.bat reliability</code>. The test cases are in <code>tests/</code> (25 unit tests)
+<code>run.bat experiment</code>, <code>run.bat fusion</code>, <code>run.bat deploy</code> (needs <code>pip install -e .[fast]</code>), <code>run.bat reliability</code>. The test cases are in <code>tests/</code> (25 unit tests)
 and all result tables are in <code>results/</code>. Any router can be re-run with new parameters, for example
 <code>run.bat run -d fiqa -r linucb --lam 0.1 --alpha 1.0</code>.</p>
 
@@ -355,6 +401,8 @@ and all result tables are in <code>results/</code>. Any router can be re-run wit
 <li>L. Li, W. Chu, J. Langford, R. Schapire. A contextual-bandit approach to personalized news article recommendation. WWW 2010.</li>
 <li>B. He, I. Ounis. Inferring query performance using pre-retrieval predictors. SPIRE 2004.</li>
 <li>NIST. Artificial Intelligence Risk Management Framework (AI RMF 1.0), 2023.</li>
+<li>S. Lee, A. Shakir, D. Koenig. Open source strongest embedding model (mxbai-embed-large-v1). Mixedbread AI, 2024.</li>
+<li>P. Awasthy et al. Granite embedding models. arXiv:2502.20204, 2025.</li>
 <li>S. Bruch, S. Gai, A. Ingber. An analysis of fusion functions for hybrid retrieval. ACM TOIS 42(1), 2024.</li>
 <li>N. Arabzadeh, X. Yan, C. Clarke. Predicting efficiency/effectiveness trade-offs for dense vs. sparse retrieval strategy selection. CIKM 2021.</li>
 </ol>

@@ -6,20 +6,19 @@ The full text for each slide is in its speaker notes. The instructor can interru
 
 ## Running order
 
-| # | Speaker | Slides | Time | Topic |
-|---|---|---|---|---|
-| 1 | Madi Mussabekov | 1–2 | 1:30 | Intro, team, agenda |
-| 2 | Altair Kabdrakhmanov | 3–4 | 2:30 | Broader context, problem, claims |
-| 3 | Aslanbek Assylbekov | 5, 7 | 2:30 | Literature review, the agent types |
-| 4 | Madi Mussabekov | 6, 8 | 2:30 | System, oracle table, LinUCB, Q-learning |
-| 5 | Azat Amen | 9 | 1:30 | Data, domain corpus, BEIR sanity check |
-| 6 | Azat Abutalifov | 10–12 | 3:00 | Protocol, statistics, headline results |
-| 7 | Shyngys Utzhanov | 13 | 1:15 | The LLM-router surprise |
-| 8 | Madi Mussabekov | 14 | 1:30 | Critique: why learning did not help more |
-| 9 | Azat Amen | 15 | 1:15 | What worked: identifiers, transfer |
-| 10 | Madi Mussabekov | 16–18 | 3:00 | From critique to a better system: z-fusion, cascade, fast and quality modes |
-| 11 | Shyngys Utzhanov | 19–20 | 3:00 | NIST reliability check, live demo |
-| 12 | Madi Mussabekov | 21–22 | 1:00 | Conclusion, questions |
+Six equal parts, one after another. The short 8–9 minute text is in `defense_speech_short.md`;
+the longer text for each slide is in its speaker notes.
+
+| # | Speaker | Slides | Topic |
+|---|---|---|---|
+| 1 | Madi Mussabekov | 1–4 | Intro, problem, reward |
+| 2 | Aslanbek Assylbekov | 5–8 | Literature, system, agents, LinUCB and Q-learning |
+| 3 | Azat Amen | 9–10 | Data, experimental design |
+| 4 | Azat Abutalifov | 11–13 | Results, statistics, the LLM-router surprise |
+| 5 | Altair Kabdrakhmanov | 14–17 | Critique, what worked, z-fusion and cascade |
+| 6 | Shyngys Utzhanov | 18–22 | Fast and quality modes, reliability, demo, conclusion |
+
+Q&A: each member still answers for their own code (see the owner sections below).
 
 ## Before the defense (checklist)
 
@@ -27,7 +26,6 @@ The full text for each slide is in its speaker notes. The instructor can interru
 - [ ] `run.bat test` gives 25 passed.
 - [ ] Open the demo once before the session (`run.bat demo`). The first load builds indexes, about 30 s.
 - [ ] Warm up the LLM with one `run.bat ask ... --answer`, because the first call loads the model (several seconds).
-- [ ] Every member has pushed their own files from their own GitHub account (see CONTRIBUTORS.md).
 - [ ] Report `docs/report.pdf` (with the GitHub link filled in) submitted to Teams.
 
 ## Commands the instructor may ask for

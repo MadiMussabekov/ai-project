@@ -39,13 +39,19 @@ _loaded: dict = {}
 
 
 def encoder(tag: str):
-    """Load a sentence-transformers model once (fp16 on CUDA)."""
+    """Load a sentence-transformers model once: fp16 on CUDA, else Apple MPS, else CPU (slow)."""
     if tag not in _loaded:
         import torch
         from sentence_transformers import SentenceTransformer
 
         hf = MODELS[tag][0]
-        m = SentenceTransformer(hf, device="cuda", model_kwargs={"torch_dtype": torch.float16})
+        if torch.cuda.is_available():
+            dev, kw = "cuda", {"torch_dtype": torch.float16}
+        elif torch.backends.mps.is_available():
+            dev, kw = "mps", {}
+        else:
+            dev, kw = "cpu", {}
+        m = SentenceTransformer(hf, device=dev, model_kwargs=kw)
         m.max_seq_length = 512
         _loaded[tag] = m
     return _loaded[tag]

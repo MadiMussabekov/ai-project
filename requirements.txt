@@ -1,0 +1,16 @@
+# Core dependencies (CPU is enough for these). Install with:
+#   pip install -r requirements.txt
+numpy>=2.0
+scipy>=1.13
+scikit-learn>=1.5
+pandas>=2.2
+requests>=2.31
+snowballstemmer>=2.2
+matplotlib>=3.8
+tqdm>=4.66
+streamlit>=1.35
+tabulate>=0.9
+pytest>=8.0
+# installs this project itself (the `arr` command)
+-e .
+# Optional, only for `arr deploy` (fast/quality modes): see requirements-fast.txt

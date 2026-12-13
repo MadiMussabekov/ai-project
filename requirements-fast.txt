@@ -1,0 +1,6 @@
+# Optional: in-process embedders for `arr deploy`.
+# NVIDIA GPU: install CUDA torch first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+# Apple Silicon / CPU: plain `pip install torch` is fine (slower).
+torch>=2.3
+sentence-transformers>=5

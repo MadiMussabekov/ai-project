@@ -45,24 +45,52 @@ three sets, at hybrid's latency). See `docs/report.html`, sections 6.4-6.5.
   and a manual read of all 300 removed 18 bad ones; reasons are in
   `data/processed/pydocs/spot_check.csv`. 282 remain (141 train / 141 test).
 
-## Setup (Windows, local GPU, no paid APIs)
+## Setup (local models, no paid APIs)
 
 1. Install [Ollama](https://ollama.com) and pull the models:
    `ollama pull nomic-embed-text` and `ollama pull llama3.1:8b`.
-2. `run.bat setup` (creates `venv`, installs the package; Python 3.10+).
-3. `run.bat prepare --questions 300` downloads BEIR + Python docs, builds the
-   domain corpus and generates domain questions.
-4. `run.bat test` runs the unit tests (no Ollama needed).
+2. Create a virtual environment (Python 3.10+) and install the dependencies:
 
-On Linux/macOS use `python -m venv venv && venv/bin/pip install -e .[dev]`
-and `venv/bin/arr <command>`.
+   ```
+   python -m venv venv
+   venv\Scripts\activate            # Linux/macOS: source venv/bin/activate
+   pip install -r requirements.txt   # core deps + the `arr` command
+   pip install -r requirements-fast.txt   # optional, only for `arr deploy`
+   ```
+
+   For `arr deploy` on an NVIDIA GPU, install CUDA torch first:
+   `pip install torch --index-url https://download.pytorch.org/whl/cu128`.
+   On Windows, `run.bat setup` does step 2 for you, and `run.bat <command>`
+   runs `arr <command>`; elsewhere call `arr <command>` directly.
+3. `arr prepare --questions 300` downloads BEIR + Python docs, builds the
+   domain corpus and generates domain questions.
+4. `pytest -q` (or `run.bat test`) runs the unit tests (no Ollama, no GPU needed).
+
+### Hardware: a GPU is strongly recommended
+
+All numbers in the report come from one machine: an NVIDIA RTX 4060 Ti (8 GB),
+Windows 11. Rough run times on such a GPU: embedding FiQA (57k posts) about 10 min,
+the full `experiment` about 1 h, `fusion` a few minutes, `deploy` about 15 min.
+
+* **No NVIDIA GPU (integrated graphics, CPU only):** everything runs, but Ollama
+  and torch fall back to the CPU. Embedding FiQA can take several hours, and
+  llama3.1:8b (LLM router, answer generation) takes seconds per call instead of
+  under one. Start with the small domain set: `arr run -d pydocs -r rules`.
+* **Mac (Apple Silicon):** Ollama uses the Metal GPU and `arr deploy` uses MPS,
+  so it works, but expect it to be several times slower than the GPU above.
+* **Latency depends on the machine.** nDCG@10 should reproduce closely; the
+  milliseconds, and so the latency-penalised reward, will not match ours exactly.
+  Compare systems with each other on your own machine, not with our absolute ms.
+* The LLM router answers are cached in `data/cache/llm_router_*.json` and the
+  domain questions in `data/processed/pydocs/`, so the slow LLM steps are not
+  repeated unless you delete those files.
 
 ## Reproduce every table and figure
 
 ```
 run.bat experiment          # all routers x 3 datasets x 7 lambdas, stats, figures
 run.bat fusion              # tuned z-fusion + BM25-first cascade (params from train)
-run.bat deploy              # final system on in-process embedders (pip install -e .[fast])
+run.bat deploy              # final system on in-process embedders (requirements-fast.txt)
 run.bat reliability         # NIST AI RMF checks + answer faithfulness
 ```
 

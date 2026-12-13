@@ -63,12 +63,12 @@ const chartBase = {
   s.addText("Adaptive Retrieval Routing for RAG", { placeholder: "title" });
   T(s, "Can an agent learn which retriever to use for each question?", { x: 0.6, y: 2.05, w: 8.8, h: 0.4, fontSize: 16, color: "CADCFC" });
   T(s, "Introduction to Artificial Intelligence · KBTU · Fall 2026 · Prof. A. Zh. Akzhalova", { x: 0.6, y: 4.95, w: 8.8, h: 0.25, fontSize: 9, color: "A9B0BC" });
-  s.addNotes("[Madi] Good morning. We are six students; each of us will introduce the part we built. Our question: can an agent learn, per question, whether to use keyword search, embedding search or both, and is it worth it once you count the time it costs? Short answer up front: the headroom is large, but most of it cannot be predicted from the question. We will show why, and what we built instead, which does beat the best fixed retriever.");
+  s.addNotes("[Speaker 1] Good morning. We are six students; each of us will introduce the part we built. Our question: can an agent learn, per question, whether to use keyword search, embedding search or both, and is it worth it once you count the time it costs? Short answer up front: the headroom is large, but most of it cannot be predicted from the question. We will show why, and what we built instead, which does beat the best fixed retriever.");
 }
 
 // ===================================================================== 2 agenda
 {
-  const s = content("Agenda", "What we will show", "Madi",
+  const s = content("Agenda", "What we will show", "Speaker 1",
     "Here is the order. Each block is presented by the person who built it, so you can direct questions to the owner. The live code demo comes near the end.");
   const rows = [["1", "Broader context and claims", "why one retriever is not enough"], ["2", "Literature review", "what others route, and how"],
     ["3", "System, agents and algorithms", "reflex, supervised, bandits, LLM, Q-learning"], ["4", "Data and experimental design", "three corpora, statistics"],
@@ -85,7 +85,7 @@ const chartBase = {
 
 // ===================================================================== 3 context
 {
-  const s = content("1 · Broader context", "RAG systems use one retriever for every question", "Madi",
+  const s = content("1 · Broader context", "RAG systems use one retriever for every question", "Speaker 1",
     "A RAG system retrieves documents first and answers from them, so retrieval caps answer quality. Keyword search, BM25, matches exact tokens: great for json.dumps or an error code. Dense search compares embeddings: great for paraphrases. Hybrid runs both and fuses the lists, the usual industry default. Our own measurements surprised us: the expensive part is not the search, it is embedding the question, about 11 to 17 milliseconds. So hybrid costs almost nothing over dense, and BM25 is 20 to 40 times cheaper than either.");
   const cols = [["BM25 (keyword)", "Exact names, error codes, identifiers", "“How do I make json.dumps sort the keys?”", "0.3–0.7 ms"],
     ["Dense (embeddings)", "Paraphrased, conceptual questions", "“How can I run many slow jobs at once?”", "11–22 ms"],
@@ -107,7 +107,7 @@ const chartBase = {
 
 // ===================================================================== 4 claims
 {
-  const s = content("1 · Problem statement and claims", "Routing as a decision under uncertainty", "Madi",
+  const s = content("1 · Problem statement and claims", "Routing as a decision under uncertainty", "Speaker 1",
     "Formally: the state is the question's feature vector, the action is the retriever, and the reward is nDCG at 10 minus lambda times latency. Lambda is the price of time. We only see the reward of the action we take, which makes this a contextual bandit. We set out four claims, and we will tell you honestly which ones survived: headroom yes, learned routing capturing it no, latency savings yes, and one we did not expect, that hard labels are a bad training signal. The fifth claim came from our own critique: learn what is stable, the fusion weight and one confidence threshold, instead of a per-question choice. That one held: on two of three corpora with our original embedder, and on all three with a stronger one.");
   card(s, 0.5, 1.3, 4.3, 1.35, NAVY, NAVY);
   T(s, "REWARD", { x: 0.7, y: 1.42, w: 3.9, h: 0.2, fontSize: 9, bold: true, color: "A9B0BC" });
@@ -136,7 +136,7 @@ const chartBase = {
 
 // ===================================================================== 5 literature
 {
-  const s = content("2 · Comparative literature review", "Others route whether to retrieve; few route between retrievers", "Aslanbek",
+  const s = content("2 · Comparative literature review", "Others route whether to retrieve; few route between retrievers", "Speaker 2",
     "Most adaptive-RAG work decides whether to retrieve or how many steps to take. Adaptive-RAG trains a small classifier on automatic labels; we reuse exactly that method as our published baseline, with the label 'best retriever'. Mallen et al. use one hand-made feature, entity popularity, much like our rules. Self-RAG puts the decision inside a fine-tuned LLM; our LLM router is the zero-shot version. RouteLLM routes between LLMs with a cost term, the closest in spirit. Our view: almost nobody charges the router for its own decision time, and that changes the ranking of designs.");
   const hdr = ["Work", "What is decided", "Router cost counted?", "Use in our project"].map((t) => ({ text: t, options: { bold: true, color: WHITE, fill: { color: NAVY } } }));
   const rows = [
@@ -155,7 +155,7 @@ const chartBase = {
 
 // ===================================================================== 6 system
 {
-  const s = content("3 · System", "One environment, many agents", "Aslanbek",
+  const s = content("3 · System", "One environment, many agents", "Speaker 2",
     "This is the whole system. A question becomes a 27-number feature vector: surface cues like identifiers, the question word, IDF statistics from the BM25 index, and 8 PCA components of its embedding. A router picks a retriever, we retrieve and the local llama answers from the top passages. The key engineering decision is the oracle table: we run every action on every question once and store quality and timing. Bandits replay that table and see only the reward of the arm they pull, so every agent faces exactly the same environment and every experiment is repeatable in seconds.");
   const steps = [["Question q", "user input"], ["Features x(q)", "27 dims: surface, type, IDF, embedding PCA"], ["Router π(x)", "5 agent types compared"],
     ["Retriever a", "BM25 · dense · hybrid"], ["Answer", "llama3.1 with citations"]];
@@ -181,7 +181,7 @@ const chartBase = {
 
 // ===================================================================== 7 routers
 {
-  const s = content("3 · Agents", "Every agent type from the course, on the same task", "Aslanbek",
+  const s = content("3 · Agents", "Every agent type from the course, on the same task", "Speaker 2",
     "We compare agents of every type from the course, in four groups. No learning: the rules, a simple reflex agent with four if-then rules (identifier means BM25, a long how or why question means dense, otherwise hybrid), and the zero-shot LLM, which reads a tool description and answers in JSON. Supervised: the classifier is Adaptive-RAG's method, logistic regression on the best-retriever label; reward regression is our fix after we found the tie problem, it predicts the reward of each action instead. Bandits learn online: epsilon-greedy, linear epsilon-greedy and LinUCB. Look first: these agents see some retrieval before they decide, the BM25-first routers and the Q-learning cascade.");
   const g = [["No learning", "Rules (reflex) · LLM zero-shot", "if-then rules; llama3.1 picks a tool", GRAY],
     ["Supervised, offline", "Classifier · Reward regression", "Adaptive-RAG labels; our fix: predict the reward", BLUE],
@@ -198,7 +198,7 @@ const chartBase = {
 
 // ===================================================================== 8 bandits + MDP
 {
-  const s = content("3 · Algorithms", "LinUCB for one decision, Q-learning for two", "Aslanbek",
+  const s = content("3 · Algorithms", "LinUCB for one decision, Q-learning for two", "Speaker 2",
     "LinUCB keeps a ridge regression per action. It picks the action with the highest estimate plus a bonus that is large when the current question looks unlike anything seen before, which is optimism under uncertainty. We update the inverse matrix with Sherman-Morrison, so each step is cheap. The extension is a two-step MDP: first try BM25 or dense, look at how confident the result is, the gap between the top two scores, then stop, reformulate with pseudo-relevance feedback, or escalate to hybrid reusing what was already computed. Tabular Q-learning with gamma 1 solves it. This agent sees evidence after retrieval. We also test the simplest form of that idea: run BM25 first, it costs under a millisecond, and decide after reading its scores.");
   card(s, 0.5, 1.3, 4.25, 3.65, WHITE);
   T(s, "LinUCB (Li et al., 2010)", { x: 0.7, y: 1.42, w: 3.9, h: 0.3, fontSize: 14, bold: true });
@@ -229,7 +229,7 @@ const chartBase = {
 
 // ===================================================================== 9 data
 {
-  const s = content("4 · Data", "Two public benchmarks and one domain corpus", "Azat Amen",
+  const s = content("4 · Data", "Two public benchmarks and one domain corpus", "Speaker 3",
     "We use SciFact and FiQA from BEIR, which have public relevance labels, and our own domain corpus: 71 pages of the Python standard-library documentation cut into 3,150 passages. Instead of hand-labelling 150 questions as planned, the local LLM wrote 300 questions from a gold passage: half must contain an exact identifier, half must avoid any API names, and questions that break their type are filtered. That is reproducible and twice as large. An automatic LLM check flagged only one question, so we read all 300 ourselves and removed 18: vague ones, ones that say 'this function', and ones whose gold passage is not the obvious answer. 282 remain. On the right: our BM25 matches the published BEIR numbers closely, so the pipeline is correct; our dense model is newer than BEIR's TAS-B and stronger.");
   const hdr = ["Dataset", "Docs", "Train q", "Test q", "Labels"].map((t) => ({ text: t, options: { bold: true, color: WHITE, fill: { color: NAVY } } }));
   s.addTable([hdr, ["SciFact (BEIR)", "5,183", "809", "300", "public"], ["FiQA-2018 (BEIR)", "57,638", "1,000*", "648", "public"],
@@ -252,7 +252,7 @@ const chartBase = {
 
 // ===================================================================== 10 protocol
 {
-  const s = content("4 · Experimental design", "Train on one split, score on another, count every millisecond", "Azat Amen",
+  const s = content("4 · Experimental design", "Train on one split, score on another, count every millisecond", "Speaker 3",
     "Learned routers train on the train split and are scored on test only. Primary metric nDCG at 10, plus Recall at 5, MRR, oracle agreement and latency including the router's own cost. We sweep lambda over seven values; tables use 0.05, meaning 100 milliseconds cost 0.05 nDCG. For significance we use a paired bootstrap over questions with 10,000 resamples as the main test, plus Wilcoxon. Bandits are averaged over 10 seeds because their result depends on the seed. And four extra analyses: cross-domain transfer, feature ablation, a breakdown by question type, and learning curves.");
   const stats = [["3", "datasets"], ["7", "λ values swept"], ["10,000", "bootstrap resamples"], ["10", "seeds per bandit"]];
   stats.forEach(([n, l], i) => {
@@ -274,7 +274,7 @@ const chartBase = {
 
 // ===================================================================== 11 headline
 {
-  const s = content("5 · Results", "Big headroom, little of it captured", "Azat Abutalifov",
+  const s = content("5 · Results", "Big headroom, little of it captured", "Speaker 4",
     "The headline. Orange is the oracle that knows the best retriever for every question: it is 6 to 12 points of nDCG above the best fixed retriever. That is the prize. Blue is our best router. On SciFact and FiQA it does not beat the best fixed retriever at all. On our Python-docs corpus it closes about 30 percent of the gap, and there the best router is the hand-written rules. So claim one holds, claim two does not.");
   s.addChart(pres.charts.BAR, [
     { name: "best fixed retriever", labels: ["SciFact", "FiQA-2018", "Python docs"], values: [0.738, 0.375, 0.743] },
@@ -294,7 +294,7 @@ const chartBase = {
 
 // ===================================================================== 12 CI plot
 {
-  const s = content("5 · Results", "No learned router clearly beats the best fixed retriever", "Azat Abutalifov",
+  const s = content("5 · Results", "No learned router clearly beats the best fixed retriever", "Speaker 4",
     "Each dot is a router's reward minus always-hybrid's, with a 95 percent bootstrap interval. Blue is ahead of hybrid, grey behind; a filled dot means the interval excludes zero. On SciFact everything is behind hybrid. On FiQA several routers are ahead of hybrid, but dense is the best fixed choice there, and plain epsilon-greedy simply learned 'always dense'. On Python docs rules are +0.038 reward but the interval touches zero. Reward regression's interval just clears zero, but the Wilcoxon test gives p = 0.39 and we compare about ten routers, so we do not call it a win. The latency saving of rules, by contrast, is clearly significant. The LLM router is off the scale at about minus 0.24.");
   s.addImage({ path: FIG("delta_vs_hybrid.png"), x: 0.85, y: 1.17, w: 8.3, h: 3.07 });
   card(s, 0.5, 4.38, 9.0, 0.72, CARD);
@@ -305,7 +305,7 @@ const chartBase = {
 
 // ===================================================================== 13 LLM surprise
 {
-  const s = content("5 · Results · surprise", "The LLM router loses on cost, not on judgement", "Azat Abutalifov",
+  const s = content("5 · Results · surprise", "The LLM router loses on cost, not on judgement", "Speaker 4",
     "Our surprise. The LLM router's choices are reasonable: it agrees with the oracle 41 to 61 percent of the time, about as often as the trained models. But one llama call takes 410 to 480 milliseconds, while any retrieval takes 1 to 23. Deciding costs 18 to 36 times more than just running hybrid. On the plot, latency is on a log scale and the LLM sits alone on the right. Lesson: when the actions are cheap, the decision must be cheaper still.");
   s.addImage({ path: FIG("tradeoff_summary.png"), x: 0.5, y: 1.15, w: 9.0, h: 3.06 });
   const st = [["413–477 ms", "LLM router decision time"], ["11–23 ms", "any retrieval action"], ["41–61 %", "oracle agreement: its picks are sensible"]];
@@ -321,7 +321,7 @@ const chartBase = {
 
 // ===================================================================== 14 critique
 {
-  const s = content("5 · Critique", "Why learning did not help more", "Altair",
+  const s = content("5 · Critique", "Why learning did not help more", "Speaker 5",
     "Our own critique, four reasons. One: ties. On 40 to 58 percent of training questions all three retrievers score exactly the same, either all perfect or all zero. With a latency cost every tie becomes the label BM25, so the Adaptive-RAG-style classifier learns 'almost always BM25' and loses. Predicting the reward instead fixes most of it. Two: even full-information regression, the ceiling for a linear policy on our features, recovers almost none of the oracle gap on BEIR: which retriever wins depends on the documents, not on the question text. We tested the obvious fix, running BM25 first and adding four features about how confident its result list looks; reward changed by at most 0.004. Three: the arms differ by hundredths while a single question swings by 0.4, so with a few hundred examples bandits stay noisy; the seed spread is as large as the gaps. Four: the LLM decision cost we just saw.");
   s.addChart(pres.charts.BAR, [{ name: "questions where all 3 actions tie", labels: ["SciFact", "FiQA", "Python docs"], values: [0.581, 0.395, 0.433] }],
     { ...chartBase, x: 0.4, y: 1.25, w: 3.6, h: 3.8, barDir: "col", chartColors: [ORANGE], showLegend: false, dataLabelFormatCode: "0%",
@@ -341,7 +341,7 @@ const chartBase = {
 
 // ===================================================================== 15 what worked
 {
-  const s = content("5 · What worked", "A strong, known signal beats learning: identifiers", "Altair",
+  const s = content("5 · What worked", "A strong, known signal beats learning: identifiers", "Speaker 5",
     "What did work. On the Python docs, split the test questions by whether they contain an identifier. With an identifier, BM25 is best at 0.874 and dense drops to 0.767. Without one, dense wins, 0.670 against 0.546 for BM25. That is exactly the rule 'identifier means BM25', which is why the reflex agent wins here. Among learned agents, reward regression is the most reliable: it fixes the tie problem of the classifier. And LinUCB trained on FiQA transfers to the Python docs at 0.772, above hybrid, because it learned the same identifier rule.");
   s.addChart(pres.charts.BAR, [
     { name: "BM25", labels: ["with identifier (74 q)", "no identifier (67 q)"], values: [0.874, 0.546] },
@@ -361,7 +361,7 @@ const chartBase = {
 
 // ===================================================================== 16 better system
 {
-  const s = content("5 · From critique to a better system", "Learn what is stable, not the per-question choice", "Altair",
+  const s = content("5 · From critique to a better system", "Learn what is stable, not the per-question choice", "Speaker 5",
     "Our critique said the signal is in the documents, not in the question. So we stopped trying to guess the retriever per question and learned two things that are stable. First, the fusion: RRF only uses ranks; we z-normalise the actual scores of BM25 and dense and mix them with one weight alpha per corpus, chosen on train. Second, a cascade: BM25 costs under a millisecond; if its top document clearly stands out, we stop there, otherwise we embed and fuse. One threshold, chosen on train. Before touching test we checked on train with cross-validation that fancier versions, a per-question alpha or choosing among the lists, add nothing. Then we ran test once. FiQA: plus 0.022 nDCG over the best fixed retriever, the interval excludes zero. Python docs: plus 0.037 over hybrid and 3.4 milliseconds faster. SciFact: the train gain did not carry over, we say so, but the cascade keeps hybrid's quality at 26 percent less latency.");
   s.addChart(pres.charts.BAR, [
     { name: "best fixed retriever", labels: ["SciFact", "FiQA-2018", "Python docs"], values: [0.738, 0.375, 0.743] },
@@ -386,7 +386,7 @@ const chartBase = {
 
 // ===================================================================== 17 cascade curve
 {
-  const s = content("5 · From critique to a better system", "The cascade is smart, not just cheap", "Altair",
+  const s = content("5 · From critique to a better system", "The cascade is smart, not just cheap", "Speaker 5",
     "A fair question: is the cascade good only because it skips work? We test that. Each blue point is the cascade with its threshold chosen on train for one value of lambda. The grey line stops the same number of questions, but chosen at random. On SciFact and the Python docs the cascade is clearly above random: it stops on the questions where BM25 really is enough. On FiQA BM25 is weak, its confidence carries no signal, and the cascade correctly almost never stops. So this is a learned decision, not luck.");
   s.addImage({ path: FIG("cascade_curve.png"), x: 0.5, y: 1.2, w: 9.0, h: 3.06 });
   card(s, 0.5, 4.38, 9.0, 0.72, CARD);
@@ -397,7 +397,7 @@ const chartBase = {
 
 // ===================================================================== 18 deployment modes
 {
-  const s = content("5 · From critique to a better system", "Two modes: faster than hybrid, or better everywhere", "Shyngys",
+  const s = content("5 · From critique to a better system", "Two modes: faster than hybrid, or better everywhere", "Speaker 6",
     "Last step. Our latency is mostly the query embedding, and we found that Ollama's HTTP path adds about 10 milliseconds to every call, whatever the model. So we ran the same final system with embedders loaded in-process on the GPU. Fast mode uses granite, a 30-million-parameter model: the same or better quality than the best fixed retriever at 2 to 2.6 times lower latency. Quality mode uses mxbai-large: it beats the best fixed retriever on all three corpora, every interval above zero, at the latency of hybrid. One caveat: the BEIR training sets may be in mxbai's training data, but our own Python corpus is certainly unseen and shows the same gain, plus 0.07. Same protocol as before: parameters from train, test run once.");
   s.addImage({ path: FIG("deploy_pareto.png"), x: 0.75, y: 1.12, w: 8.5, h: 2.98 });
   const st = [["Fast · granite-30m", "2.1–2.6× faster than the best fixed retriever, same or better quality", BLUE],
@@ -412,7 +412,7 @@ const chartBase = {
 
 // ===================================================================== 16 reliability
 {
-  const s = content("6 · Reliability", "NIST AI RMF checklist: where the router fails", "Shyngys",
+  const s = content("6 · Reliability", "NIST AI RMF checklist: where the router fails", "Speaker 6",
     "We used the NIST AI Risk Management Framework, the Measure function, as a checklist. Failure modes: the router loses most on FiQA how-questions and on Python questions without identifiers, where the retrievers disagree most. Domain bias: the classifier's preference for BM25 survives every transfer, 73 to 100 percent BM25, and LinUCB trained on Python docs never picks hybrid on SciFact and loses 0.04 nDCG there. Latency tail: p95 stays under 28 milliseconds for every retrieval router; the tail comes from the embedding call. Faithfulness: judged by llama itself, 90 percent faithful on Python docs, 60 on FiQA, only 25 on SciFact, whose queries are claims rather than questions. Same-family judging is lenient, so treat these as upper bounds.");
   const cards = [["Failure modes", "Largest loss vs oracle: FiQA “how” questions (0.16 nDCG) and Python questions without identifiers (0.16)", "0.16"],
     ["Domain bias", "Classifier keeps picking BM25 on every target (73–100%). LinUCB trained on Python docs never picks hybrid on SciFact (−0.04 nDCG)", "73–100%"],
@@ -429,7 +429,7 @@ const chartBase = {
 
 // ===================================================================== 17 demo
 {
-  const s = content("6 · Live demo", "Run it with any parameters", "Shyngys",
+  const s = content("6 · Live demo", "Run it with any parameters", "Speaker 6",
     "Now the live demo. First the Streamlit app: I type a question, it shows the chosen action, why the router chose it, the latency, the sources and the generated answer, and it can run all three actions side by side. Then the command line, where you can give any parameters: dataset, router, lambda, alpha, epsilon, seed. Please suggest values and we will run them.");
   card(s, 0.5, 1.25, 4.7, 3.75, NAVY, NAVY);
   T(s, "COMMAND LINE", { x: 0.7, y: 1.38, w: 4.0, h: 0.2, fontSize: 9, bold: true, color: "A9B0BC" });
@@ -474,7 +474,7 @@ const chartBase = {
     T(s, list.map((t, j) => ({ text: t, options: { bullet: true, breakLine: j < list.length - 1 } })),
       { x, y: 2.75, w: 4.2, h: 2.4, fontSize: 12, color: WHITE, paraSpaceAfter: 6 });
   });
-  s.addNotes("[Shyngys] To conclude. The upside of per-question routing is real, 6 to 12 points of nDCG, but question features reveal little of it, and no learned router captured a significant part. A one-line reflex rule is the baseline to beat. Hard labels break on ties, so predict rewards. And always charge a router for its own decision time. We also tried letting the agent look at BM25's scores before deciding, and that did not help either. For future work, the router needs a stronger relevance signal, such as a small cross-encoder, and it must pay for it. But learning what is stable, one fusion weight per corpus and one confidence threshold for BM25, gave a system that beats the best fixed retriever on FiQA and on the Python docs, and matches it on SciFact at a quarter less latency. With an in-process embedder we can choose: the same quality at less than half the latency, or better quality than every fixed retriever at the same latency. Thank you; we are happy to take questions, and each topic's owner will answer.");
+  s.addNotes("[Speaker 6] To conclude. The upside of per-question routing is real, 6 to 12 points of nDCG, but question features reveal little of it, and no learned router captured a significant part. A one-line reflex rule is the baseline to beat. Hard labels break on ties, so predict rewards. And always charge a router for its own decision time. We also tried letting the agent look at BM25's scores before deciding, and that did not help either. For future work, the router needs a stronger relevance signal, such as a small cross-encoder, and it must pay for it. But learning what is stable, one fusion weight per corpus and one confidence threshold for BM25, gave a system that beats the best fixed retriever on FiQA and on the Python docs, and matches it on SciFact at a quarter less latency. With an in-process embedder we can choose: the same quality at less than half the latency, or better quality than every fixed retriever at the same latency. Thank you; we are happy to take questions, and each topic's owner will answer.");
 }
 
 // ===================================================================== 19 questions

@@ -3,14 +3,14 @@
 Simple words, about 130 words per minute. Six equal parts, one after another.
 Slide numbers match `Defense_Adaptive_Retrieval_Routing.pptx`. Q&A prep is in `defense_script.md`.
 
-| Speaker | Who | Slides | Topic | Time |
-|---|---|---|---|---|
-| Speaker 1 | Madi Mussabekov | 1–4 | Intro, problem, reward | ~1:25 |
-| Speaker 2 | Aslanbek Assylbekov | 5–8 | Related work, system, agents | ~1:25 |
-| Speaker 3 | Azat Amen | 9–10 | Data, how we tested | ~1:25 |
-| Speaker 4 | Azat Abutalifov | 11–13 | Results, LLM surprise | ~1:25 |
-| Speaker 5 | Altair Kabdrakhmanov | 14–17 | Why it failed, what we built instead | ~1:25 |
-| Speaker 6 | Shyngys Utzhanov | 18–22 | Two modes, reliability, demo, conclusion | ~1:25 |
+| Speaker   | Slides | Topic                                    | Time  |
+| --------- | ------ | ---------------------------------------- | ----- |
+| Speaker 1 | 1–4    | Intro, problem, reward                   | ~1:25 |
+| Speaker 2 | 5–8    | Related work, system, agents             | ~1:25 |
+| Speaker 3 | 9–10   | Data, how we tested                      | ~1:25 |
+| Speaker 4 | 11–13  | Results, LLM surprise                    | ~1:25 |
+| Speaker 5 | 14–17  | Why it failed, what we built instead     | ~1:25 |
+| Speaker 6 | 18–22  | Two modes, reliability, demo, conclusion | ~1:25 |
 
 ---
 

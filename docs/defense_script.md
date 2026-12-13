@@ -11,14 +11,14 @@ the longer text for each slide is in its speaker notes.
 
 | # | Speaker | Slides | Topic |
 |---|---|---|---|
-| 1 | Madi Mussabekov | 1–4 | Intro, problem, reward |
-| 2 | Aslanbek Assylbekov | 5–8 | Literature, system, agents, LinUCB and Q-learning |
-| 3 | Azat Amen | 9–10 | Data, experimental design |
-| 4 | Azat Abutalifov | 11–13 | Results, statistics, the LLM-router surprise |
-| 5 | Altair Kabdrakhmanov | 14–17 | Critique, what worked, z-fusion and cascade |
-| 6 | Shyngys Utzhanov | 18–22 | Fast and quality modes, reliability, demo, conclusion |
+| 1 | Speaker 1 | 1–4 | Intro, problem, reward |
+| 2 | Speaker 2 | 5–8 | Literature, system, agents, LinUCB and Q-learning |
+| 3 | Speaker 3 | 9–10 | Data, experimental design |
+| 4 | Speaker 4 | 11–13 | Results, statistics, the LLM-router surprise |
+| 5 | Speaker 5 | 14–17 | Critique, what worked, z-fusion and cascade |
+| 6 | Speaker 6 | 18–22 | Fast and quality modes, reliability, demo, conclusion |
 
-Q&A: each member still answers for their own code (see the owner sections below).
+Who is which speaker is up to the team. The Q&A below is grouped by topic.
 
 ## Before the defense (checklist)
 
@@ -46,9 +46,9 @@ run.bat ask "your question" -d pydocs -r linucb --answer
 Each takes 5–30 s (indexes load from cache). `--lam 0` means quality only, and a large lambda (0.5) pushes
 every learner toward BM25. That is a good live check that the reward works.
 
-## Likely questions, by owner (answer in 2–3 sentences, then offer to show the code)
+## Likely questions, by topic (answer in 2–3 sentences, then offer to show the code)
 
-### Madi: bandits, Q-learning, features, integration
+### Bandits, Q-learning, features, integration
 - **Why is this a contextual bandit and not supervised learning?** We only see the reward of the action we take.
   The oracle table is used to *simulate* that partial feedback, and the bandit never reads the other arms' rewards.
 - **What does LinUCB's bonus do, and what happens when alpha changes?** `α·√(xᵀA⁻¹x)` is large for contexts unlike past
@@ -78,7 +78,7 @@ every learner toward BM25. That is a good live check that the reward works.
   100–500 ms per question, 7–35× the whole pipeline. At our price of time it does not pay.
 - **Is the oracle table cheating?** It is used only to simulate feedback on *train* and as an upper bound. Every reported number is on the test split.
 
-### Azat Amen: data
+### Data
 - **Why generate questions with an LLM instead of labelling by hand?** It is reproducible, gives twice as many questions, and keeps a gold passage
   by construction. The risks are false negatives and wording copied from the passage, which favours BM25. We report both.
 - **Did anyone check the questions?** Yes. An LLM check flagged only 1 of 300, too lenient, so we read all 300 and removed 18 (vague, "this function",
@@ -87,14 +87,14 @@ every learner toward BM25. That is a good live check that the reward works.
 - **Why are only 1,000 FiQA train questions used?** To keep the oracle table cheap. It is a seeded random sample of 5,500.
 - **What do the identifier vs non-identifier numbers show?** BM25 gets 0.874 with an identifier and 0.546 without, so the signal is strong, and that is why the rules win.
 
-### Altair: retrieval
+### Retrieval
 - **Explain BM25 and your parameters.** BM25 combines IDF with saturated term frequency normalised by document length. k1 = 0.9 and b = 0.4
   (the Anserini defaults). Our own sparse implementation precomputes per-term weights, so a query is a column sum.
 - **What is RRF and why k = 60?** score = Σ 1/(k + rank). It is robust to different score scales; k = 60 is the value from Cormack et al. 2009.
 - **Why is dense so much slower than BM25?** The search itself is a 0.4–5 ms matrix product. The query-embedding call to Ollama is 11–17 ms on average.
 - **How is your BM25 different from BEIR's?** BEIR uses Elasticsearch. Ours is within 0.02 nDCG (0.684 vs 0.665 on SciFact, 0.244 vs 0.236 on FiQA).
 
-### Azat Abutalifov: evaluation and statistics
+### Evaluation and statistics
 - **Define nDCG@10.** DCG = Σ rel_i / log2(i+1) over the top 10, divided by the ideal DCG. Graded relevance, BEIR convention.
 - **Why a paired bootstrap?** Both routers answer the same questions, so we resample the per-question *differences*. We report the 95% percentile CI of the mean difference.
 - **The Wilcoxon p is tiny but the CI includes zero. Why?** Wilcoxon tests the median and is driven by many small, consistent latency savings. The bootstrap tests the mean,
@@ -103,14 +103,14 @@ every learner toward BM25. That is a good live check that the reward works.
   compare about ten routers, so after a multiple-comparison correction it is not significant. We say so in the report.
 - **How do you handle ties in the oracle label?** The faster action wins. That turned out to make most labels BM25 (critique slide 14).
 
-### Aslanbek: rules and classifier
+### Rules and classifier
 - **Walk through your rules.** R1 identifier → BM25. R2 short query with a rare term → BM25. R3 long how/why/what question → dense. R4 otherwise hybrid. The first rule that fires wins.
 - **How is this Adaptive-RAG?** Same method: a small classifier on automatically collected labels. Their label is question complexity, ours is the best retriever.
 - **Why does the classifier fail?** 40–58% of training questions are ties, and every tie gets the label BM25, so it learns "almost always BM25".
   Reward regression predicts the reward per action and avoids this: +0.04 to +0.09 reward over the classifier.
 - **Could the rules overfit to our corpus?** Yes. They were written with the identifier hypothesis in mind, which suits Python docs. On SciFact they are behind hybrid.
 
-### Shyngys: LLM router, demo, reliability
+### LLM router, demo, reliability
 - **Why is the LLM router so slow, and how would you fix it?** One llama3.1-8B generation takes 410–480 ms. Options are a much smaller model,
   caching, or distilling its decisions into the classifier. But its decisions were not better than the cheap routers anyway.
 - **What did the NIST AI RMF check find?** Failure modes on FiQA "how" questions, a BM25 bias in the classifier that survives transfer (73–100%),

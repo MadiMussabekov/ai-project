@@ -15,7 +15,7 @@ link = sys.argv[1] if len(sys.argv) > 1 else "GITHUB_LINK"
 browser = next(b for b in BROWSERS if Path(b).exists())
 tmp = DOCS / "_report.html"
 tmp.write_text((DOCS / "report.html").read_text(encoding="utf-8").replace("GITHUB_LINK", link), encoding="utf-8")
-pdf = DOCS / "MussabekovP1.pdf"
+pdf = DOCS / "report.pdf"
 subprocess.run([browser, "--headless=new", "--disable-gpu", "--no-pdf-header-footer",
                 f"--print-to-pdf={pdf}", tmp.as_uri()], check=True, capture_output=True)
 tmp.unlink()

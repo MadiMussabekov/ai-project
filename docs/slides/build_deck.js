@@ -62,6 +62,9 @@ const chartBase = {
   s.addText("SIS TEAM PROJECT · FINAL DEFENSE · WEEK 15", { placeholder: "kicker" });
   s.addText("Adaptive Retrieval Routing for RAG", { placeholder: "title" });
   T(s, "Can an agent learn which retriever to use for each question?", { x: 0.6, y: 2.05, w: 8.8, h: 0.4, fontSize: 16, color: "CADCFC" });
+  T(s, "Team", { x: 0.6, y: 3.45, w: 8.8, h: 0.25, fontSize: 10, bold: true, color: "A9B0BC", charSpacing: 1 });
+  T(s, "Madi Mussabekov · Azat Amen · Altair Kabdrakhmanov\nAzat Abutalifov · Aslanbek Assylbekov · Shyngys Utzhanov",
+    { x: 0.6, y: 3.75, w: 8.8, h: 0.7, fontSize: 14, color: WHITE, paraSpaceAfter: 2 });
   T(s, "Introduction to Artificial Intelligence · KBTU · Fall 2026 · Prof. A. Zh. Akzhalova", { x: 0.6, y: 4.95, w: 8.8, h: 0.25, fontSize: 9, color: "A9B0BC" });
   s.addNotes("[Speaker 1] Good morning. We are six students; each of us will introduce the part we built. Our question: can an agent learn, per question, whether to use keyword search, embedding search or both, and is it worth it once you count the time it costs? Short answer up front: the headroom is large, but most of it cannot be predicted from the question. We will show why, and what we built instead, which does beat the best fixed retriever.");
 }

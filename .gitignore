@@ -16,3 +16,8 @@ data/cache/analysis/
 .vscode/
 .idea/
 .DS_Store
+# Shared embedding cache so pydocs / SciFact run without Ollama (FiQA is >100 MB, not shared)
+!data/cache/pydocs_nomic-embed-text_docs.npy
+!data/cache/scifact_nomic-embed-text_docs.npy
+!data/cache/qvecs_pydocs_*.npy
+!data/cache/qvecs_scifact_*.npy
